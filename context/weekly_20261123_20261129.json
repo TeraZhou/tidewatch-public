@@ -1,0 +1,2770 @@
+{
+  "schema_version": "context_v0.1",
+  "report_id": "weekly_20261123_20261129",
+  "report_type": "weekly",
+  "generated_at": "2026-12-01T02:41:19Z",
+  "as_of": "2026-11-29T23:59:59Z",
+  "timezone_storage": "UTC",
+  "timezone_display": "Asia/Shanghai",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "label": "2026-11-23～2026-11-29",
+    "incomplete_end": false,
+    "baseline_date": "2026-11-22",
+    "baseline_note": "窗口收益以 baseline 收盘为起点、window.end 收盘为终点",
+    "tradfi_bracket": {
+      "start": "2026-11-20",
+      "end": "2026-11-27"
+    }
+  },
+  "job": {
+    "job_type": "weekly",
+    "rules_version": "label_rules_v0",
+    "feature_version": "features_v0",
+    "prompt_version": null,
+    "requested_by": "cli",
+    "llm_narrative": true,
+    "config_fingerprint": null
+  },
+  "universe": {
+    "crypto_primary": "BTC",
+    "crypto_secondary": [
+      "ETH"
+    ],
+    "crypto_venue_preference": [
+      "Binance"
+    ],
+    "tradfi_set": [
+      "ES",
+      "NQ",
+      "VIX",
+      "DXY",
+      "US10Y",
+      "GOLD"
+    ],
+    "tradfi_proxies": {
+      "ES": "ES=F",
+      "NQ": "NQ=F",
+      "VIX": "^VIX",
+      "DXY": "DX-Y.NYB",
+      "US10Y": "^TNX",
+      "GOLD": "GC=F"
+    }
+  },
+  "data_sources": [
+    {
+      "id": "src_daily_kline",
+      "role": "crypto_ohlcv",
+      "provider": "datahub",
+      "channel": "clickhouse",
+      "cluster": "quotes",
+      "table_or_resource": "market_data.daily_kline",
+      "fetched_at": "2026-12-01T02:39:38Z",
+      "notes": "Binance Spot+LinearSwap; argMax by recv_ts"
+    },
+    {
+      "id": "src_oi",
+      "role": "crypto_oi",
+      "provider": "datahub",
+      "channel": "clickhouse",
+      "cluster": "quotes",
+      "table_or_resource": "market_data.open_interest",
+      "fetched_at": "2026-12-01T02:39:38Z"
+    },
+    {
+      "id": "src_liq",
+      "role": "crypto_liquidation",
+      "provider": "datahub",
+      "channel": "clickhouse",
+      "cluster": "quotes",
+      "table_or_resource": "market_data.liquidation",
+      "fetched_at": "2026-12-01T02:39:38Z",
+      "notes": "side BUY/SELL raw; semantics unverified"
+    },
+    {
+      "id": "src_funding",
+      "role": "crypto_funding",
+      "provider": "datahub",
+      "channel": "clickhouse",
+      "cluster": "quotes",
+      "table_or_resource": "market_data.contract_quote",
+      "fetched_at": "2026-12-01T02:39:38Z"
+    },
+    {
+      "id": "src_tradfi_yahoo",
+      "role": "tradfi_bundle",
+      "provider": "yahoo",
+      "channel": "yfinance",
+      "table_or_resource": "ES=F",
+      "fetched_at": "2026-12-01T02:40:15Z",
+      "notes": "TEMPORARY fallback — not Datahub; must footnote in HTML; rate_limit_or_empty=NQ,VIX,DXY,US10Y,GOLD (may be hole-filled later)"
+    },
+    {
+      "id": "src_tradfi_fill",
+      "role": "tradfi_fill",
+      "provider": "cache",
+      "channel": "per_ticker_hole_fill",
+      "table_or_resource": "NQ←context:weekly_20261116_20261122.json,VIX←context:weekly_20261116_20261122.json,DXY←context:weekly_20261116_20261122.json,US10Y←context:weekly_20261116_20261122.json,GOLD←context:weekly_20261116_20261122.json",
+      "notes": "Per-ticker fill after Yahoo partial/rate-limit; not live Yahoo for filled names — footnote in HTML"
+    },
+    {
+      "id": "src_option_vol",
+      "role": "crypto_iv_index",
+      "provider": "datahub",
+      "channel": "clickhouse",
+      "cluster": "quotes",
+      "table_or_resource": "market_data.option_volatility_kline",
+      "fetched_at": "2026-12-01T02:41:06Z",
+      "notes": "Deribit BTC,ETH; daily close via argMax(close,start_time)"
+    },
+    {
+      "id": "src_etf_flow_farside_mirror",
+      "role": "etf_spot_net_flow",
+      "provider": "farside_mirror",
+      "channel": "http",
+      "table_or_resource": "https://raw.githubusercontent.com/haturatu/crypto-etf-flow/main/etf_btc.csv",
+      "status": "ok",
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "unit": "USD",
+      "notes": "US spot ETF daily net inflow USD via Farside GitHub mirror (haturatu/crypto-etf-flow; Total column US$m × 1e6); not issuer official; not Datahub; may lag / differ slightly from ByKaranteli",
+      "authority": "community_aggregate"
+    }
+  ],
+  "series": {
+    "crypto": {
+      "BTC_SPOT": {
+        "source_id": "src_daily_kline",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "turnover"
+        ],
+        "rows": [
+          [
+            "2026-11-22",
+            60215.78,
+            61669.99,
+            58768.51,
+            61271.08,
+            20137.13078,
+            1215786902.3224182
+          ],
+          [
+            "2026-11-23",
+            61271.09,
+            64603.12,
+            60386.0,
+            61270.93,
+            27493.88421,
+            1709255001.2549012
+          ],
+          [
+            "2026-11-24",
+            61270.92,
+            61682.01,
+            59260.0,
+            59832.0,
+            19707.39868,
+            1185999299.5256426
+          ],
+          [
+            "2026-11-25",
+            59832.0,
+            60568.01,
+            57300.38,
+            60458.01,
+            26999.08168,
+            1595161396.8231332
+          ],
+          [
+            "2026-11-26",
+            60458.0,
+            61622.38,
+            59915.0,
+            60577.18,
+            16482.40562,
+            1001040555.3354394
+          ],
+          [
+            "2026-11-27",
+            60577.18,
+            62248.91,
+            58792.37,
+            59923.1,
+            21002.83346,
+            1276299073.5317917
+          ],
+          [
+            "2026-11-28",
+            59923.1,
+            60266.01,
+            58934.56,
+            59373.34,
+            9468.37936,
+            563799716.3889223
+          ],
+          [
+            "2026-11-29",
+            59373.34,
+            61000.0,
+            58237.0,
+            60013.02,
+            18292.15978,
+            1087565038.1250114
+          ]
+        ],
+        "unit": {
+          "price": "USD",
+          "volume": "BTC",
+          "turnover": "USD"
+        },
+        "product": "Spot"
+      },
+      "BTC_PERP": {
+        "source_id": "src_daily_kline",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "turnover"
+        ],
+        "rows": [
+          [
+            "2026-11-22",
+            60191.0,
+            61647.9,
+            58746.1,
+            61236.9,
+            199399.072,
+            12028848994.988
+          ],
+          [
+            "2026-11-23",
+            61236.9,
+            64572.8,
+            60351.2,
+            61239.9,
+            318598.266,
+            19807610136.7183
+          ],
+          [
+            "2026-11-24",
+            61240.0,
+            61663.1,
+            59251.0,
+            59801.3,
+            235650.663,
+            14176525176.8227
+          ],
+          [
+            "2026-11-25",
+            59801.3,
+            60549.0,
+            57256.5,
+            60429.9,
+            291649.611,
+            17194748209.1513
+          ],
+          [
+            "2026-11-26",
+            60430.0,
+            61603.3,
+            59877.6,
+            60544.2,
+            134244.348,
+            8146186818.3566
+          ],
+          [
+            "2026-11-27",
+            60544.1,
+            62206.9,
+            58750.0,
+            59893.2,
+            231272.389,
+            14005616235.6582
+          ],
+          [
+            "2026-11-28",
+            59893.1,
+            60243.1,
+            58900.3,
+            59340.8,
+            93731.981,
+            5578393453.3453
+          ],
+          [
+            "2026-11-29",
+            59340.8,
+            60985.0,
+            58200.1,
+            59983.7,
+            168598.159,
+            10025844655.5901
+          ]
+        ],
+        "unit": {
+          "price": "USD",
+          "volume": "BTC",
+          "turnover": "USD"
+        },
+        "product": "LinearSwap"
+      },
+      "ETH_SPOT": {
+        "source_id": "src_daily_kline",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "turnover"
+        ],
+        "rows": [
+          [
+            "2026-11-22",
+            1685.62,
+            1732.52,
+            1648.35,
+            1724.33,
+            234150.107,
+            397553748.4003
+          ],
+          [
+            "2026-11-23",
+            1724.34,
+            1845.07,
+            1696.5,
+            1710.65,
+            444179.1391,
+            779885446.234299
+          ],
+          [
+            "2026-11-24",
+            1710.61,
+            1721.88,
+            1664.18,
+            1680.11,
+            298528.7342,
+            504497812.897754
+          ],
+          [
+            "2026-11-25",
+            1680.1,
+            1698.72,
+            1608.86,
+            1692.65,
+            403608.3,
+            668881018.412869
+          ],
+          [
+            "2026-11-26",
+            1692.65,
+            1730.0,
+            1667.94,
+            1689.85,
+            219433.5014,
+            372380444.910441
+          ],
+          [
+            "2026-11-27",
+            1689.85,
+            1755.22,
+            1634.03,
+            1662.48,
+            349511.0775,
+            593727306.144268
+          ],
+          [
+            "2026-11-28",
+            1662.48,
+            1672.8,
+            1634.62,
+            1647.4,
+            184692.3404,
+            305167214.054658
+          ],
+          [
+            "2026-11-29",
+            1647.39,
+            1681.43,
+            1603.23,
+            1656.21,
+            237224.9629,
+            389809414.741879
+          ]
+        ],
+        "unit": {
+          "price": "USD",
+          "volume": "ETH",
+          "turnover": "USD"
+        },
+        "product": "Spot"
+      },
+      "ETH_PERP": {
+        "source_id": "src_daily_kline",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "turnover"
+        ],
+        "rows": [
+          [
+            "2026-11-22",
+            1684.86,
+            1732.65,
+            1647.51,
+            1723.33,
+            3606025.812,
+            6117209140.51683
+          ],
+          [
+            "2026-11-23",
+            1723.34,
+            1845.0,
+            1695.63,
+            1709.85,
+            6246098.666,
+            10970845426.70507
+          ],
+          [
+            "2026-11-24",
+            1709.85,
+            1721.14,
+            1663.17,
+            1679.4,
+            4350930.033,
+            7350727288.39181
+          ],
+          [
+            "2026-11-25",
+            1679.4,
+            1698.21,
+            1608.0,
+            1691.78,
+            5523388.649,
+            9131445329.60918
+          ],
+          [
+            "2026-11-26",
+            1691.79,
+            1729.41,
+            1667.0,
+            1689.01,
+            2847946.16,
+            4831427289.99596
+          ],
+          [
+            "2026-11-27",
+            1689.02,
+            1754.74,
+            1632.88,
+            1661.54,
+            4856620.82,
+            8224975725.18171
+          ],
+          [
+            "2026-11-28",
+            1661.54,
+            1672.24,
+            1633.38,
+            1646.66,
+            1843038.617,
+            3043328737.09302
+          ],
+          [
+            "2026-11-29",
+            1646.66,
+            1680.91,
+            1601.72,
+            1655.54,
+            3756929.521,
+            6167161389.086
+          ]
+        ],
+        "unit": {
+          "price": "USD",
+          "volume": "ETH",
+          "turnover": "USD"
+        },
+        "product": "LinearSwap"
+      }
+    },
+    "derivatives": {
+      "BTC_FUNDING": {
+        "source_id": "src_funding",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "funding_rate",
+          "last",
+          "mark",
+          "index"
+        ],
+        "rows": [
+          [
+            "2026-11-22",
+            2.252e-05,
+            61240.0,
+            61242.14364493,
+            61273.65108696
+          ],
+          [
+            "2026-11-23",
+            2.845e-05,
+            61249.8,
+            61256.57323913,
+            61287.81956522
+          ],
+          [
+            "2026-11-24",
+            7.267e-05,
+            59801.3,
+            59803.9572971,
+            59826.28521739
+          ],
+          [
+            "2026-11-25",
+            8.067e-05,
+            60429.9,
+            60425.22915217,
+            60463.50652174
+          ],
+          [
+            "2026-11-26",
+            9.869e-05,
+            60544.2,
+            60547.36814493,
+            60571.9923913
+          ],
+          [
+            "2026-11-27",
+            8.319e-05,
+            59893.2,
+            59894.36243478,
+            59922.99086957
+          ],
+          [
+            "2026-11-28",
+            6.092e-05,
+            59340.8,
+            59340.90469565,
+            59371.58173913
+          ],
+          [
+            "2026-11-29",
+            6.551e-05,
+            59983.7,
+            59985.89568116,
+            60015.08673913
+          ]
+        ],
+        "unit": {
+          "funding_rate": "decimal_per_period",
+          "price": "USD"
+        },
+        "product": "LinearSwap",
+        "exch_symbol": "BTCUSDT"
+      },
+      "BTC_OI": {
+        "source_id": "src_oi",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "oi_qty",
+          "oi_quote",
+          "mark_price",
+          "oi_min",
+          "oi_max"
+        ],
+        "rows": [
+          [
+            "2026-11-22",
+            93140.225,
+            5704120199.690053,
+            61242.28494928,
+            90768.845,
+            94826.07
+          ],
+          [
+            "2026-11-23",
+            93350.823,
+            5717654629.878689,
+            61249.10789355,
+            90653.085,
+            93827.711
+          ],
+          [
+            "2026-11-24",
+            96359.149,
+            5762706723.974725,
+            59804.45846377,
+            93353.471,
+            98109.126
+          ],
+          [
+            "2026-11-25",
+            96896.424,
+            5855441212.6776,
+            60429.9,
+            95857.966,
+            99707.128
+          ],
+          [
+            "2026-11-26",
+            98190.569,
+            5945086038.968692,
+            60546.40582609,
+            96009.673,
+            98423.676
+          ],
+          [
+            "2026-11-27",
+            98424.203,
+            5894982438.064968,
+            59893.62634783,
+            97471.841,
+            99585.672
+          ],
+          [
+            "2026-11-28",
+            98720.625,
+            5858171199.620003,
+            59340.90469565,
+            98059.663,
+            99670.77
+          ],
+          [
+            "2026-11-29",
+            99552.869,
+            5971688090.95362,
+            59985.09285507,
+            98712.711,
+            101552.45
+          ]
+        ],
+        "unit": {
+          "oi_qty": "BTC",
+          "oi_quote": "USD"
+        }
+      },
+      "BTC_LIQUIDATION": {
+        "source_id": "src_liq",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "n_liq",
+          "buy_qty",
+          "sell_qty",
+          "total_qty",
+          "notional_approx"
+        ],
+        "rows": [
+          [
+            "2026-11-22",
+            1410,
+            119.60400000000024,
+            75.59100000000005,
+            195.19499999999996,
+            11763153.14311
+          ],
+          [
+            "2026-11-23",
+            2134,
+            184.20799999999983,
+            164.75400000000002,
+            348.96199999999897,
+            21740431.920040004
+          ],
+          [
+            "2026-11-24",
+            1753,
+            55.50400000000005,
+            134.23599999999996,
+            189.7399999999999,
+            11373445.195479987
+          ],
+          [
+            "2026-11-25",
+            2154,
+            133.3610000000001,
+            168.3539999999997,
+            301.714999999999,
+            17706831.462740026
+          ],
+          [
+            "2026-11-26",
+            927,
+            70.81100000000009,
+            42.42700000000003,
+            113.23800000000026,
+            6890940.717749996
+          ],
+          [
+            "2026-11-27",
+            1376,
+            75.57500000000003,
+            135.83900000000014,
+            211.414,
+            12733281.114880009
+          ],
+          [
+            "2026-11-28",
+            688,
+            22.759,
+            46.844000000000065,
+            69.603,
+            4133584.484529998
+          ],
+          [
+            "2026-11-29",
+            1171,
+            122.3360000000002,
+            91.14200000000017,
+            213.4779999999999,
+            12714946.252290005
+          ]
+        ],
+        "unit": {
+          "qty": "BTC",
+          "notional_approx": "USD"
+        },
+        "side_semantics": "raw_exchange_side_unverified"
+      },
+      "ETH_FUNDING": {
+        "source_id": "src_funding",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "funding_rate",
+          "last",
+          "mark",
+          "index"
+        ],
+        "rows": [
+          [
+            "2026-11-22",
+            1.845e-05,
+            1723.31,
+            1723.31,
+            1724.02302326
+          ],
+          [
+            "2026-11-23",
+            -4.447e-05,
+            1709.85,
+            1710.12497674,
+            1710.74697674
+          ],
+          [
+            "2026-11-24",
+            9.565e-05,
+            1679.4,
+            1679.4,
+            1680.06976744
+          ],
+          [
+            "2026-11-25",
+            3.418e-05,
+            1691.79,
+            1691.84268217,
+            1693.15627907
+          ],
+          [
+            "2026-11-26",
+            8.721e-05,
+            1689.01,
+            1689.04671318,
+            1689.86860465
+          ],
+          [
+            "2026-11-27",
+            7.514e-05,
+            1661.53,
+            1661.55779845,
+            1662.45697674
+          ],
+          [
+            "2026-11-28",
+            7.831e-05,
+            1646.66,
+            1646.66,
+            1647.37837209
+          ],
+          [
+            "2026-11-29",
+            3.479e-05,
+            1655.54,
+            1655.46218605,
+            1656.24046512
+          ]
+        ],
+        "unit": {
+          "funding_rate": "decimal_per_period",
+          "price": "USD"
+        },
+        "product": "LinearSwap",
+        "exch_symbol": "ETHUSDT"
+      }
+    },
+    "tradfi": {
+      "ES": {
+        "source_id": "src_tradfi_yahoo",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "close"
+        ],
+        "rows": [
+          [
+            "2026-11-23",
+            7254.5
+          ],
+          [
+            "2026-11-24",
+            7217.5
+          ],
+          [
+            "2026-11-25",
+            7195.75
+          ],
+          [
+            "2026-11-27",
+            7308.25
+          ]
+        ],
+        "ticker": "ES=F",
+        "unit": {
+          "close": "yahoo_native"
+        }
+      },
+      "NQ": {
+        "source_id": "src_tradfi_yahoo",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "close"
+        ],
+        "rows": [],
+        "ticker": "NQ=F",
+        "unit": {
+          "close": "yahoo_native"
+        },
+        "filled": true,
+        "fill_from": "context:weekly_20261116_20261122.json",
+        "yahoo_error": "Too Many Requests. Rate limited. Try after a while."
+      },
+      "VIX": {
+        "source_id": "src_tradfi_yahoo",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "close"
+        ],
+        "rows": [],
+        "ticker": "^VIX",
+        "unit": {
+          "close": "yahoo_native"
+        },
+        "filled": true,
+        "fill_from": "context:weekly_20261116_20261122.json",
+        "yahoo_error": "Too Many Requests. Rate limited. Try after a while."
+      },
+      "DXY": {
+        "source_id": "src_tradfi_yahoo",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "close"
+        ],
+        "rows": [],
+        "ticker": "DX-Y.NYB",
+        "unit": {
+          "close": "yahoo_native"
+        },
+        "filled": true,
+        "fill_from": "context:weekly_20261116_20261122.json",
+        "yahoo_error": "Too Many Requests. Rate limited. Try after a while."
+      },
+      "US10Y": {
+        "source_id": "src_tradfi_yahoo",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "close"
+        ],
+        "rows": [],
+        "ticker": "^TNX",
+        "unit": {
+          "close": "yahoo_native"
+        },
+        "filled": true,
+        "fill_from": "context:weekly_20261116_20261122.json",
+        "yahoo_error": "Too Many Requests. Rate limited. Try after a while."
+      },
+      "GOLD": {
+        "source_id": "src_tradfi_yahoo",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "close"
+        ],
+        "rows": [],
+        "ticker": "GC=F",
+        "unit": {
+          "close": "yahoo_native"
+        },
+        "filled": true,
+        "fill_from": "context:weekly_20261116_20261122.json",
+        "yahoo_error": "empty"
+      }
+    },
+    "vol": {
+      "BTC_IV": {
+        "source_id": "src_option_vol",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "iv_close",
+          "iv_high",
+          "iv_low"
+        ],
+        "rows": [
+          [
+            "2026-11-22",
+            55.4,
+            61.01,
+            55.4
+          ],
+          [
+            "2026-11-23",
+            52.32,
+            55.39,
+            47.54
+          ],
+          [
+            "2026-11-24",
+            53.08,
+            55.04,
+            51.69
+          ],
+          [
+            "2026-11-25",
+            52.28,
+            59.19,
+            51.84
+          ],
+          [
+            "2026-11-26",
+            52.42,
+            52.49,
+            48.48
+          ],
+          [
+            "2026-11-27",
+            51.63,
+            53.59,
+            48.04
+          ],
+          [
+            "2026-11-28",
+            54.45,
+            54.49,
+            51.61
+          ],
+          [
+            "2026-11-29",
+            53.7,
+            56.12,
+            53.05
+          ]
+        ],
+        "unit": {
+          "iv": "ann_pct"
+        },
+        "exchange": "Deribit",
+        "currency": "BTC",
+        "notes": "daily argMax(close,start_time); DVOL-class volatility index"
+      },
+      "ETH_IV": {
+        "source_id": "src_option_vol",
+        "freq": "1d",
+        "columns": [
+          "date",
+          "iv_close",
+          "iv_high",
+          "iv_low"
+        ],
+        "rows": [
+          [
+            "2026-11-22",
+            69.75,
+            71.14,
+            68.47
+          ],
+          [
+            "2026-11-23",
+            65.74,
+            69.74,
+            63.06
+          ],
+          [
+            "2026-11-24",
+            66.67,
+            67.41,
+            65.13
+          ],
+          [
+            "2026-11-25",
+            66.27,
+            70.73,
+            65.91
+          ],
+          [
+            "2026-11-26",
+            66.03,
+            66.28,
+            63.8
+          ],
+          [
+            "2026-11-27",
+            64.61,
+            67.03,
+            63.18
+          ],
+          [
+            "2026-11-28",
+            66.32,
+            66.66,
+            64.56
+          ],
+          [
+            "2026-11-29",
+            65.76,
+            68.53,
+            65.52
+          ]
+        ],
+        "unit": {
+          "iv": "ann_pct"
+        },
+        "exchange": "Deribit",
+        "currency": "ETH",
+        "notes": "daily argMax(close,start_time); DVOL-class volatility index"
+      }
+    },
+    "etf_flow": {
+      "BTC_NET": [
+        [
+          "2026-11-23",
+          -569700000.0,
+          52341399999.99994,
+          null
+        ],
+        [
+          "2026-11-24",
+          -231400000.0,
+          52109999999.99993,
+          null
+        ],
+        [
+          "2026-11-25",
+          -453000000.0,
+          51656999999.99993,
+          null
+        ],
+        [
+          "2026-11-27",
+          -389000000.0,
+          51267999999.99993,
+          null
+        ]
+      ],
+      "ETH_NET": [
+        [
+          "2026-11-23",
+          -84900000.0,
+          11161500000.000011,
+          null
+        ],
+        [
+          "2026-11-24",
+          -64099999.99999999,
+          11097400000.000011,
+          null
+        ],
+        [
+          "2026-11-25",
+          -68500000.0,
+          11028900000.000011,
+          null
+        ],
+        [
+          "2026-11-27",
+          -69400000.0,
+          10959500000.000011,
+          null
+        ]
+      ]
+    }
+  },
+  "features": {
+    "crypto": {
+      "BTC": {
+        "baseline_close": 61271.08,
+        "end_close": 60013.02,
+        "ret_window_pct": -2.053,
+        "max_daily_ret_pct": 1.077,
+        "max_daily_ret_date": "2026-11-29",
+        "min_daily_ret_pct": -2.348,
+        "min_daily_ret_date": "2026-11-24",
+        "daily_rets_pct": [
+          {
+            "date": "2026-11-23",
+            "ret_pct": -0.0
+          },
+          {
+            "date": "2026-11-24",
+            "ret_pct": -2.348
+          },
+          {
+            "date": "2026-11-25",
+            "ret_pct": 1.046
+          },
+          {
+            "date": "2026-11-26",
+            "ret_pct": 0.197
+          },
+          {
+            "date": "2026-11-27",
+            "ret_pct": -1.08
+          },
+          {
+            "date": "2026-11-28",
+            "ret_pct": -0.917
+          },
+          {
+            "date": "2026-11-29",
+            "ret_pct": 1.077
+          }
+        ],
+        "realized_vol_ann_pct_approx": 23.83,
+        "rv_ann_pct": 23.83,
+        "rv_method": "log_return_stdev_sqrt_365",
+        "iv_ann_pct_end": 53.7,
+        "iv_ann_pct_start": 55.4,
+        "iv_chg_pct_pts": -1.7,
+        "iv_high_window": 59.19,
+        "iv_low_window": 47.54,
+        "iv_daily_ann_pct": [
+          {
+            "date": "2026-11-23",
+            "iv_ann_pct": 52.32
+          },
+          {
+            "date": "2026-11-24",
+            "iv_ann_pct": 53.08
+          },
+          {
+            "date": "2026-11-25",
+            "iv_ann_pct": 52.28
+          },
+          {
+            "date": "2026-11-26",
+            "iv_ann_pct": 52.42
+          },
+          {
+            "date": "2026-11-27",
+            "iv_ann_pct": 51.63
+          },
+          {
+            "date": "2026-11-28",
+            "iv_ann_pct": 54.45
+          },
+          {
+            "date": "2026-11-29",
+            "iv_ann_pct": 53.7
+          }
+        ],
+        "iv_source": "Deribit",
+        "iv_currency": "BTC",
+        "iv_unit": "ann_pct",
+        "iv_rv_spread_end": 29.87,
+        "iv_rv_ratio_end": 2.253,
+        "funding_end": 6.551e-05,
+        "funding_end_display": "0.0066%/period",
+        "funding_end_ann_pct": 7.17,
+        "funding_end_ann_display": "+7.17%/yr",
+        "funding_periods_per_year": 1095.0,
+        "basis_end_bps": -4.864,
+        "funding_start": 2.252e-05,
+        "funding_start_ann_pct": 2.47,
+        "funding_daily_ann_pct": [
+          {
+            "date": "2026-11-16",
+            "funding_rate": -5.689999999999999e-06,
+            "ann_pct": -0.62
+          },
+          {
+            "date": "2026-11-17",
+            "funding_rate": 5.973e-05,
+            "ann_pct": 6.54
+          },
+          {
+            "date": "2026-11-18",
+            "funding_rate": 9.514e-05,
+            "ann_pct": 10.42
+          },
+          {
+            "date": "2026-11-19",
+            "funding_rate": 2.129e-05,
+            "ann_pct": 2.33
+          },
+          {
+            "date": "2026-11-20",
+            "funding_rate": -6.069e-05,
+            "ann_pct": -6.65
+          },
+          {
+            "date": "2026-11-21",
+            "funding_rate": -2.749e-05,
+            "ann_pct": -3.01
+          },
+          {
+            "date": "2026-11-22",
+            "funding_rate": 2.252e-05,
+            "ann_pct": 2.47
+          },
+          {
+            "date": "2026-11-23",
+            "funding_rate": 2.845e-05,
+            "ann_pct": 3.12
+          },
+          {
+            "date": "2026-11-24",
+            "funding_rate": 7.267e-05,
+            "ann_pct": 7.96
+          },
+          {
+            "date": "2026-11-25",
+            "funding_rate": 8.067e-05,
+            "ann_pct": 8.83
+          },
+          {
+            "date": "2026-11-26",
+            "funding_rate": 9.869e-05,
+            "ann_pct": 10.81
+          },
+          {
+            "date": "2026-11-27",
+            "funding_rate": 8.319e-05,
+            "ann_pct": 9.11
+          },
+          {
+            "date": "2026-11-28",
+            "funding_rate": 6.092e-05,
+            "ann_pct": 6.67
+          },
+          {
+            "date": "2026-11-29",
+            "funding_rate": 6.551e-05,
+            "ann_pct": 7.17
+          }
+        ],
+        "oi_qty_start": 93140.225,
+        "oi_qty_end": 99552.869,
+        "oi_chg_pct": 6.885,
+        "liq_total_qty_window": 1448.15,
+        "liq_buy_qty_window": 664.554,
+        "liq_sell_qty_window": 783.596,
+        "liq_peak_day_by_n": "2026-11-25",
+        "liq_peak_n": 2154,
+        "liq_peak_day_by_qty": "2026-11-23",
+        "liq_peak_total_qty": 348.96199999999897,
+        "liq_peak_day": "2026-11-25",
+        "liq_qty_median": 211.414,
+        "liq_peak_vs_median": 1.651,
+        "volume_perp": {
+          "product": "LinearSwap",
+          "unit": "turnover_usd",
+          "status": "ok",
+          "window_sum_usd": 88934924685.64,
+          "window_avg_usd": 12704989240.81,
+          "window_median_usd": 14005616235.66,
+          "peak_day": "2026-11-23",
+          "peak_usd": 19807610136.72,
+          "peak_vs_median": 1.414,
+          "days": 7,
+          "prev_window": "2026-11-16…2026-11-22",
+          "prev_sum_usd": 112368519156.74,
+          "wow_pct": -20.85,
+          "activity_id": "normal",
+          "activity_zh": "中性",
+          "activity_en": "normal",
+          "direction_from_total": false,
+          "note_zh": "总量成交额=活跃度，不能拆多空",
+          "note_en": "total turnover = activity only; not long/short split",
+          "window_sum_display_zh": "889.35 亿美金",
+          "window_sum_display_en": "88.93B",
+          "peak_display_zh": "198.08 亿美金",
+          "peak_display_en": "19.81B",
+          "prev_sum_display_zh": "1123.69 亿美金",
+          "prev_sum_display_en": "112.37B",
+          "daily_turnover": [
+            [
+              "2026-11-23",
+              19807610136.72
+            ],
+            [
+              "2026-11-24",
+              14176525176.82
+            ],
+            [
+              "2026-11-25",
+              17194748209.15
+            ],
+            [
+              "2026-11-26",
+              8146186818.36
+            ],
+            [
+              "2026-11-27",
+              14005616235.66
+            ],
+            [
+              "2026-11-28",
+              5578393453.35
+            ],
+            [
+              "2026-11-29",
+              10025844655.59
+            ]
+          ]
+        },
+        "volume_spot": {
+          "product": "Spot",
+          "unit": "turnover_usd",
+          "status": "ok",
+          "window_sum_usd": 8419120080.98,
+          "window_avg_usd": 1202731440.14,
+          "window_median_usd": 1185999299.53,
+          "peak_day": "2026-11-23",
+          "peak_usd": 1709255001.25,
+          "peak_vs_median": 1.441,
+          "days": 7,
+          "prev_window": "2026-11-16…2026-11-22",
+          "prev_sum_usd": 12014385413.86,
+          "wow_pct": -29.92,
+          "activity_id": "cold",
+          "activity_zh": "偏冷",
+          "activity_en": "cold",
+          "direction_from_total": false,
+          "note_zh": "总量成交额=活跃度，不能拆多空",
+          "note_en": "total turnover = activity only; not long/short split",
+          "window_sum_display_zh": "84.19 亿美金",
+          "window_sum_display_en": "8.42B",
+          "peak_display_zh": "17.09 亿美金",
+          "peak_display_en": "1.71B",
+          "prev_sum_display_zh": "120.14 亿美金",
+          "prev_sum_display_en": "12.01B",
+          "daily_turnover": [
+            [
+              "2026-11-23",
+              1709255001.25
+            ],
+            [
+              "2026-11-24",
+              1185999299.53
+            ],
+            [
+              "2026-11-25",
+              1595161396.82
+            ],
+            [
+              "2026-11-26",
+              1001040555.34
+            ],
+            [
+              "2026-11-27",
+              1276299073.53
+            ],
+            [
+              "2026-11-28",
+              563799716.39
+            ],
+            [
+              "2026-11-29",
+              1087565038.13
+            ]
+          ]
+        },
+        "perp_turnover_sum_usd": 88934924685.64,
+        "perp_turnover_sum_display_zh": "889.35 亿美金",
+        "perp_turnover_sum_display_en": "88.93B",
+        "perp_turnover_wow_pct": -20.85,
+        "perp_activity_id": "normal",
+        "perp_activity_zh": "中性",
+        "perp_activity_en": "normal",
+        "perp_turnover_peak_day": "2026-11-23",
+        "perp_turnover_peak_display_zh": "198.08 亿美金",
+        "perp_turnover_peak_display_en": "19.81B",
+        "spot_turnover_sum_usd": 8419120080.98,
+        "spot_turnover_sum_display_zh": "84.19 亿美金",
+        "spot_turnover_sum_display_en": "8.42B",
+        "spot_turnover_wow_pct": -29.92,
+        "spot_activity_id": "cold"
+      },
+      "ETH": {
+        "baseline_close": 1724.33,
+        "end_close": 1656.21,
+        "ret_window_pct": -3.951,
+        "max_daily_ret_pct": 0.746,
+        "max_daily_ret_date": "2026-11-25",
+        "min_daily_ret_pct": -1.785,
+        "min_daily_ret_date": "2026-11-24",
+        "daily_rets_pct": [
+          {
+            "date": "2026-11-23",
+            "ret_pct": -0.793
+          },
+          {
+            "date": "2026-11-24",
+            "ret_pct": -1.785
+          },
+          {
+            "date": "2026-11-25",
+            "ret_pct": 0.746
+          },
+          {
+            "date": "2026-11-26",
+            "ret_pct": -0.165
+          },
+          {
+            "date": "2026-11-27",
+            "ret_pct": -1.62
+          },
+          {
+            "date": "2026-11-28",
+            "ret_pct": -0.907
+          },
+          {
+            "date": "2026-11-29",
+            "ret_pct": 0.535
+          }
+        ],
+        "realized_vol_ann_pct_approx": 18.98,
+        "rv_ann_pct": 18.98,
+        "rv_method": "log_return_stdev_sqrt_365",
+        "iv_ann_pct_end": 65.76,
+        "iv_ann_pct_start": 69.75,
+        "iv_chg_pct_pts": -3.99,
+        "iv_high_window": 70.73,
+        "iv_low_window": 63.06,
+        "iv_daily_ann_pct": [
+          {
+            "date": "2026-11-23",
+            "iv_ann_pct": 65.74
+          },
+          {
+            "date": "2026-11-24",
+            "iv_ann_pct": 66.67
+          },
+          {
+            "date": "2026-11-25",
+            "iv_ann_pct": 66.27
+          },
+          {
+            "date": "2026-11-26",
+            "iv_ann_pct": 66.03
+          },
+          {
+            "date": "2026-11-27",
+            "iv_ann_pct": 64.61
+          },
+          {
+            "date": "2026-11-28",
+            "iv_ann_pct": 66.32
+          },
+          {
+            "date": "2026-11-29",
+            "iv_ann_pct": 65.76
+          }
+        ],
+        "iv_source": "Deribit",
+        "iv_currency": "ETH",
+        "iv_unit": "ann_pct",
+        "iv_rv_spread_end": 46.78,
+        "iv_rv_ratio_end": 3.465,
+        "funding_end": 3.479e-05,
+        "funding_end_display": "0.0035%/period",
+        "funding_end_ann_pct": 3.81,
+        "funding_end_ann_display": "+3.81%/yr",
+        "funding_periods_per_year": 1095.0,
+        "basis_end_bps": -4.699,
+        "funding_start": 1.845e-05,
+        "funding_start_ann_pct": 2.02,
+        "funding_daily_ann_pct": [
+          {
+            "date": "2026-11-16",
+            "funding_rate": -3.28e-05,
+            "ann_pct": -3.59
+          },
+          {
+            "date": "2026-11-17",
+            "funding_rate": 8.329e-05,
+            "ann_pct": 9.12
+          },
+          {
+            "date": "2026-11-18",
+            "funding_rate": 9.886e-05,
+            "ann_pct": 10.83
+          },
+          {
+            "date": "2026-11-19",
+            "funding_rate": 4.595e-05,
+            "ann_pct": 5.03
+          },
+          {
+            "date": "2026-11-20",
+            "funding_rate": -0.00018874,
+            "ann_pct": -20.67
+          },
+          {
+            "date": "2026-11-21",
+            "funding_rate": 2.736e-05,
+            "ann_pct": 3.0
+          },
+          {
+            "date": "2026-11-22",
+            "funding_rate": 1.845e-05,
+            "ann_pct": 2.02
+          },
+          {
+            "date": "2026-11-23",
+            "funding_rate": -4.447e-05,
+            "ann_pct": -4.87
+          },
+          {
+            "date": "2026-11-24",
+            "funding_rate": 9.565e-05,
+            "ann_pct": 10.47
+          },
+          {
+            "date": "2026-11-25",
+            "funding_rate": 3.418e-05,
+            "ann_pct": 3.74
+          },
+          {
+            "date": "2026-11-26",
+            "funding_rate": 8.721e-05,
+            "ann_pct": 9.55
+          },
+          {
+            "date": "2026-11-27",
+            "funding_rate": 7.514e-05,
+            "ann_pct": 8.23
+          },
+          {
+            "date": "2026-11-28",
+            "funding_rate": 7.831e-05,
+            "ann_pct": 8.57
+          },
+          {
+            "date": "2026-11-29",
+            "funding_rate": 3.479e-05,
+            "ann_pct": 3.81
+          }
+        ]
+      }
+    },
+    "tradfi": {
+      "ES": {
+        "start_close": 6935.0,
+        "end_close": 7308.25,
+        "start_date_used": "2026-11-20",
+        "end_date_used": "2026-11-27",
+        "ret_window_pct": 5.382
+      },
+      "NQ": {
+        "start_close": 25126.5,
+        "end_close": 25126.5,
+        "start_date_used": "2026-11-20",
+        "end_date_used": "2026-11-20",
+        "ret_window_pct": 0.0
+      },
+      "VIX": {
+        "start_close": 35.88999938964844,
+        "end_close": 35.88999938964844,
+        "start_date_used": "2026-11-20",
+        "end_date_used": "2026-11-20",
+        "ret_window_pct": 0.0
+      },
+      "DXY": {
+        "start_close": 103.80999755859375,
+        "end_close": 103.80999755859375,
+        "start_date_used": "2026-11-20",
+        "end_date_used": "2026-11-20",
+        "ret_window_pct": 0.0
+      },
+      "US10Y": {
+        "start_close": 4.9120001792907715,
+        "end_close": 4.9120001792907715,
+        "start_date_used": "2026-11-20",
+        "end_date_used": "2026-11-20",
+        "chg_bp": 0.0,
+        "end_level": 4.9120001792907715,
+        "ret_window_pct": null
+      },
+      "GOLD": {
+        "start_close": 3515.39990234375,
+        "end_close": 3515.39990234375,
+        "start_date_used": "2026-11-20",
+        "end_date_used": "2026-11-20",
+        "ret_window_pct": 0.0
+      },
+      "_window_note": "tradfi bracket 2026-11-20→2026-11-27 (US sessions bracketing crypto week); not identical to UTC crypto week"
+    },
+    "cross": {
+      "btc_vs_es_sign": "opposite",
+      "btc_vs_gold_sign": "flat",
+      "btc_vs_dxy_sign": "flat",
+      "decoupling_flag": false,
+      "btc_iv_vs_vix_sign": "flat"
+    },
+    "vol": {
+      "primary": "BTC",
+      "rv_ann_pct": 23.83,
+      "iv_ann_pct_end": 53.7,
+      "iv_ann_pct_start": 55.4,
+      "iv_chg_pct_pts": -1.7,
+      "iv_rv_spread_end": 29.87,
+      "iv_source": "Deribit",
+      "iv_currency": "BTC",
+      "rv_method": "log_return_stdev_sqrt_365",
+      "vix_ret_window_pct": 0.0,
+      "btc_iv_vs_vix_sign": "flat",
+      "iv_errors": null
+    },
+    "etf_flow": {
+      "status": "ok",
+      "provider": "farside_mirror",
+      "unit": "USD",
+      "authority": "community_aggregate",
+      "window": {
+        "start": "2026-11-23",
+        "end": "2026-11-29"
+      },
+      "assets": {
+        "BTC": {
+          "days": 4,
+          "net_sum_usd": -1643100000.0,
+          "cum_start_usd": 52341399999.99994,
+          "cum_end_usd": 51267999999.99993,
+          "inflow_days": 0,
+          "outflow_days": 4,
+          "max_day_net_usd": -231400000.0,
+          "max_day_date": "2026-11-24",
+          "min_day_net_usd": -569700000.0,
+          "min_day_date": "2026-11-23",
+          "last_day": "2026-11-27",
+          "last_net_usd": -389000000.0,
+          "last_aum_usd": null,
+          "channel": {
+            "id": "strong_outflow",
+            "zh": "强流出",
+            "en": "strong outflow"
+          },
+          "net_sum_display_zh": "-16.43 亿美金",
+          "net_sum_display_en": "-1.64B"
+        },
+        "ETH": {
+          "days": 4,
+          "net_sum_usd": -286900000.0,
+          "cum_start_usd": 11161500000.000011,
+          "cum_end_usd": 10959500000.000011,
+          "inflow_days": 0,
+          "outflow_days": 4,
+          "max_day_net_usd": -64100000.0,
+          "max_day_date": "2026-11-24",
+          "min_day_net_usd": -84900000.0,
+          "min_day_date": "2026-11-23",
+          "last_day": "2026-11-27",
+          "last_net_usd": -69400000.0,
+          "last_aum_usd": null,
+          "channel": {
+            "id": "mild_outflow",
+            "zh": "温和流出",
+            "en": "mild outflow"
+          },
+          "net_sum_display_zh": "-2.87 亿美金",
+          "net_sum_display_en": "-286.90M"
+        }
+      },
+      "errors": [
+        "etf_flow HTTP 401: https://bykaranteli.com/api/v1/public/datasets/etf-flows.csv",
+        "etf_flow_using_farside_mirror"
+      ],
+      "channel": {
+        "id": "strong_outflow",
+        "zh": "强流出",
+        "en": "strong outflow"
+      },
+      "note_zh": "美现货 ETF 合计净申赎（USD）。源 ByKaranteli 公开聚合（SoSo 类）· 非发行人官方 · 非 Datahub；并陈不焊死因果。",
+      "note_en": "US spot ETF aggregate net flow (USD) via ByKaranteli public aggregate; not issuer official; not Datahub."
+    }
+  },
+  "labels": {
+    "rules_version": "label_rules_v0",
+    "trend": {
+      "id": "chop_low",
+      "name_zh": "偏震荡",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.ret_window_pct",
+        "crypto.BTC.max_daily_ret_pct"
+      ]
+    },
+    "leverage": {
+      "id": "leverage_neutral",
+      "name_zh": "杠杆中性",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.funding_end",
+        "crypto.BTC.oi_chg_pct",
+        "crypto.BTC.liq_peak_vs_median"
+      ]
+    },
+    "vol": {
+      "id": "mid",
+      "name_zh": "中等波动",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.realized_vol_ann_pct_approx",
+        "crypto.BTC.rv_ann_pct",
+        "crypto.BTC.max_daily_ret_pct"
+      ]
+    },
+    "vol_premium": {
+      "id": "iv_rich",
+      "name_zh": "期权偏贵（IV 相对 RV 溢价）",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.iv_ann_pct_end",
+        "crypto.BTC.rv_ann_pct",
+        "crypto.BTC.iv_rv_spread_end"
+      ],
+      "spread_pct_pts": 29.87
+    },
+    "tradfi_link": {
+      "id": "crypto_idiosyncratic",
+      "name_zh": "加密偏独立",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.ret_window_pct",
+        "tradfi.ES.ret_window_pct",
+        "cross.decoupling_flag"
+      ]
+    },
+    "attention_suggestion": {
+      "id": "S1",
+      "name_zh": "记一笔",
+      "by": "rules"
+    }
+  },
+  "trigger": null,
+  "diff": {
+    "has_previous": true,
+    "previous_report_id": "weekly_20261116_20261122",
+    "label_changes": [
+      {
+        "dim": "trend",
+        "from_id": "chop_high",
+        "to_id": "chop_low",
+        "from_zh": "高位震荡",
+        "to_zh": "偏震荡"
+      },
+      {
+        "dim": "leverage",
+        "from_id": "two_sided_churn",
+        "to_id": "leverage_neutral",
+        "from_zh": "价格动而 OI 变化有限（换手/挤压可能）",
+        "to_zh": "杠杆中性"
+      },
+      {
+        "dim": "vol",
+        "from_id": "high",
+        "to_id": "mid",
+        "from_zh": "高实现波动",
+        "to_zh": "中等波动"
+      },
+      {
+        "dim": "tradfi_link",
+        "from_id": "risk_off_sync",
+        "to_id": "crypto_idiosyncratic",
+        "from_zh": "同向 risk-off",
+        "to_zh": "加密偏独立"
+      }
+    ],
+    "feature_deltas": [],
+    "open_watch_items_from_prev": [
+      {
+        "id": "w1",
+        "text": {
+          "zh": "BTC 现货 ETF 净流是否从「强流出」转为单日净流入增多或周净流出明显收窄（对照本周 -12.45 亿与 4 出 1 进）。",
+          "en": "Whether BTC spot ETF net flow shifts from strong outflow toward more inflow days or a clearly smaller weekly net drain (vs this week’s -1.25B and 4 out / 1 in)."
+        },
+        "watchable": true,
+        "template_hint": "etf_flow_flip",
+        "rationale_zh": "本周强流出与 risk-off 同框，若流出持续性减弱，是检验现货通道压力是否缓和的直接哨点。",
+        "source": "llm_narrative"
+      },
+      {
+        "id": "w2",
+        "text": {
+          "zh": "IV-RV 价差是否仍维持溢价（本周末约 +6.7 pp），或在高 RV 之后出现 IV 回落、溢价收窄甚至转折价。",
+          "en": "Whether the IV-RV spread stays rich (about +6.7 pp at week-end) or IV cools after high RV so the premium narrows or flips to discount."
+        },
+        "watchable": true,
+        "template_hint": "iv_still_rich",
+        "rationale_zh": "下跌后保险仍偏贵是本周特征；溢价能否消化直接关系到下一阶段波动定价是否仍紧。",
+        "source": "llm_narrative"
+      },
+      {
+        "id": "w3",
+        "text": {
+          "zh": "OI 在下一轮明显价格波动中是否仍接近零变化，或转为显著上升/下降，以确认换手标签是否升级为净加/减杠杆。",
+          "en": "Whether OI remains near-unchanged on the next clear price swing or shifts to a material rise/fall, testing if churn upgrades into net leverage add/remove."
+        },
+        "watchable": true,
+        "template_hint": "decouple_persist",
+        "rationale_zh": "本周价动 OI 不动是核心杠杆矛盾；后续 OI 路径可验证是持续换手还是酝酿出清/重建。",
+        "source": "llm_narrative"
+      }
+    ]
+  },
+  "lexicon": {
+    "version": "lexicon_v0_bilingual",
+    "terms": {
+      "funding_rate": {
+        "name_zh": "资金费率",
+        "name_en": "Funding Rate",
+        "one_liner": "永续合约里多头与空头之间定期支付的「租金」。",
+        "one_liner_en": "The periodic payment between longs and shorts on perpetual futures.",
+        "detail_zh": "正费率通常表示多头向空头付费、市场偏多；如 0.0001≈0.01%/期。",
+        "common_misread": "费率略正 ≠ 一定会大涨。"
+      },
+      "open_interest": {
+        "name_zh": "未平仓量",
+        "name_en": "Open Interest (OI)",
+        "one_liner": "尚未平掉的衍生品合约总量。",
+        "one_liner_en": "Total outstanding derivative contracts not yet closed.",
+        "common_misread": "OI 单独升降不能直接当多空人数。"
+      },
+      "liquidation": {
+        "name_zh": "强制平仓 / 清算",
+        "name_en": "Liquidation",
+        "one_liner": "保证金不足时仓位被强平，可能加剧短时波动。",
+        "one_liner_en": "Forced close when margin is insufficient; can amplify short-term moves.",
+        "common_misread": "清算量大 ≠ 趋势一定延续。"
+      },
+      "basis": {
+        "name_zh": "基差",
+        "name_en": "Basis (mark − index)",
+        "one_liner": "衍生品标记价格相对现货指数的偏离。",
+        "one_liner_en": "Gap between mark price and the spot index."
+      },
+      "realized_vol": {
+        "name_zh": "已实现波动 / 历史波动",
+        "name_en": "Realized Volatility (RV / HV)",
+        "one_liner": "后视镜：价格已经抖得有多厉害（用历史收益率算）。",
+        "one_liner_en": "Rear-view mirror: how much price already moved (from past returns).",
+        "detail_zh": "本报告默认用窗口内日对数收益标准差 × √365，年化百分比近似。",
+        "common_misread": "RV 高 ≠ 未来一定继续高。"
+      },
+      "implied_vol": {
+        "name_zh": "隐含波动率",
+        "name_en": "Implied Volatility (IV)",
+        "one_liner": "保险报价：期权市场定价觉得未来会抖多厉害。",
+        "one_liner_en": "Insurance quote: option market's priced future volatility.",
+        "detail_zh": "本报告主序列为 Deribit 波动指数（DVOL 类），单位为年化 %。",
+        "common_misread": "IV 高 ≠ 该买/卖期权；只描述保险费贵贱环境。"
+      },
+      "vol_premium": {
+        "name_zh": "波动溢价（IV 相对 RV）",
+        "name_en": "Volatility Risk Premium (IV vs RV)",
+        "one_liner": "保险费相对「刚实现的颠簸」是贵了还是便宜了（常用 IV−RV）。",
+        "one_liner_en": "Whether option insurance is rich or cheap vs just-realized moves (IV − RV).",
+        "common_misread": "溢价/折价是环境描述，不是买卖信号。"
+      },
+      "dvol": {
+        "name_zh": "波动率指数（DVOL 类）",
+        "name_en": "Volatility Index (DVOL-class)",
+        "one_liner": "交易所/Deribit 公布的加密「保险费温度计」，角色类似美股 VIX，但不是同一个数。",
+        "one_liner_en": "Crypto options vol gauge (Deribit DVOL-class); similar role to VIX, not the same number."
+      },
+      "risk_on": {
+        "name_zh": "风险偏好升温",
+        "name_en": "Risk-on",
+        "one_liner": "资金更愿意买高风险资产。",
+        "one_liner_en": "Investors favor riskier assets."
+      },
+      "risk_off": {
+        "name_zh": "风险偏好降温",
+        "name_en": "Risk-off",
+        "one_liner": "资金偏向避险、降低风险敞口。",
+        "one_liner_en": "Investors reduce risk and seek safety."
+      },
+      "etf_net_flow": {
+        "name_zh": "ETF 净申赎 / 净流入",
+        "name_en": "ETF Net Creation/Redemption (Net Flow)",
+        "one_liner": "美现货加密 ETF 当天合计有多少钱净申购或净赎回（不是 ETF 股价涨跌）。",
+        "one_liner_en": "Aggregate US spot crypto ETF net creations/redemptions that day — not the ETF share price move.",
+        "detail_zh": "本报告默认用 ByKaranteli 公开聚合（SoSo 类汇编），单位美元；非发行人官方、非 Datahub。当日读数可能事后修订。",
+        "common_misread": "净流入 ≠ 当天链上买盘一一对应，也 ≠ 必然涨跌。"
+      },
+      "decoupling": {
+        "name_zh": "脱钩",
+        "name_en": "Decoupling",
+        "one_liner": "加密与美股等传统资产方向不一致。",
+        "one_liner_en": "Crypto moves differently from traditional assets (e.g. US equities)."
+      },
+      "VIX": {
+        "name_zh": "恐慌指数",
+        "name_en": "VIX",
+        "one_liner": "美股近月波动的「保险费」温度计。",
+        "one_liner_en": "A gauge of near-term expected US equity volatility."
+      },
+      "DXY": {
+        "name_zh": "美元指数",
+        "name_en": "US Dollar Index (DXY)",
+        "one_liner": "美元相对一篮子货币的强弱。",
+        "one_liner_en": "Strength of the USD versus a basket of currencies."
+      },
+      "US10Y": {
+        "name_zh": "美国十年期国债收益率",
+        "name_en": "US 10Y Treasury Yield",
+        "one_liner": "长端利率锚之一。",
+        "one_liner_en": "A key long-term interest-rate benchmark."
+      },
+      "ES": {
+        "name_zh": "标普500期货",
+        "name_en": "S&P 500 Futures (ES)",
+        "one_liner": "美股大盘风险偏好代理。",
+        "one_liner_en": "Proxy for broad US equity risk appetite."
+      },
+      "NQ": {
+        "name_zh": "纳指期货",
+        "name_en": "Nasdaq 100 Futures (NQ)",
+        "one_liner": "美股科技/高beta 代理。",
+        "one_liner_en": "Proxy for US tech / high-beta risk appetite."
+      },
+      "GOLD": {
+        "name_zh": "黄金",
+        "name_en": "Gold",
+        "one_liner": "传统避险与货币属性资产。",
+        "one_liner_en": "Traditional safe-haven and monetary asset."
+      },
+      "attention": {
+        "name_zh": "关注等级",
+        "name_en": "Attention Level",
+        "one_liner": "今天要不要多看一眼（不是买卖建议）。",
+        "one_liner_en": "How much attention this period deserves (not trading advice)."
+      },
+      "watch_item": {
+        "name_zh": "观察点",
+        "name_en": "Watch Item",
+        "one_liner": "下期要回来核对的问题。",
+        "one_liner_en": "A checkpoint to revisit next period."
+      }
+    },
+    "labels_en": {
+      "strong_uptrend": "Strong Uptrend",
+      "strong_downtrend": "Strong Downtrend",
+      "chop_high": "Choppy / Wide Range",
+      "chop_low": "Mild Chop",
+      "low_vol_grind": "Low-Vol Grind",
+      "trend_break": "Trend Break",
+      "data_insufficient": "Insufficient Data",
+      "liquidation_driven_squeeze": "Liquidation-Driven Squeeze",
+      "crowded_long": "Crowded Long",
+      "crowded_short": "Crowded Short",
+      "two_sided_churn": "Two-Sided Churn",
+      "leverage_neutral": "Leverage Neutral",
+      "high": "High Realized Vol",
+      "mid": "Medium Vol",
+      "low": "Low Vol",
+      "spike": "Vol Spike",
+      "iv_rich": "IV Rich (vs RV)",
+      "iv_fair": "IV Fair (vs RV)",
+      "iv_cheap": "IV Cheap (vs RV)",
+      "unknown": "Unknown",
+      "decoupled_crypto_up_equity_down": "Decoupled: Crypto Up / Equities Down",
+      "decoupled_crypto_down_equity_up": "Decoupled: Crypto Down / Equities Up",
+      "risk_on_sync": "Risk-On Sync",
+      "risk_off_sync": "Risk-Off Sync",
+      "crypto_idiosyncratic": "Crypto-Idiosyncratic",
+      "tradfi_leads": "TradFi Leads",
+      "S0": "S0 Skip",
+      "S1": "S1 Note",
+      "S2": "S2 Worth a Look",
+      "S3": "S3 Priority Today"
+    },
+    "ui": {
+      "trend": [
+        "趋势质地",
+        "Trend Regime"
+      ],
+      "leverage": [
+        "杠杆结构",
+        "Leverage Structure"
+      ],
+      "vol": [
+        "波动",
+        "Volatility"
+      ],
+      "vol_premium": [
+        "IV 溢价",
+        "IV Premium"
+      ],
+      "tradfi_link": [
+        "传统联动",
+        "TradFi Link"
+      ],
+      "plain": [
+        "小白",
+        "Beginner"
+      ],
+      "tech": [
+        "技术",
+        "Technical"
+      ],
+      "all": [
+        "全部",
+        "All"
+      ],
+      "l0": [
+        "30秒",
+        "30s"
+      ],
+      "compare": [
+        "一页对照",
+        "One-Page Compare"
+      ],
+      "path": [
+        "价格路径",
+        "Price Path"
+      ],
+      "leverage_section": [
+        "杠杆结构",
+        "Leverage Structure"
+      ],
+      "vol_section": [
+        "波动环境",
+        "Volatility Regime"
+      ],
+      "etf_section": [
+        "ETF 现货通道",
+        "ETF Spot Channel"
+      ],
+      "tradfi_section": [
+        "传统市场",
+        "Traditional Markets"
+      ],
+      "conclusions": [
+        "三句结论",
+        "Three Takeaways"
+      ],
+      "strategy_env": [
+        "策略环境",
+        "Strategy backdrop"
+      ],
+      "week_diff": [
+        "与上周对比",
+        "vs Last week"
+      ],
+      "watch_items": [
+        "观察点",
+        "Watch Items"
+      ],
+      "attention": [
+        "关注等级",
+        "Attention Level"
+      ],
+      "ask": [
+        "问潮观",
+        "Ask Tidewatch"
+      ],
+      "theme": [
+        "色调",
+        "Theme"
+      ],
+      "data_notes": [
+        "数据脚注",
+        "Data Footnotes"
+      ],
+      "what": [
+        "是什么",
+        "What"
+      ],
+      "change": [
+        "怎么变",
+        "Change"
+      ],
+      "means": [
+        "意味什么",
+        "Why it matters"
+      ],
+      "vs_crypto": [
+        "和加密",
+        "vs Crypto"
+      ],
+      "site_home": [
+        "周报集锦",
+        "Weekly archive"
+      ]
+    },
+    "tradfi_cards": {
+      "ES": {
+        "what": "标普500股指期货",
+        "what_en": "S&P 500 index futures",
+        "generic_means_up": "风险偏好升温",
+        "generic_means_up_en": "Risk-on appetite rising",
+        "generic_means_down": "风险偏好降温",
+        "generic_means_down_en": "Risk-off appetite cooling",
+        "caveat": "与加密可脱钩",
+        "caveat_en": "Can decouple from crypto"
+      },
+      "NQ": {
+        "what": "纳斯达克100期货",
+        "what_en": "Nasdaq 100 futures",
+        "generic_means_up": "科技风险偏好升温",
+        "generic_means_up_en": "Tech risk appetite rising",
+        "generic_means_down": "高beta 承压",
+        "generic_means_down_en": "High-beta under pressure",
+        "caveat": "与 BTC 相关常强于 ES，但非定律",
+        "caveat_en": "Often tighter with BTC than ES, not a law"
+      },
+      "VIX": {
+        "what": "美股隐含波动指数 VIX",
+        "what_en": "US equity implied volatility index (VIX)",
+        "generic_means_up": "定价的紧张度上升",
+        "generic_means_up_en": "Priced stress rising",
+        "generic_means_down": "紧张度缓解",
+        "generic_means_down_en": "Stress easing",
+        "caveat": "中低位徘徊时解读权重应降低",
+        "caveat_en": "At mid/low levels, down-weight the signal"
+      },
+      "DXY": {
+        "what": "美元指数",
+        "what_en": "US Dollar Index",
+        "generic_means_up": "美元走强",
+        "generic_means_up_en": "USD stronger",
+        "generic_means_down": "美元走弱",
+        "generic_means_down_en": "USD weaker",
+        "caveat": "单日噪声大",
+        "caveat_en": "Noisy day-to-day"
+      },
+      "US10Y": {
+        "what": "10Y 美债收益率",
+        "what_en": "US 10-year Treasury yield",
+        "generic_means_up": "折现率压力上升",
+        "generic_means_up_en": "Discount-rate pressure rising",
+        "generic_means_down": "压力缓解",
+        "generic_means_down_en": "Pressure easing",
+        "caveat": "与 BTC 无锁死因果",
+        "caveat_en": "No locked causality with BTC"
+      },
+      "GOLD": {
+        "what": "黄金",
+        "what_en": "Gold",
+        "generic_means_up": "避险或货币宽松叙事",
+        "generic_means_up_en": "Safe-haven or easing narrative",
+        "generic_means_down": "上述叙事减弱",
+        "generic_means_down_en": "Those narratives fading",
+        "caveat": "可与 BTC 同涨仍属不同逻辑",
+        "caveat_en": "Can rise with BTC yet different drivers"
+      }
+    }
+  },
+  "writing_rules": {
+    "language": "zh-CN",
+    "no_fabricated_numbers": true,
+    "no_investment_advice": true,
+    "must_use_labels": true,
+    "section_order": "conclusion_then_chart_then_evidence_then_plain",
+    "plain_first_acronym": true,
+    "max_watch_items": 3,
+    "forbidden_phrases": [
+      "建议买入",
+      "建议卖出",
+      "必涨",
+      "稳赚"
+    ]
+  },
+  "qa_policy": {
+    "enabled": true,
+    "mode": "hybrid",
+    "allow_web": false,
+    "allow_other_reports": false,
+    "max_turns_per_session": 20,
+    "max_question_chars": 2000,
+    "answer_language": "zh-CN",
+    "must_cite_context_keys": true,
+    "on_unknown": "say_not_in_report_and_suggest_what_is_available",
+    "show_entry_in_html": true,
+    "entry_placeholder": "复制报告里看不懂的句子，或直接问：例如「资金费率是什么意思？」"
+  },
+  "output_contract": {
+    "narrative_schema_version": "narrative_v0.1",
+    "required_top_level": [
+      "l0",
+      "labels_plain",
+      "sections"
+    ]
+  },
+  "sample_quality": {
+    "crypto_datahub": true,
+    "tradfi_datahub": false,
+    "tradfi_fallback": "yahoo",
+    "labels": "label_rules_v0",
+    "ready_for_llm_narrative": true,
+    "pipeline": "tidewatch_v0"
+  },
+  "strategy_env": {
+    "version": "strategy_env_v0",
+    "enabled": true,
+    "primary": "BTC",
+    "families": [
+      {
+        "id": "trend_following",
+        "name": {
+          "zh": "趋势跟踪类",
+          "en": "Trend-following"
+        },
+        "status": "mismatch",
+        "why": {
+          "zh": "趋势标签为「偏震荡」，缺少清晰单边趋势条件。",
+          "en": "Trend label “chop_low” lacks a clear one-way trend condition."
+        },
+        "note": null,
+        "evidence": [
+          "labels.trend",
+          "crypto.BTC.ret_window_pct"
+        ]
+      },
+      {
+        "id": "mean_reversion",
+        "name": {
+          "zh": "震荡/均值回归类",
+          "en": "Mean-reversion / range"
+        },
+        "status": "match",
+        "why": {
+          "zh": "趋势偏震荡/磨盘（偏震荡），更接近区间来回而非单边趋势条件。",
+          "en": "Trend reads choppy/grind (chop_low); closer to range-bound than one-way trend."
+        },
+        "note": null,
+        "evidence": [
+          "labels.trend",
+          "labels.vol"
+        ]
+      },
+      {
+        "id": "vol_harvest",
+        "name": {
+          "zh": "波动收割/卖保费类环境",
+          "en": "Vol-harvest / premium backdrop"
+        },
+        "status": "match",
+        "why": {
+          "zh": "IV 相对 RV 偏贵（期权偏贵（IV 相对 RV 溢价）），且实现波动未标成极端高波——讨论「保险偏贵/收保费」类环境时条件更常被提起。",
+          "en": "IV rich vs RV (iv_rich) and realized vol not extreme-high — a backdrop often discussed for “premium harvesting” *environments*."
+        },
+        "note": {
+          "zh": "仅描述期权保险费相对实现波动的环境，不是买卖期权或任何产品的建议。",
+          "en": "Describes insurance-vs-realized backdrop only — not advice to trade options or any product."
+        },
+        "evidence": [
+          "labels.vol_premium",
+          "labels.vol",
+          "crypto.BTC.iv_rv_spread_end"
+        ]
+      }
+    ],
+    "matched": [
+      {
+        "id": "mean_reversion",
+        "name": {
+          "zh": "震荡/均值回归类",
+          "en": "Mean-reversion / range"
+        },
+        "status": "match",
+        "why": {
+          "zh": "趋势偏震荡/磨盘（偏震荡），更接近区间来回而非单边趋势条件。",
+          "en": "Trend reads choppy/grind (chop_low); closer to range-bound than one-way trend."
+        },
+        "note": null,
+        "evidence": [
+          "labels.trend",
+          "labels.vol"
+        ]
+      },
+      {
+        "id": "vol_harvest",
+        "name": {
+          "zh": "波动收割/卖保费类环境",
+          "en": "Vol-harvest / premium backdrop"
+        },
+        "status": "match",
+        "why": {
+          "zh": "IV 相对 RV 偏贵（期权偏贵（IV 相对 RV 溢价）），且实现波动未标成极端高波——讨论「保险偏贵/收保费」类环境时条件更常被提起。",
+          "en": "IV rich vs RV (iv_rich) and realized vol not extreme-high — a backdrop often discussed for “premium harvesting” *environments*."
+        },
+        "note": {
+          "zh": "仅描述期权保险费相对实现波动的环境，不是买卖期权或任何产品的建议。",
+          "en": "Describes insurance-vs-realized backdrop only — not advice to trade options or any product."
+        },
+        "evidence": [
+          "labels.vol_premium",
+          "labels.vol",
+          "crypto.BTC.iv_rv_spread_end"
+        ]
+      }
+    ],
+    "mismatched": [
+      {
+        "id": "trend_following",
+        "name": {
+          "zh": "趋势跟踪类",
+          "en": "Trend-following"
+        },
+        "status": "mismatch",
+        "why": {
+          "zh": "趋势标签为「偏震荡」，缺少清晰单边趋势条件。",
+          "en": "Trend label “chop_low” lacks a clear one-way trend condition."
+        },
+        "note": null,
+        "evidence": [
+          "labels.trend",
+          "crypto.BTC.ret_window_pct"
+        ]
+      }
+    ],
+    "neutral": [],
+    "disclaimer": {
+      "zh": "策略环境 = 条件匹配度，不是投资建议；不推荐具体产品，不给出仓位。",
+      "en": "Strategy backdrop = condition fit, not investment advice; no products, no position sizes."
+    }
+  },
+  "week_diff": {
+    "has_previous": true,
+    "previous_report_id": "weekly_20261116_20261122",
+    "previous_href": "./weekly_20261116_20261122.html",
+    "previous_window": {
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "label": "2026-11-16～2026-11-22",
+      "incomplete_end": false
+    },
+    "summary": {
+      "zh": "BTC 收益 -6.2%→-2.1%；标签变化：趋势、杠杆、实现波动、传统联动；BTC ETF 净流 -12.45 亿美金→-16.43 亿美金。",
+      "en": "BTC return -6.2%→-2.1%; label shifts: Trend, Leverage, Realized vol, TradFi link; BTC ETF net -1.25B→-1.64B."
+    },
+    "rows": [
+      {
+        "dim": {
+          "zh": "BTC 窗口收益 %",
+          "en": "BTC window return %"
+        },
+        "current": "-2.1",
+        "previous": "-6.2",
+        "delta": "+4.2",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "ETH 窗口收益 %",
+          "en": "ETH window return %"
+        },
+        "current": "-4.0",
+        "previous": "-6.0",
+        "delta": "+2.1",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "趋势",
+          "en": "Trend"
+        },
+        "current": {
+          "zh": "偏震荡",
+          "en": "chop_low"
+        },
+        "previous": {
+          "zh": "高位震荡",
+          "en": "chop_high"
+        },
+        "changed": true,
+        "kind": "label",
+        "from_id": "chop_high",
+        "to_id": "chop_low"
+      },
+      {
+        "dim": {
+          "zh": "杠杆",
+          "en": "Leverage"
+        },
+        "current": {
+          "zh": "杠杆中性",
+          "en": "leverage_neutral"
+        },
+        "previous": {
+          "zh": "价格动而 OI 变化有限（换手/挤压可能）",
+          "en": "two_sided_churn"
+        },
+        "changed": true,
+        "kind": "label",
+        "from_id": "two_sided_churn",
+        "to_id": "leverage_neutral"
+      },
+      {
+        "dim": {
+          "zh": "实现波动",
+          "en": "Realized vol"
+        },
+        "current": {
+          "zh": "中等波动",
+          "en": "mid"
+        },
+        "previous": {
+          "zh": "高实现波动",
+          "en": "high"
+        },
+        "changed": true,
+        "kind": "label",
+        "from_id": "high",
+        "to_id": "mid"
+      },
+      {
+        "dim": {
+          "zh": "IV 溢价",
+          "en": "IV premium"
+        },
+        "current": {
+          "zh": "期权偏贵（IV 相对 RV 溢价）",
+          "en": "iv_rich"
+        },
+        "previous": {
+          "zh": "期权偏贵（IV 相对 RV 溢价）",
+          "en": "iv_rich"
+        },
+        "changed": false,
+        "kind": "label",
+        "from_id": "iv_rich",
+        "to_id": "iv_rich"
+      },
+      {
+        "dim": {
+          "zh": "传统联动",
+          "en": "TradFi link"
+        },
+        "current": {
+          "zh": "加密偏独立",
+          "en": "crypto_idiosyncratic"
+        },
+        "previous": {
+          "zh": "同向 risk-off",
+          "en": "risk_off_sync"
+        },
+        "changed": true,
+        "kind": "label",
+        "from_id": "risk_off_sync",
+        "to_id": "crypto_idiosyncratic"
+      },
+      {
+        "dim": {
+          "zh": "RV 年化 %",
+          "en": "RV ann. %"
+        },
+        "current": "23.8",
+        "previous": "48.7",
+        "delta": "-24.8",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "IV 期末 %",
+          "en": "IV end %"
+        },
+        "current": "53.7",
+        "previous": "55.4",
+        "delta": "-1.7",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "IV−RV",
+          "en": "IV−RV"
+        },
+        "current": "+29.9",
+        "previous": "+6.7",
+        "delta": "+23.1",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "Funding 年化 %",
+          "en": "Funding ann. %"
+        },
+        "current": "+7.17",
+        "previous": "+2.47",
+        "delta": "+4.70",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "OI 变化 %",
+          "en": "OI chg %"
+        },
+        "current": "+6.9",
+        "previous": "-0.4",
+        "delta": "+7.3",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "永续成交额（周合计）",
+          "en": "Perp turnover (week sum)"
+        },
+        "current": {
+          "zh": "889.35 亿美金",
+          "en": "88.93B"
+        },
+        "previous": {
+          "zh": "1123.69 亿美金",
+          "en": "112.37B"
+        },
+        "delta": "-20.9%",
+        "kind": "num",
+        "note": {
+          "zh": "活跃度·非多空",
+          "en": "activity·not L/S"
+        }
+      },
+      {
+        "dim": {
+          "zh": "现货成交额（周合计）",
+          "en": "Spot turnover (week sum)"
+        },
+        "current": {
+          "zh": "84.19 亿美金",
+          "en": "8.42B"
+        },
+        "previous": {
+          "zh": "120.14 亿美金",
+          "en": "12.01B"
+        },
+        "delta": "-29.9%",
+        "kind": "num",
+        "note": {
+          "zh": "活跃度·非多空",
+          "en": "activity·not L/S"
+        }
+      },
+      {
+        "dim": {
+          "zh": "BTC ETF 周净流",
+          "en": "BTC ETF week net"
+        },
+        "current": {
+          "zh": "-16.43 亿美金",
+          "en": "-1.64B"
+        },
+        "previous": {
+          "zh": "-12.45 亿美金",
+          "en": "-1.25B"
+        },
+        "delta": {
+          "zh": "-3.98 亿美金",
+          "en": "-397.80M"
+        },
+        "kind": "etf"
+      },
+      {
+        "dim": {
+          "zh": "ETH ETF 周净流",
+          "en": "ETH ETF week net"
+        },
+        "current": {
+          "zh": "-2.87 亿美金",
+          "en": "-286.90M"
+        },
+        "previous": {
+          "zh": "-2.22 亿美金",
+          "en": "-221.70M"
+        },
+        "delta": {
+          "zh": "-65.20 百万美金",
+          "en": "-65.20M"
+        },
+        "kind": "etf"
+      },
+      {
+        "dim": {
+          "zh": "ETF 通道姿态",
+          "en": "ETF channel stance"
+        },
+        "current": {
+          "zh": "强流出",
+          "en": "strong outflow"
+        },
+        "previous": {
+          "zh": "强流出",
+          "en": "strong outflow"
+        },
+        "changed": false,
+        "kind": "label",
+        "from_id": "strong_outflow",
+        "to_id": "strong_outflow"
+      },
+      {
+        "dim": {
+          "zh": "ES 窗口 %",
+          "en": "ES window %"
+        },
+        "current": "+5.4",
+        "previous": "-8.5",
+        "delta": "+13.9",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "NQ 窗口 %",
+          "en": "NQ window %"
+        },
+        "current": "+0.0",
+        "previous": "-10.4",
+        "delta": "+10.4",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "VIX 窗口 %",
+          "en": "VIX window %"
+        },
+        "current": "+0.0",
+        "previous": "+86.0",
+        "delta": "-86.0",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "DXY 窗口 %",
+          "en": "DXY window %"
+        },
+        "current": "+0.0",
+        "previous": "+0.4",
+        "delta": "-0.4",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "US10Y 变化 bp",
+          "en": "US10Y chg bp"
+        },
+        "current": "+0.0",
+        "previous": "-24.2",
+        "delta": "+24.2",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "GOLD 窗口 %",
+          "en": "GOLD window %"
+        },
+        "current": "+0.0",
+        "previous": "-9.5",
+        "delta": "+9.5",
+        "kind": "num"
+      },
+      {
+        "dim": {
+          "zh": "关注等级",
+          "en": "Attention"
+        },
+        "current": "S1",
+        "previous": "S1",
+        "changed": false,
+        "kind": "attention"
+      }
+    ]
+  },
+  "tide_notes": {
+    "enabled": true,
+    "resolved_watches": [],
+    "echo_preview": [
+      {
+        "id": "pin_c0800f97-5f10-4b77-855b-23a6cb72cdc8_weekly_20261123_20261129",
+        "kind": "pin_hit",
+        "priority": 2,
+        "title_zh": "钉碰撞",
+        "title_en": "Pin echo",
+        "body_zh": "本周再现 crypto_idiosyncratic · 你曾问：杠杆面呈清算驱动上涨段挤压迹象：OI 小幅升、费率温和，清算峰值与偏热永续成交额并陈，拥挤更多经出清体现。  这句话怎么",
+        "body_en": "Tags back: crypto_idiosyncratic",
+        "ref_id": "c0800f97-5f10-4b77-855b-23a6cb72cdc8",
+        "hits": [
+          "crypto_idiosyncratic"
+        ],
+        "cta": [
+          {
+            "type": "open_pin",
+            "id": "c0800f97-5f10-4b77-855b-23a6cb72cdc8"
+          },
+          {
+            "type": "scroll",
+            "anchor": "sec-vol"
+          }
+        ]
+      }
+    ],
+    "weekly_words": [
+      {
+        "id": "crypto_idiosyncratic",
+        "zh": "crypto_idiosyncratic",
+        "en": "crypto_idiosyncratic",
+        "one_liner": ""
+      },
+      {
+        "id": "open_interest",
+        "zh": "未平仓量",
+        "en": "Open Interest (OI)",
+        "one_liner": "尚未平掉的衍生品合约总量。"
+      },
+      {
+        "id": "liquidation",
+        "zh": "强制平仓 / 清算",
+        "en": "Liquidation",
+        "one_liner": "保证金不足时仓位被强平，可能加剧短时波动。"
+      }
+    ]
+  }
+}

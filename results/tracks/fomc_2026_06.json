@@ -5,7 +5,7 @@
   "name_en": "FOMC policy decision",
   "series": "fomc",
   "template_id": "fomc",
-  "status_zh": "反应中（数据至 T+160/3）",
+  "status_zh": "反应中（数据至 T+166/3）",
   "result_ok": true,
   "result_block": {
     "ok": true,
@@ -101,17 +101,17 @@
     "event_id": "fomc_2026_06",
     "event_date": "2026-06-17",
     "name_zh": "FOMC 利率决议",
-    "data_as_of": "2026-11-24",
-    "calendar_today": "2026-11-25",
+    "data_as_of": "2026-11-30",
+    "calendar_today": "2026-12-01",
     "terminal": true,
     "has_sep": false,
     "phase": "post_window",
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 3.5–3.75%",
-    "lead_zh": "偏松一档，联邦基金利率走廊下移约25bp至3.5–3.75%。",
-    "primer_zh": "FOMC每年约召开8次，主要定联邦基金利率走廊并发布声明。本次已将走廊自3.75–4%下移至3.5–3.75%，动作降息约25bp。声明强调通胀仍偏高，并指向更快回到2%物价目标。下一钉为2026-07-29的FOMC利率决议。",
-    "attitude_zh": "偏松一档：走廊下移约25bp至3.5–3.75%，声明仍点出通胀偏高并指向更快回到2%目标。",
+    "lead_zh": "美联储降息约25bp，联邦基金利率走廊下移至3.5–3.75%，态度偏松一档。",
+    "primer_zh": "FOMC一年大约开8次会，每次主要定联邦基金利率走廊并发布声明。本次已将走廊从3.75–4%下调至3.5–3.75%。下一钉是2026-07-29的FOMC利率决议。",
+    "attitude_zh": "偏松一档：走廊下移约25bp至3.5–3.75%，声明强调通胀仍偏高并指向更快回到2%物价目标。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -130,9 +130,9 @@
         "text": "2025-12-11"
       }
     ],
-    "narrative_zh": "决议日落定：走廊由上次3.75–4%下调至本次3.5–3.75%，降息约25bp。\n当日量价同步可见：BTC -1.77%，ETH -2.36%，永续OI -3.02%，BTC资金费率2.9%；标普ES -1.25%，VIX +12.37%，美元指数DXY +0.55%，BTC ETF -0.82亿。\n会前至会后并置，反应窗内风险资产与波动、美元同步走出上述幅度，走廊与声明已落地。",
-    "watch_zh": "盯新走廊3.5–3.75%是否站稳、声明后续表述、盘面量价能否消化T日幅度，以及下一钉2026-07-29决议。",
-    "status_zh": "反应中（数据至 T+160/3）",
+    "narrative_zh": "决议日落定：走廊由上次3.75–4%下移至本次3.5–3.75%，动作降息约25bp。\n当日量价同步：BTC -1.77%，ETH -2.36%，永续持仓OI -3.02%，BTC资金费率2.9%；标普ES -1.25%，VIX +12.37%，美元DXY +0.55%，BTC ETF净流出0.82亿。反应窗内风险资产与波动同步走弱。",
+    "watch_zh": "继续盯走廊与声明后续表述、盘面量价与波动、以及下一钉2026-07-29 FOMC利率决议。",
+    "status_zh": "反应中（数据至 T+166/3）",
     "stance": {
       "label_zh": "偏松一档",
       "detail_zh": "走廊下移约 25bp → 3.5–3.75%",
@@ -149,8 +149,8 @@
       "name_zh": "FOMC 利率决议"
     },
     "wide_table": {
-      "data_as_of": "2026-11-24",
-      "calendar_today": "2026-11-25",
+      "data_as_of": "2026-11-30",
+      "calendar_today": "2026-12-01",
       "event_date": "2026-06-17",
       "pre_n": 3,
       "post_n": 3,
@@ -282,7 +282,7 @@
       "Inflation remains elevated relative to the Committee's 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy. The Committee will deliver price stability."
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-11-25T02:39:13Z",
+    "generated_at": "2026-12-01T02:56:18Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -321,7 +321,7 @@
     }
   ],
   "href": "event_fomc_2026_06.html",
-  "generated_at": "2026-11-25T02:39:28Z",
-  "as_of": "2026-11-25",
-  "data_as_of": "2026-11-24"
+  "generated_at": "2026-12-01T02:56:32Z",
+  "as_of": "2026-12-01",
+  "data_as_of": "2026-11-30"
 }

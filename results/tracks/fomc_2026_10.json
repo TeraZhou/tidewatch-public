@@ -5,7 +5,7 @@
   "name_en": "FOMC policy decision",
   "series": "fomc",
   "template_id": "fomc",
-  "status_zh": "反应中（数据至 T+27/3）",
+  "status_zh": "反应中（数据至 T+33/3）",
   "result_ok": true,
   "result_block": {
     "ok": true,
@@ -102,17 +102,17 @@
     "event_id": "fomc_2026_10",
     "event_date": "2026-10-28",
     "name_zh": "FOMC 利率决议",
-    "data_as_of": "2026-11-24",
-    "calendar_today": "2026-11-25",
+    "data_as_of": "2026-11-30",
+    "calendar_today": "2026-12-01",
     "terminal": true,
     "has_sep": false,
     "phase": "post_window",
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 加息 25bp → 3.75–4%",
-    "lead_zh": "决议把走廊上移约25bp至3.75–4%，态度偏紧一档，声明仍强调通胀偏高、要更快回到2%目标。",
-    "primer_zh": "FOMC一年大约开八次会，主要定联邦基金利率走廊并发布声明。本次已从上次3.5–3.75%上调约25bp至3.75–4%。下一钉落在2026-12-09的FOMC利率决议。走廊与声明是当下主线，盘面量价只作对照。",
-    "attitude_zh": "偏紧一档：走廊上移约25bp至3.75–4%，声明强调通胀仍偏高、指向更快回到2%物价目标。",
+    "lead_zh": "美联储将走廊上移约25bp至3.75–4%，态度偏紧一档，声明强调通胀仍偏高、指向更快回到2%目标。",
+    "primer_zh": "FOMC一年大约开八次会，主要定联邦基金利率走廊并发布声明。本次决议把走廊从上次3.5–3.75%上移约25bp至3.75–4%。下一钉是2026-12-09的FOMC利率决议。会后反应窗重点看声明措辞与盘面量价衔接，不展开其他预测材料。",
+    "attitude_zh": "偏紧一档：上次走廊3.5–3.75%，本次上移约25bp至3.75–4%，声明强调通胀仍偏高并指向更快回到2%物价目标。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -131,9 +131,9 @@
         "text": "2026-09-17"
       }
     ],
-    "narrative_zh": "会前三天：T-3 BTC -0.91%、ETH -1.23%，永续成交55.4亿（-37.8%），OI -1.56%，BTC ETF净流出1.38亿；T-2成交回升至105.1亿（+89.8%）、OI +1.95%，资金费率升至10.9%，ES +0.72%、VIX -5.45%；T-1 BTC +0.95%、ETH +1.11%，成交82.4亿，ETF小幅流入0.24亿。决议日T本身BTC +0.54%、ETH +0.40%，成交94.1亿（+14.3%），OI +1.05%，ES微跌、VIX继续回落。\n会后反应窗：T+1 BTC -4.12%、ETH -4.51%，永续成交骤升至203.0亿（+115.6%），OI -1.04%，ES -1.44%、VIX +1.72%；T+2 BTC -0.80%、ETH -0.34%，成交仍高187.0亿，ETF净流出6.43亿，ES -1.81%、VIX +12.91%；T+3成交快速萎缩至39.6亿（-78.8%），BTC +0.28%、ETH +0.45%，波动与杠杆明显降温。会前偏震荡蓄势，会后首日量能与跌幅同步放大，随后成交回落、ETF流出加大。",
-    "watch_zh": "盯新走廊3.75–4%是否站稳、声明后续表述有无微调，以及永续成交/OI与BTC ETF流向能否从会后高波动里收敛；下一钉2026-12-09决议。",
-    "status_zh": "反应中（数据至 T+27/3）",
+    "narrative_zh": "会前三段：T-3 BTC -0.91%、ETH -1.23%，永续成交55.4亿（-37.8%），OI -1.56%，BTC ETF净流出1.38亿，VIX +2.21%。T-2 成交骤升至105.1亿（+89.8%），OI +1.95%，资金费率升至10.9%，BTC几乎走平、ETH -0.23%，ES +0.72%、VIX -5.45%。T-1 BTC +0.95%、ETH +1.11%，成交回落至82.4亿（-21.6%），ETF小幅流入0.24亿。\n决议日T：BTC +0.54%、ETH +0.40%，永续94.1亿（+14.3%），OI +1.05%，资金费率6.8%，ES -0.14%、VIX -3.48%、DXY -0.23%。\n会后并置：T+1 量能爆发至203.0亿（+115.6%），BTC -4.12%、ETH -4.51%，OI -1.04%，ES -1.44%、VIX +1.72%。T+2 成交仍高187.0亿（-7.8%），BTC -0.80%、ETH -0.34%，OI +1.62%，资金费率回到10.9%，ES -1.81%、VIX +12.91%，BTC ETF净流出6.43亿。T+3 成交骤降至39.6亿（-78.8%），BTC +0.28%、ETH +0.45%，OI +0.65%，费率维持10.9%。会前偏震荡蓄势、成交先缩后放；会后首日大跌放量，随后两日波动收敛但ETF流出与VIX抬升仍在表内可见。",
+    "watch_zh": "继续盯声明后续市场解读与通胀相关表述落地、BTC/ETH量价与永续成交及OI变化、ETF流向，以及下一钉2026-12-09 FOMC决议的走廊与声明。",
+    "status_zh": "反应中（数据至 T+33/3）",
     "stance": {
       "label_zh": "偏紧一档",
       "detail_zh": "上次 3.5–3.75%，走廊上移约 25bp → 3.75–4%",
@@ -150,8 +150,8 @@
       "name_zh": "FOMC 利率决议"
     },
     "wide_table": {
-      "data_as_of": "2026-11-24",
-      "calendar_today": "2026-11-25",
+      "data_as_of": "2026-11-30",
+      "calendar_today": "2026-12-01",
       "event_date": "2026-10-28",
       "pre_n": 3,
       "post_n": 3,
@@ -477,7 +477,7 @@
       "Voting against the monetary policy action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-11-25T02:40:04Z",
+    "generated_at": "2026-12-01T02:57:03Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -708,7 +708,7 @@
     }
   ],
   "href": "event_fomc_2026_10.html",
-  "generated_at": "2026-11-25T02:40:21Z",
-  "as_of": "2026-11-25",
-  "data_as_of": "2026-11-24"
+  "generated_at": "2026-12-01T02:57:24Z",
+  "as_of": "2026-12-01",
+  "data_as_of": "2026-11-30"
 }
