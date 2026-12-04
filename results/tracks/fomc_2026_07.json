@@ -5,7 +5,7 @@
   "name_en": "FOMC policy decision",
   "series": "fomc",
   "template_id": "fomc",
-  "status_zh": "反应中（数据至 T+126/3）",
+  "status_zh": "反应中（数据至 T+127/3）",
   "result_ok": true,
   "result_block": {
     "ok": true,
@@ -102,17 +102,17 @@
     "event_id": "fomc_2026_07",
     "event_date": "2026-07-29",
     "name_zh": "FOMC 利率决议",
-    "data_as_of": "2026-12-02",
-    "calendar_today": "2026-12-03",
+    "data_as_of": "2026-12-03",
+    "calendar_today": "2026-12-04",
     "terminal": true,
     "has_sep": false,
     "phase": "post_window",
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 3.5–3.75%",
-    "lead_zh": "美联储将利率走廊下移约25bp至3.5–3.75%，态度偏松一档。",
-    "primer_zh": "FOMC一年大约开8次会，主要定联邦基金利率走廊并发布声明。本次把走廊从上次的3.75–4%下调至3.5–3.75%，动作是降息约25bp。声明强调通胀仍偏高，指向更快回到2%物价目标。下一钉是2026年9月16日的FOMC利率决议。",
-    "attitude_zh": "偏松一档：走廊下移约25bp → 3.5–3.75%；声明仍点出通胀偏高、指向更快回到2%目标。",
+    "lead_zh": "美联储将利率走廊下移约25bp至3.5–3.75%，立场偏松一档。",
+    "primer_zh": "FOMC每年大约召开8次会议，每次主要确定联邦基金利率走廊并发布政策声明。本次把走廊从上次的3.75–4%下调至3.5–3.75%，动作是降息约25bp。声明强调通胀仍偏高，指向更快回到2%物价目标。下一场FOMC利率决议在2026年9月16日。",
+    "attitude_zh": "偏松一档：走廊下移约25bp → 3.5–3.75%。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -131,9 +131,9 @@
         "text": "2025-12-11"
       }
     ],
-    "narrative_zh": "决议落地：走廊由3.75–4%下移至3.5–3.75%，降息约25bp，生效标注为2025-12-11。\n决议日T当天量价：BTC +0.11%，ETH -0.60%，OI +1.06%，BTC资金费率9.2%；ES -1.53%，VIX +13.45%，DXY -0.57%；BTC ETF 0.32亿。风险资产与股指、波动率出现分化，美元小幅走弱。",
-    "watch_zh": "继续盯声明后续解读与传导、盘面BTC/ETH与OI、资金费率能否稳住，以及下一钉2026-09-16决议的走廊与声明。",
-    "status_zh": "反应中（数据至 T+126/3）",
+    "narrative_zh": "决议日T当日盘面：BTC +0.11%，ETH -0.60%；OI +1.06%，BTC资金费率9.2%。同步ES -1.53%，VIX +13.45%，DXY -0.57%，BTC ETF 0.32亿。\n走廊已从3.75–4%下移至3.5–3.75%，生效记录为2025-12-11；反应窗内风险资产与波动指标如上，量价幅度直接可见。",
+    "watch_zh": "继续盯声明措辞传导、盘面BTC/ETH与OI及VIX/ES延续，以及下一钉2026年9月16日FOMC走廊与声明。",
+    "status_zh": "反应中（数据至 T+127/3）",
     "stance": {
       "label_zh": "偏松一档",
       "detail_zh": "走廊下移约 25bp → 3.5–3.75%",
@@ -150,8 +150,8 @@
       "name_zh": "FOMC 利率决议"
     },
     "wide_table": {
-      "data_as_of": "2026-12-02",
-      "calendar_today": "2026-12-03",
+      "data_as_of": "2026-12-03",
+      "calendar_today": "2026-12-04",
       "event_date": "2026-07-29",
       "pre_n": 3,
       "post_n": 3,
@@ -285,7 +285,7 @@
       "Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-03T02:39:00Z",
+    "generated_at": "2026-12-04T07:48:52Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -324,7 +324,7 @@
     }
   ],
   "href": "event_fomc_2026_07.html",
-  "generated_at": "2026-12-03T02:39:16Z",
-  "as_of": "2026-12-03",
-  "data_as_of": "2026-12-02"
+  "generated_at": "2026-12-04T07:49:09Z",
+  "as_of": "2026-12-04",
+  "data_as_of": "2026-12-03"
 }
