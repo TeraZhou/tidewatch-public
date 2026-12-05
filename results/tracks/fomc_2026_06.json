@@ -109,9 +109,9 @@
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 3.5–3.75%",
-    "lead_zh": "美联储降息约25bp，走廊下移至3.5–3.75%，态度偏松一档。",
-    "primer_zh": "FOMC每年大约召开8次会议，主要标定联邦基金利率走廊并发布政策声明。本次将走廊从3.75–4%下移约25bp至3.5–3.75%，声明强调通胀仍偏高并指向更快回到2%物价目标。下一场FOMC利率决议在2026-07-29。",
-    "attitude_zh": "偏松一档：走廊下移约25bp → 3.5–3.75%。",
+    "lead_zh": "美联储将联邦基金利率走廊下调约25bp至3.5–3.75%，立场偏松一档。",
+    "primer_zh": "FOMC一年大约开8次会，每次定联邦基金利率走廊并发政策声明。本次走廊已从3.75–4%下移至3.5–3.75%。声明强调通胀仍偏高，并指向更快回到2%物价目标。下一场利率决议钉在2026年7月29日。",
+    "attitude_zh": "偏松一档：走廊下移约25bp至3.5–3.75%。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -130,8 +130,8 @@
         "text": "2025-12-11"
       }
     ],
-    "narrative_zh": "决议落地：上次走廊3.75–4%，本次3.5–3.75%，动作降息约25bp（生效标注2025-12-11）。\n决议日T盘面：BTC -1.77%，ETH -2.36%，OI -3.02%，BTC资金费率2.9%；ES -1.25%，VIX +12.37%，DXY +0.55%，BTC ETF -0.82亿。风险资产与股指同步回撤，波动与美元走强并存。",
-    "watch_zh": "继续盯声明措辞与通胀路径表述、利率走廊执行、盘面量价与资金费率、以及下一钉2026-07-29决议。",
+    "narrative_zh": "决议落地后反应窗内，风险资产与波动同步走弱：BTC跌1.77%、ETH跌2.36%，永续相关持仓OI降3.02%，BTC ETF录得-0.82亿净流出；美股ES跌1.25%，VIX升12.37%，美元指数DXY涨0.55%。\n走廊由上次3.75–4%下移约25bp至本次3.5–3.75%，生效标注为2025-12-11；声明侧仍点出通胀偏高并指向更快回到2%目标，与降息动作并置阅读。",
+    "watch_zh": "继续盯声明对通胀与2%目标的表述、盘面量价与资金续流，以及下一钉2026-07-29决议的走廊与声明。",
     "status_zh": "反应中（数据至 T+170/3）",
     "stance": {
       "label_zh": "偏松一档",
@@ -282,7 +282,7 @@
       "Inflation remains elevated relative to the Committee's 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy. The Committee will deliver price stability."
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-05T00:15:04Z",
+    "generated_at": "2026-12-05T02:39:11Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -321,7 +321,7 @@
     }
   ],
   "href": "event_fomc_2026_06.html",
-  "generated_at": "2026-12-05T00:15:13Z",
+  "generated_at": "2026-12-05T02:39:29Z",
   "as_of": "2026-12-05",
   "data_as_of": "2026-12-04"
 }
