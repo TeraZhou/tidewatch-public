@@ -111,9 +111,9 @@
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 4.25–4.5%",
-    "lead_zh": "美联储将走廊下调约25bp至4.25–4.5%，态度偏松一档。",
-    "primer_zh": "FOMC每年大约召开8次会议，主要定夺联邦基金利率走廊并发布政策声明。本次决议已落地，走廊由上次4.5–4.75%下移。下一钉是2025年9月17日的FOMC利率决议。市场继续对照声明措辞与走廊位置。",
-    "attitude_zh": "偏松一档：走廊下移约25bp至4.25–4.5%，声明指向更快回到2%物价目标。",
+    "lead_zh": "本次决议偏松一档，联邦基金利率走廊下移约 25bp 至 4.25–4.5%。",
+    "primer_zh": "FOMC 每年约召开 8 次，主要敲定联邦基金利率走廊并发布政策声明。走廊是短端定价锚，声明定调风险权衡与目标路径。下次利率决议钉在 2025-09-17。本次生效日为 2024-12-19。",
+    "attitude_zh": "态度偏松一档：走廊下移约 25bp 至 4.25–4.5%，声明仍点出通胀偏高、指向更快回到 2% 目标。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -132,8 +132,8 @@
         "text": "2024-12-19"
       }
     ],
-    "narrative_zh": "上次走廊为4.5–4.75%。本次动作降息约25bp，新走廊落在4.25–4.5%，生效日为2024-12-19。\n声明强调通胀仍偏高，并指向更快回到2%物价目标（摘意）。会前至会后并置：走廊明确下移一档，态度与结果表一致为偏松。宽表决议日量价字段为空，本场叙事只落在走廊与声明钩子上。",
-    "watch_zh": "盯4.25–4.5%新走廊与声明后续表述如何被定价，盘面量价是否跟上，以及下一钉2025-09-17决议。",
+    "narrative_zh": "会前走廊停留在 4.5–4.75%。\n会后落地为降息约 25bp，新走廊 4.25–4.5%，较上次下移约 25bp。\n声明强调通胀仍偏高，并指向更快回到 2% 物价目标（摘意，非全文）。决议日 T 量价字段未给出有效读数，本场叙事仅锚定走廊与声明结果。",
+    "watch_zh": "盯新走廊 4.25–4.5% 是否站稳、声明后续表述有无微调，以及盘面在反应窗的承接；下一钉 2025-09-17 决议。",
     "status_zh": "反应中（数据至 T+494/3）",
     "stance": {
       "label_zh": "偏松一档",
@@ -288,7 +288,7 @@
       "Voting for the monetary policy action were Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Alberto G. Musalem; and Jeffrey R. Schmid. Voting against this action were Michelle W. Bowman and Christopher J. Waller, who preferred to lower the targ…"
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-07T02:00:30Z",
+    "generated_at": "2026-12-07T02:36:14Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -327,7 +327,7 @@
     }
   ],
   "href": "event_fomc_2025_07.html",
-  "generated_at": "2026-12-07T02:00:53Z",
+  "generated_at": "2026-12-07T02:36:29Z",
   "as_of": "2026-12-07",
   "data_as_of": "2026-12-06"
 }

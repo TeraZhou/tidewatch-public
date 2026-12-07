@@ -7,7 +7,7 @@
   "ok": true,
   "status": "pre_snapshot",
   "adapter": "fed_openmarket_http",
-  "fetched_at": "2026-12-07T01:54:34Z",
+  "fetched_at": "2026-12-07T02:31:19Z",
   "source_urls": [
     "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
     "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
@@ -30,8 +30,8 @@
   },
   "revision_note": null,
   "statement_bullets": null,
-  "last_attempt_at": "2026-12-07T01:54:34Z",
-  "attempt_n": 13,
+  "last_attempt_at": "2026-12-07T02:31:19Z",
+  "attempt_n": 15,
   "poll_attempts": null,
   "raw_ref": {
     "effective_date": "2026-09-17",
