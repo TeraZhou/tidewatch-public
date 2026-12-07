@@ -1,0 +1,137 @@
+{
+  "report_id": "weekly_20261130_20261206",
+  "labels": {
+    "rules_version": "label_rules_v0",
+    "trend": {
+      "id": "strong_downtrend",
+      "name_zh": "强趋势下跌",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.ret_window_pct",
+        "crypto.BTC.max_daily_ret_pct"
+      ]
+    },
+    "leverage": {
+      "id": "leverage_neutral",
+      "name_zh": "杠杆中性",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.funding_end",
+        "crypto.BTC.oi_chg_pct",
+        "crypto.BTC.liq_peak_vs_median"
+      ]
+    },
+    "vol": {
+      "id": "high",
+      "name_zh": "高实现波动",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.realized_vol_ann_pct_approx",
+        "crypto.BTC.rv_ann_pct",
+        "crypto.BTC.max_daily_ret_pct"
+      ]
+    },
+    "vol_premium": {
+      "id": "iv_cheap",
+      "name_zh": "期权偏便宜（IV 相对 RV 折价）",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.iv_ann_pct_end",
+        "crypto.BTC.rv_ann_pct",
+        "crypto.BTC.iv_rv_spread_end"
+      ],
+      "spread_pct_pts": -54.38
+    },
+    "tradfi_link": {
+      "id": "crypto_idiosyncratic",
+      "name_zh": "加密偏独立",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.ret_window_pct",
+        "tradfi.ES.ret_window_pct",
+        "cross.decoupling_flag"
+      ]
+    },
+    "attention_suggestion": {
+      "id": "S3",
+      "name_zh": "当日优先",
+      "by": "rules"
+    }
+  },
+  "features_brief": {
+    "btc_ret": -22.636,
+    "rv_ann": 143.19,
+    "iv_end": 88.81,
+    "iv_rv_spread": -54.38,
+    "funding_ann": 1.25,
+    "eth_funding_ann": 1.34,
+    "oi_chg": 10.857,
+    "perp_turnover_sum_usd": 186750001478.56,
+    "perp_turnover_sum_display_zh": "1867.50 亿美金",
+    "perp_turnover_sum_display_en": "186.75B",
+    "perp_turnover_wow_pct": 109.98,
+    "perp_activity_id": "hot",
+    "spot_turnover_sum_usd": 24660355274.46,
+    "spot_turnover_sum_display_zh": "246.60 亿美金",
+    "spot_turnover_sum_display_en": "24.66B",
+    "etf_btc_net_usd": -1799000000.0,
+    "etf_btc_net_display_zh": "-17.99 亿美金",
+    "etf_btc_net_display_en": "-1.80B",
+    "etf_eth_net_usd": -364700000.0,
+    "etf_eth_net_display_zh": "-3.65 亿美金",
+    "etf_eth_net_display_en": "-364.70M",
+    "etf_channel_id": "strong_outflow",
+    "etf_channel_zh": "强流出",
+    "etf_channel_en": "strong outflow"
+  },
+  "strategy_env_brief": {
+    "matched": [
+      "trend_following"
+    ],
+    "mismatched": [
+      "mean_reversion",
+      "vol_harvest"
+    ]
+  },
+  "open_watch_items": [
+    {
+      "id": "w1",
+      "text": {
+        "zh": "下一周美现货 BTC ETF 合计净申赎是否仍为大幅净流出（或 channel 仍偏 strong_outflow）。",
+        "en": "Whether next week’s US spot BTC ETF net remains a large outflow (or channel stays strong_outflow)."
+      },
+      "watchable": true,
+      "template_hint": "etf_flow_persist",
+      "rationale_zh": "本周强流出与深跌并陈，是现货通道能否缓和的最直接可核对哨。",
+      "source": "llm_narrative"
+    },
+    {
+      "id": "w2",
+      "text": {
+        "zh": "BTC 的 IV-RV 折价（期末约 -54 点差量级）在实现波动回落后是否明显收窄，或 IV 仍显著低于 RV。",
+        "en": "Whether BTC’s IV-RV discount (order of ~-54 at week-end) narrows materially after realized vol cools, or IV stays well below RV."
+      },
+      "watchable": true,
+      "template_hint": "iv_still_cheap",
+      "rationale_zh": "本周期权偏便宜是核心标签之一，折价延续与否决定波动叙事是否从「已实现冲击」转向「远期重定价」。",
+      "source": "llm_narrative"
+    },
+    {
+      "id": "w3",
+      "text": {
+        "zh": "强趋势下跌是否延续：窗口收益与趋势标签是否仍偏空，或出现趋势减弱/反转的可验证切换。",
+        "en": "Whether the strong downtrend persists: window return and trend label still downside-biased, or a verifiable fade/reversal in trend label."
+      },
+      "watchable": true,
+      "template_hint": "trend_still_strong",
+      "rationale_zh": "本周收益与标签均由强趋势下跌主导，是下期核对「独立下跌是否告一段落」的主轴观察。",
+      "source": "llm_narrative"
+    }
+  ],
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "label": "2026-11-30～2026-12-06",
+    "incomplete_end": false
+  }
+}
