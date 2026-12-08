@@ -5,7 +5,7 @@
   "name_en": "FOMC policy decision",
   "series": "fomc",
   "template_id": "fomc",
-  "status_zh": "反应中（数据至 T+445/3）",
+  "status_zh": "反应中（数据至 T+446/3）",
   "result_ok": true,
   "result_block": {
     "ok": true,
@@ -103,17 +103,17 @@
     "event_id": "fomc_2025_09",
     "event_date": "2025-09-17",
     "name_zh": "FOMC 利率决议",
-    "data_as_of": "2026-12-06",
-    "calendar_today": "2026-12-07",
+    "data_as_of": "2026-12-07",
+    "calendar_today": "2026-12-08",
     "terminal": true,
     "has_sep": false,
     "phase": "post_window",
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 4–4.25%",
-    "lead_zh": "会后落地偏松一档：走廊由 4.25–4.5% 下移约 25bp 至 4–4.25%，9 月 18 日起生效。",
-    "primer_zh": "FOMC 一年大约开 8 次会。每次主菜是定联邦基金利率走廊并配一份声明。走廊上下沿就是政策利率的操作区间。下一钉在 2025 年 10 月 29 日。",
-    "attitude_zh": "偏松一档：走廊下移约 25bp → 4–4.25%。",
+    "lead_zh": "美联储将走廊下移约25bp至4–4.25%，态度偏松一档。",
+    "primer_zh": "FOMC一年大约开8次会，每次定联邦基金利率走廊并发布声明。本次已落地：走廊由4.25–4.5%下调至4–4.25%，降息约25bp，自2025-09-18生效。声明强调通胀仍偏高，并指向更快回到2%物价目标。下一钉是2025-10-29的FOMC利率决议。",
+    "attitude_zh": "偏松一档：走廊下移约25bp → 4–4.25%。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -132,9 +132,9 @@
         "text": "2025-09-18"
       }
     ],
-    "narrative_zh": "会前走廊停在 4.25–4.5%。\n决议日 T（2025-09-17）给出动作：降息约 25bp，本次走廊改为 4–4.25%，生效日 2025-09-18。\n声明侧强调通胀仍偏高，并指向更快回到 2% 物价目标（摘意）。\n本场宽表在 T 日量价字段均为空，没有可对读的 BTC/ETH、期指、VIX、DXY 或 ETF 净流入具体幅度，故只并置利率走廊本身的 25bp 下移与区间变化。",
-    "watch_zh": "盯走廊是否稳在 4–4.25%、声明里通胀与回 2% 表述的后续解读、盘面在反应窗的量价，以及下一钉 2025-10-29。",
-    "status_zh": "反应中（数据至 T+445/3）",
+    "narrative_zh": "会前走廊停在4.25–4.5%。\n会后决议将走廊下移约25bp，新区间为4–4.25%，2025-09-18起生效。\n声明侧点出通胀仍偏高，同时指向更快回到2%物价目标；本场动作与「偏松一档」一致，无额外量价宽表可读。",
+    "watch_zh": "盯新走廊4–4.25%与声明里通胀、2%目标表述如何被市场消化，以及下一钉2025-10-29 FOMC。",
+    "status_zh": "反应中（数据至 T+446/3）",
     "stance": {
       "label_zh": "偏松一档",
       "detail_zh": "走廊下移约 25bp → 4–4.25%",
@@ -151,8 +151,8 @@
       "name_zh": "FOMC 利率决议"
     },
     "wide_table": {
-      "data_as_of": "2026-12-06",
-      "calendar_today": "2026-12-07",
+      "data_as_of": "2026-12-07",
+      "calendar_today": "2026-12-08",
       "event_date": "2025-09-17",
       "pre_n": 3,
       "post_n": 3,
@@ -288,7 +288,7 @@
       "Voting for the monetary policy action were Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Alberto G. Musalem; Jeffrey R. Schmid; and Christopher J. Waller. Voting against this action was Stephen I. Miran, who preferred to…"
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-07T02:36:29Z",
+    "generated_at": "2026-12-08T01:32:56Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -327,7 +327,7 @@
     }
   ],
   "href": "event_fomc_2025_09.html",
-  "generated_at": "2026-12-07T02:36:44Z",
-  "as_of": "2026-12-07",
-  "data_as_of": "2026-12-06"
+  "generated_at": "2026-12-08T01:33:11Z",
+  "as_of": "2026-12-08",
+  "data_as_of": "2026-12-07"
 }

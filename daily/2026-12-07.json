@@ -1,0 +1,764 @@
+{
+  "schema": "daily_digest_v0",
+  "date": "2026-12-07",
+  "date_effective": "2026-12-07",
+  "as_of": "2026-12-08T01:27:35Z",
+  "timezone_display": "Asia/Shanghai",
+  "state_glance": {
+    "date": "2026-12-07",
+    "prior_date": "2026-12-06",
+    "btc_ret_1d": 2.152,
+    "eth_ret_1d": 0.768,
+    "oi_qty": 112238.155,
+    "oi_chg_pct": 1.701,
+    "funding_ann_pct": -0.3767,
+    "funding_ann_chg_pp": -1.623,
+    "eth_funding_ann_pct": -0.599,
+    "eth_funding_ann_chg_pp": -1.938,
+    "perp_turnover_usd": 21098145591.6619,
+    "perp_turnover_chg_pct": 14.87,
+    "spot_turnover_usd": 2260444858.976113,
+    "spot_turnover_chg_pct": 11.43,
+    "btc_etf_net_usd": 0.0,
+    "eth_etf_net_usd": 0.0,
+    "etf_lookback_sum_btc_usd": -1251300000.0,
+    "etf_lookback_sum_eth_usd": -225300000.0,
+    "es_ret_1d": -1.034,
+    "nq_ret_1d": -1.647,
+    "vix_ret_1d": 7.337,
+    "dxy_ret_1d": -0.343,
+    "gold_ret_1d": 0.417,
+    "tradfi_sessions": {
+      "ES": {
+        "prior": "2026-12-06",
+        "day": "2026-12-07"
+      },
+      "NQ": {
+        "prior": "2026-12-06",
+        "day": "2026-12-07"
+      },
+      "VIX": {
+        "prior": "2026-12-04",
+        "day": "2026-12-07"
+      }
+    },
+    "tradfi_link_note_zh": "BTC 与 ES 背离（BTC +2.15% · ES -1.03%）",
+    "tradfi_link_note_en": "BTC vs ES divergence (BTC +2.15% · ES -1.03%)",
+    "label_jumps": [],
+    "weather_zh": "近况：BTC +2.15%（有波动、未过异常默认线） · ETH +0.77% · OI 日变 +1.70% · 永续成交额 210.98 亿美金（日变 +14.9%） · BTC ETF 净流 0",
+    "weather_en": "Weather: BTC +2.15% · ETH +0.77% · OI +1.70% d/d · perp turnover 21.10B (+14.9% d/d) · BTC ETF net 0",
+    "text_zh": "BTC 收 +2.15%、ETH +0.77%，OI 日增 1.70%，永续成交回升到约 211 亿美金；funding 更深负。美股偏弱、VIX 抬升，BTC 与 ES 明显背离。",
+    "text_en": "BTC +2.15%, ETH +0.77%; OI +1.70% d/d, perp turnover ~$21.1B; funding more negative. BTC diverged from weaker ES / higher VIX."
+  },
+  "slots": {
+    "external": {
+      "kind": "pre_window",
+      "event": {
+        "id": "fomc_2026_12",
+        "date": "2026-12-09",
+        "name_zh": "FOMC 利率决议",
+        "name_en": "FOMC policy decision",
+        "source": "fomc",
+        "series": "fomc",
+        "level": "high"
+      },
+      "badge_zh": "会前 · T−2",
+      "badge_en": "Pre · T−2",
+      "phase": "pre",
+      "headline_zh": "FOMC · 会前（还剩 2 天）",
+      "headline_en": "FOMC policy decision",
+      "lead_zh": "数据截至 **2026-12-07** · 轨迹只列表上已有完整日 · 无未来空行",
+      "station_zh": "临近·T−2",
+      "part1_zh": "美联储 **FOMC** 大约 **一年开 8 次**，按官方日历排，大约每 6～8 周一次；所以一场开完，几周后还有下一场是正常的，不是重复会议。\n每次核心：政策利率「走廊」动不动、动多少，以及声明怎么写经济与物价。\n距钉日 **2026-12-09** 还约 **2** 个日历日（以数据截至日计）。",
+      "part2_zh": null,
+      "part3_zh": null,
+      "part4_zh": null,
+      "post_brief_zh": "会前 **2026-12-06（会前 T-3）**：BTC +7.78%、ETH +7.68%、永续约 183.7 亿（-49.9%）、OI -3.78%、BTC ETF 净流约 -5.36 亿、当日有异常驱动槽。\n另 **2026-12-07** BTC +2.15%、永续 211.0 亿（+14.9%）。\n钉日行情完整 bar 尚未入表（T−1 口径）；利率结果若已 terminal 见上方短表，盘面行稍后补。\n**读法：** 尚在会前/核对；轨迹只记完整日已走出的量价，不提前写成加息或降息结局。",
+      "post_deep_zh": null,
+      "post_reaction_zh": "近一日 BTC 波动偏大；VIX 抬升；窗口内有日触发驱动（见表「驱动」列）；距事件 T−2",
+      "text_zh": "会前 **2026-12-06（会前 T-3）**：BTC +7.78%、ETH +7.68%、永续约 183.7 亿（-49.9%）、OI -3.78%、BTC ETF 净流约 -5.36 亿、当日有异常驱动槽。\n另 **2026-12-07** BTC +2.15%、永续 211.0 亿（+14.9%）。\n钉日行情完整 bar 尚未入表（T−1 口径）；利率结果若已 terminal 见上方短表，盘面行稍后补。\n**读法：** 尚在会前/核对；轨迹只记完整日已走出的量价，不提前写成加息或降息结局。",
+      "text_en": null,
+      "has_official_result": false,
+      "result_status": "none",
+      "result_block": null,
+      "reaction": {
+        "schema": "tidewatch_pre_window_v1",
+        "kind": "pre",
+        "event_id": "fomc_2026_12",
+        "event_date": "2026-12-09",
+        "digest_day": "2026-12-07",
+        "offset": -2,
+        "days_left": 2,
+        "window_days": 3,
+        "as_of_today": true,
+        "name_zh": "FOMC 利率决议",
+        "name_en": "FOMC policy decision",
+        "series": "fomc",
+        "story": {
+          "title_zh": "FOMC 决议",
+          "one_liner_zh": "美联储议息：目标利率与政策声明。",
+          "rope_zh": "政策利率",
+          "path_zh": "目标利率是全球融资条件的重要锚；美元、美债与权益波动通常先行；加密多随风险偏好变化，并非一对一映射。",
+          "watch_zh": "目标区间是否调整；声明措辞如何写就业与通胀。"
+        },
+        "result_ok": false,
+        "rows": [
+          {
+            "date": "2026-12-06",
+            "offset": -3,
+            "label": "T-3",
+            "btc_ret_1d": 7.777,
+            "eth_ret_1d": 7.684,
+            "oi_chg_pct": -3.777,
+            "funding_ann_pct": 1.2461,
+            "funding_ann_chg_pp": -2.086,
+            "eth_funding_ann_pct": 1.3392,
+            "eth_funding_ann_chg_pp": -1.691,
+            "es_ret_1d": -0.089,
+            "nq_ret_1d": -0.052,
+            "vix_ret_1d": 17.389,
+            "dxy_ret_1d": 0.127,
+            "fired_ids": [
+              "price_shock_btc",
+              "price_shock_eth",
+              "iv_rv_spread_jump",
+              "vix_shock"
+            ],
+            "has_driver": true,
+            "weather_zh": "近况：BTC +7.78% · ETH +7.68% · OI 日变 -3.78% · 永续成交额 183.67 亿美金（日变 -49.9%） · BTC ETF 净流 -5.36 亿美金",
+            "errors": [
+              "etf_btc_using_2026-12-04",
+              "etf_eth_using_2026-12-04"
+            ]
+          },
+          {
+            "date": "2026-12-07",
+            "offset": -2,
+            "label": "T-2",
+            "btc_ret_1d": 2.152,
+            "eth_ret_1d": 0.768,
+            "oi_chg_pct": 1.701,
+            "funding_ann_pct": -0.3767,
+            "funding_ann_chg_pp": -1.623,
+            "eth_funding_ann_pct": -0.599,
+            "eth_funding_ann_chg_pp": -1.938,
+            "es_ret_1d": -1.034,
+            "nq_ret_1d": -1.647,
+            "vix_ret_1d": 7.337,
+            "dxy_ret_1d": -0.343,
+            "fired_ids": [
+              "iv_rv_spread_jump"
+            ],
+            "has_driver": true,
+            "weather_zh": "近况：BTC +2.15%（有波动、未过异常默认线） · ETH +0.77% · OI 日变 +1.70% · 永续成交额 210.98 亿美金（日变 +14.9%） · BTC ETF 净流 0",
+            "errors": []
+          }
+        ],
+        "headers_plain": [
+          {
+            "key": "btc_ret_1d",
+            "name_zh": "BTC",
+            "what_zh": "比特币日涨跌幅。"
+          },
+          {
+            "key": "eth_ret_1d",
+            "name_zh": "ETH",
+            "what_zh": "以太坊日涨跌幅。"
+          },
+          {
+            "key": "oi_chg_pct",
+            "name_zh": "OI",
+            "what_zh": "衍生品持仓量日变；杠杆存量增减，非涨跌因果本身。"
+          },
+          {
+            "key": "es_ret_1d",
+            "name_zh": "ES",
+            "what_zh": "标普期货日变，传统风险偏好参考。"
+          },
+          {
+            "key": "nq_ret_1d",
+            "name_zh": "NQ",
+            "what_zh": "纳指期货日变。"
+          },
+          {
+            "key": "vix_ret_1d",
+            "name_zh": "VIX",
+            "what_zh": "美股隐含波动；偏高常对应避险升温。"
+          },
+          {
+            "key": "dxy_ret_1d",
+            "name_zh": "DXY",
+            "what_zh": "美元指数日变。"
+          },
+          {
+            "key": "fired",
+            "name_zh": "驱动",
+            "what_zh": "是否触发潮观日频异常规则（与宏观因果分开读）。"
+          }
+        ],
+        "plain_zh": "近一日 BTC 波动偏大；VIX 抬升；窗口内有日触发驱动（见表「驱动」列）；距事件 T−2",
+        "finger_zh": "近一日 BTC 波动偏大；VIX 抬升；窗口内有日触发驱动（见表「驱动」列）；距事件 T−2",
+        "badge_zh": "临近·T−2",
+        "badge_en": "Pre · T-2",
+        "headline_zh": "FOMC 决议 · T−2",
+        "pin_href": "daily_20261209.html",
+        "rules": {
+          "no_attribution": true,
+          "no_future_rows": true,
+          "pre_result": true
+        }
+      },
+      "card": {
+        "event_id": "fomc_2026_12",
+        "date": "2026-12-09",
+        "name_zh": "FOMC 利率决议",
+        "phase": "pre",
+        "phase_label_zh": "临近·T−2",
+        "has_official_result": false,
+        "result_block": null,
+        "reaction": {
+          "schema": "tidewatch_pre_window_v1",
+          "kind": "pre",
+          "event_id": "fomc_2026_12",
+          "event_date": "2026-12-09",
+          "digest_day": "2026-12-07",
+          "offset": -2,
+          "days_left": 2,
+          "window_days": 3,
+          "as_of_today": true,
+          "name_zh": "FOMC 利率决议",
+          "name_en": "FOMC policy decision",
+          "series": "fomc",
+          "story": {
+            "title_zh": "FOMC 决议",
+            "one_liner_zh": "美联储议息：目标利率与政策声明。",
+            "rope_zh": "政策利率",
+            "path_zh": "目标利率是全球融资条件的重要锚；美元、美债与权益波动通常先行；加密多随风险偏好变化，并非一对一映射。",
+            "watch_zh": "目标区间是否调整；声明措辞如何写就业与通胀。"
+          },
+          "result_ok": false,
+          "rows": [
+            {
+              "date": "2026-12-06",
+              "offset": -3,
+              "label": "T-3",
+              "btc_ret_1d": 7.777,
+              "eth_ret_1d": 7.684,
+              "oi_chg_pct": -3.777,
+              "funding_ann_pct": 1.2461,
+              "funding_ann_chg_pp": -2.086,
+              "eth_funding_ann_pct": 1.3392,
+              "eth_funding_ann_chg_pp": -1.691,
+              "es_ret_1d": -0.089,
+              "nq_ret_1d": -0.052,
+              "vix_ret_1d": 17.389,
+              "dxy_ret_1d": 0.127,
+              "fired_ids": [
+                "price_shock_btc",
+                "price_shock_eth",
+                "iv_rv_spread_jump",
+                "vix_shock"
+              ],
+              "has_driver": true,
+              "weather_zh": "近况：BTC +7.78% · ETH +7.68% · OI 日变 -3.78% · 永续成交额 183.67 亿美金（日变 -49.9%） · BTC ETF 净流 -5.36 亿美金",
+              "errors": [
+                "etf_btc_using_2026-12-04",
+                "etf_eth_using_2026-12-04"
+              ]
+            },
+            {
+              "date": "2026-12-07",
+              "offset": -2,
+              "label": "T-2",
+              "btc_ret_1d": 2.152,
+              "eth_ret_1d": 0.768,
+              "oi_chg_pct": 1.701,
+              "funding_ann_pct": -0.3767,
+              "funding_ann_chg_pp": -1.623,
+              "eth_funding_ann_pct": -0.599,
+              "eth_funding_ann_chg_pp": -1.938,
+              "es_ret_1d": -1.034,
+              "nq_ret_1d": -1.647,
+              "vix_ret_1d": 7.337,
+              "dxy_ret_1d": -0.343,
+              "fired_ids": [
+                "iv_rv_spread_jump"
+              ],
+              "has_driver": true,
+              "weather_zh": "近况：BTC +2.15%（有波动、未过异常默认线） · ETH +0.77% · OI 日变 +1.70% · 永续成交额 210.98 亿美金（日变 +14.9%） · BTC ETF 净流 0",
+              "errors": []
+            }
+          ],
+          "headers_plain": [
+            {
+              "key": "btc_ret_1d",
+              "name_zh": "BTC",
+              "what_zh": "比特币日涨跌幅。"
+            },
+            {
+              "key": "eth_ret_1d",
+              "name_zh": "ETH",
+              "what_zh": "以太坊日涨跌幅。"
+            },
+            {
+              "key": "oi_chg_pct",
+              "name_zh": "OI",
+              "what_zh": "衍生品持仓量日变；杠杆存量增减，非涨跌因果本身。"
+            },
+            {
+              "key": "es_ret_1d",
+              "name_zh": "ES",
+              "what_zh": "标普期货日变，传统风险偏好参考。"
+            },
+            {
+              "key": "nq_ret_1d",
+              "name_zh": "NQ",
+              "what_zh": "纳指期货日变。"
+            },
+            {
+              "key": "vix_ret_1d",
+              "name_zh": "VIX",
+              "what_zh": "美股隐含波动；偏高常对应避险升温。"
+            },
+            {
+              "key": "dxy_ret_1d",
+              "name_zh": "DXY",
+              "what_zh": "美元指数日变。"
+            },
+            {
+              "key": "fired",
+              "name_zh": "驱动",
+              "what_zh": "是否触发潮观日频异常规则（与宏观因果分开读）。"
+            }
+          ],
+          "plain_zh": "距「FOMC 决议」T−2。美联储议息：目标利率与政策声明。 近一日 BTC 波动偏大；VIX 抬升；窗口内有日触发驱动（见表「驱动」列）；距事件 T−2。观察重点：目标区间是否调整；声明措辞如何写就业与通胀。 常见传导：目标利率是全球融资条件的重要锚；美元、美债与权益波动通常先行；加密多随风险偏好变化，并非一对一映射。 尚无官方读数；表仅含已实现日。",
+          "finger_zh": "近一日 BTC 波动偏大；VIX 抬升；窗口内有日触发驱动（见表「驱动」列）；距事件 T−2",
+          "badge_zh": "临近·T−2",
+          "badge_en": "Pre · T-2",
+          "headline_zh": "FOMC 决议 · T−2",
+          "pin_href": "daily_20261209.html",
+          "rules": {
+            "no_attribution": true,
+            "no_future_rows": true,
+            "pre_result": true
+          }
+        },
+        "story": {
+          "title_zh": "FOMC 决议",
+          "one_liner_zh": "美联储议息：目标利率与政策声明。",
+          "rope_zh": "政策利率",
+          "path_zh": "目标利率是全球融资条件的重要锚；美元、美债与权益波动通常先行；加密多随风险偏好变化，并非一对一映射。",
+          "watch_zh": "目标区间是否调整；声明措辞如何写就业与通胀。"
+        },
+        "template_id": "fomc"
+      },
+      "a1": {
+        "schema": "a1_macro_copy_v1",
+        "a1_version": "a1_macro_copy_v1",
+        "event_id": "fomc_2026_12",
+        "event_date": "2026-12-09",
+        "name_zh": "FOMC 利率决议",
+        "data_as_of": "2026-12-07",
+        "calendar_today": "2026-12-08",
+        "terminal": false,
+        "has_sep": false,
+        "phase": "pre",
+        "badge_zh": "会前 · T−2",
+        "badge_en": "Pre · T−2",
+        "headline_zh": "FOMC · 会前（还剩 2 天）",
+        "lead_zh": "数据截至 **2026-12-07** · 轨迹只列表上已有完整日 · 无未来空行",
+        "primer_zh": "美联储 **FOMC** 大约 **一年开 8 次**，按官方日历排，大约每 6～8 周一次；所以一场开完，几周后还有下一场是正常的，不是重复会议。\n每次核心：政策利率「走廊」动不动、动多少，以及声明怎么写经济与物价。\n距钉日 **2026-12-09** 还约 **2** 个日历日（以数据截至日计）。",
+        "attitude_zh": "",
+        "result_lines": [],
+        "narrative_zh": "会前 **2026-12-06（会前 T-3）**：BTC +7.78%、ETH +7.68%、永续约 183.7 亿（-49.9%）、OI -3.78%、BTC ETF 净流约 -5.36 亿、当日有异常驱动槽。\n另 **2026-12-07** BTC +2.15%、永续 211.0 亿（+14.9%）。\n钉日行情完整 bar 尚未入表（T−1 口径）；利率结果若已 terminal 见上方短表，盘面行稍后补。\n**读法：** 尚在会前/核对；轨迹只记完整日已走出的量价，不提前写成加息或降息结局。",
+        "watch_zh": "下一完整日进表后看量价是否加重 · 钉日 **2026-12-09** 看走廊/声明",
+        "status_zh": "会前（数据截至 2026-12-07）",
+        "stance": {
+          "label_zh": "",
+          "detail_zh": "",
+          "statement_hook_zh": ""
+        },
+        "next_fomc": null,
+        "wide_table": {
+          "data_as_of": "2026-12-07",
+          "calendar_today": "2026-12-08",
+          "event_date": "2026-12-09",
+          "pre_n": 3,
+          "post_n": 3,
+          "rows": [
+            {
+              "date": "2026-12-06",
+              "offset": -3,
+              "label_zh": "会前 T-3",
+              "phase": "pre",
+              "has_digest": true,
+              "btc_ret_1d": 7.777,
+              "eth_ret_1d": 7.684,
+              "oi_chg_pct": -3.777,
+              "perp_turnover_usd": 18367031691.969,
+              "perp_turnover_chg_pct": -49.87,
+              "funding_ann_pct": 1.2461,
+              "eth_funding_ann_pct": 1.3392,
+              "es_ret_1d": -0.089,
+              "nq_ret_1d": -0.052,
+              "vix_ret_1d": 17.389,
+              "dxy_ret_1d": 0.127,
+              "btc_etf_net_usd": -535700000.00000006,
+              "driver": true,
+              "btc_s": "+7.78%",
+              "eth_s": "+7.68%",
+              "oi_s": "-3.78%",
+              "perp_s": "183.7 亿",
+              "perp_chg_s": "-49.9%",
+              "fund_s": "1.2%",
+              "es_s": "-0.09%",
+              "nq_s": "-0.05%",
+              "vix_s": "+17.39%",
+              "dxy_s": "+0.13%",
+              "etf_s": "-5.36 亿",
+              "href": "daily_20261206.html"
+            },
+            {
+              "date": "2026-12-07",
+              "offset": -2,
+              "label_zh": "会前 T-2",
+              "phase": "pre",
+              "has_digest": true,
+              "btc_ret_1d": 2.152,
+              "eth_ret_1d": 0.768,
+              "oi_chg_pct": 1.701,
+              "perp_turnover_usd": 21098145591.6619,
+              "perp_turnover_chg_pct": 14.87,
+              "funding_ann_pct": -0.3767,
+              "eth_funding_ann_pct": -0.599,
+              "es_ret_1d": -1.034,
+              "nq_ret_1d": -1.647,
+              "vix_ret_1d": 7.337,
+              "dxy_ret_1d": -0.343,
+              "btc_etf_net_usd": 0.0,
+              "driver": true,
+              "btc_s": "+2.15%",
+              "eth_s": "+0.77%",
+              "oi_s": "+1.70%",
+              "perp_s": "211.0 亿",
+              "perp_chg_s": "+14.9%",
+              "fund_s": "-0.4%",
+              "es_s": "-1.03%",
+              "nq_s": "-1.65%",
+              "vix_s": "+7.34%",
+              "dxy_s": "-0.34%",
+              "etf_s": "0.00 亿",
+              "href": "daily_20261207.html"
+            }
+          ]
+        },
+        "result_block": null,
+        "statement_bullets": null,
+        "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
+        "generated_at": "2026-12-08T01:27:35Z",
+        "narrative_source": "program"
+      },
+      "a1_version": "a1_macro_copy_v1",
+      "result_caption_zh": "",
+      "a1_result_lines": [],
+      "a1_watch_zh": "下一完整日进表后看量价是否加重 · 钉日 **2026-12-09** 看走廊/声明",
+      "a1_footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
+      "a1_wide_table": {
+        "data_as_of": "2026-12-07",
+        "calendar_today": "2026-12-08",
+        "event_date": "2026-12-09",
+        "pre_n": 3,
+        "post_n": 3,
+        "rows": [
+          {
+            "date": "2026-12-06",
+            "offset": -3,
+            "label_zh": "会前 T-3",
+            "phase": "pre",
+            "has_digest": true,
+            "btc_ret_1d": 7.777,
+            "eth_ret_1d": 7.684,
+            "oi_chg_pct": -3.777,
+            "perp_turnover_usd": 18367031691.969,
+            "perp_turnover_chg_pct": -49.87,
+            "funding_ann_pct": 1.2461,
+            "eth_funding_ann_pct": 1.3392,
+            "es_ret_1d": -0.089,
+            "nq_ret_1d": -0.052,
+            "vix_ret_1d": 17.389,
+            "dxy_ret_1d": 0.127,
+            "btc_etf_net_usd": -535700000.00000006,
+            "driver": true,
+            "btc_s": "+7.78%",
+            "eth_s": "+7.68%",
+            "oi_s": "-3.78%",
+            "perp_s": "183.7 亿",
+            "perp_chg_s": "-49.9%",
+            "fund_s": "1.2%",
+            "es_s": "-0.09%",
+            "nq_s": "-0.05%",
+            "vix_s": "+17.39%",
+            "dxy_s": "+0.13%",
+            "etf_s": "-5.36 亿",
+            "href": "daily_20261206.html"
+          },
+          {
+            "date": "2026-12-07",
+            "offset": -2,
+            "label_zh": "会前 T-2",
+            "phase": "pre",
+            "has_digest": true,
+            "btc_ret_1d": 2.152,
+            "eth_ret_1d": 0.768,
+            "oi_chg_pct": 1.701,
+            "perp_turnover_usd": 21098145591.6619,
+            "perp_turnover_chg_pct": 14.87,
+            "funding_ann_pct": -0.3767,
+            "eth_funding_ann_pct": -0.599,
+            "es_ret_1d": -1.034,
+            "nq_ret_1d": -1.647,
+            "vix_ret_1d": 7.337,
+            "dxy_ret_1d": -0.343,
+            "btc_etf_net_usd": 0.0,
+            "driver": true,
+            "btc_s": "+2.15%",
+            "eth_s": "+0.77%",
+            "oi_s": "+1.70%",
+            "perp_s": "211.0 亿",
+            "perp_chg_s": "+14.9%",
+            "fund_s": "-0.4%",
+            "es_s": "-1.03%",
+            "nq_s": "-1.65%",
+            "vix_s": "+7.34%",
+            "dxy_s": "-0.34%",
+            "etf_s": "0.00 亿",
+            "href": "daily_20261207.html"
+          }
+        ]
+      },
+      "data_as_of": "2026-12-07",
+      "narrative_source": "program",
+      "statement_bullets": null
+    },
+    "driver": {
+      "kind": "anomaly",
+      "headline_zh": "点差急扩的背离上涨日",
+      "headline_en": "期权相对实现波动定价跳变",
+      "conclusion_zh": "【点差急扩的背离上涨日】BTC 温和收涨 2.15%，却与 ES 跌 1.03%、VIX 升 7.3% 背离；当日最硬信号是 IV−RV 点差再扩 15pp 至 -69，实现波动仍远高于隐含定价。",
+      "conclusion_en": "状态判断：期权相对实现波动定价跳变。币侧 BTC +2.15%、ETH +0.77%。BTC 与 ES 背离（BTC +2.15% · ES -1.03%）。",
+      "key_metrics": [
+        {
+          "key": "btc_ret_1d",
+          "label_zh": "BTC 日收益",
+          "display": "+2.15%"
+        },
+        {
+          "key": "eth_ret_1d",
+          "label_zh": "ETH 日收益",
+          "display": "+0.77%"
+        },
+        {
+          "key": "funding_ann_chg_pp",
+          "label_zh": "funding 年化日变",
+          "display": "-1.62 pp"
+        },
+        {
+          "key": "funding_ann_pct",
+          "label_zh": "funding 年化",
+          "display": "-0.38"
+        },
+        {
+          "key": "oi_chg_pct",
+          "label_zh": "OI 日变",
+          "display": "+1.70%"
+        },
+        {
+          "key": "perp_turnover_usd",
+          "label_zh": "永续成交额",
+          "display": "210.98 亿美金（+15%）"
+        },
+        {
+          "key": "spot_turnover_usd",
+          "label_zh": "现货成交额",
+          "display": "22.60 亿美金"
+        },
+        {
+          "key": "iv_rv_spread",
+          "label_zh": "IV−RV 点差",
+          "display": "-69.42 pp"
+        },
+        {
+          "key": "iv_rv_spread_chg_pp",
+          "label_zh": "点差日变",
+          "display": "-15.04 pp"
+        },
+        {
+          "key": "es_ret_1d",
+          "label_zh": "ES 日收益",
+          "display": "-1.03%"
+        },
+        {
+          "key": "nq_ret_1d",
+          "label_zh": "NQ 日收益",
+          "display": "-1.65%"
+        },
+        {
+          "key": "vix_ret_1d",
+          "label_zh": "VIX 日变",
+          "display": "+7.34%"
+        }
+      ],
+      "fired_rules": [
+        {
+          "id": "iv_rv_spread_jump",
+          "value": -15.04,
+          "threshold": 8.0,
+          "summary_zh": "IV−RV 点差日变 -15.04 pp",
+          "summary_en": "IV−RV spread day change -15.04 pp",
+          "meta": {
+            "title_zh": "IV−RV 点差日变",
+            "title_en": "IV−RV spread day change",
+            "what_zh": "期权隐含波动相对实现波动的「贵/便宜」一日是否大幅移动。",
+            "what_en": "Large one-day move in IV minus realized vol spread.",
+            "how_zh": "spread = BTC IV（日）− BTC RV_7（年化%）。Δspread = 今日 spread − 昨日 spread（百分点）。当 |Δ| ≥ iv_rv_spread_jump_pp（默认 8）时触发。",
+            "how_en": "spread = BTC IV − BTC RV_7 (ann.%). Δ = day-over-day spread change in pp. Fires if |Δ| ≥ iv_rv_spread_jump_pp (default 8)."
+          },
+          "observed": {
+            "btc_ret_1d": 2.152,
+            "eth_ret_1d": 0.768,
+            "funding_ann_pct": -0.3767,
+            "funding_ann_chg_pp": -1.623,
+            "oi_qty": 112238.155,
+            "oi_chg_pct": 1.701,
+            "liq_vs_prior": 0.865,
+            "iv_rv_spread": -69.42,
+            "iv_rv_spread_chg_pp": -15.04,
+            "vix_ret_1d": 7.337,
+            "btc_etf_net_usd": 0.0,
+            "eth_etf_net_usd": 0.0,
+            "perp_turnover_usd": 21098145591.6619,
+            "perp_turnover_chg_pct": 14.87,
+            "spot_turnover_usd": 2260444858.976113,
+            "value": -15.04,
+            "threshold": 8.0
+          },
+          "readout_zh": "观测 IV−RV 点差日变 -15.04 pp（今日点差 -69.42），阈值 |·|≥8.00 pp",
+          "readout_en": "IV−RV spread day change -15.04 pp",
+          "thresholds_cfg": {
+            "price_shock_abs_pct": 5.0,
+            "funding_jump_pp": 8.0,
+            "oi_jump_abs_pct": 8.0,
+            "liq_spike_vs_prior": 2.5,
+            "iv_rv_spread_jump_pp": 8.0,
+            "vix_shock_abs_pct": 15.0,
+            "etf_spike_abs_usd": 500000000,
+            "volume_spike_abs_pct": 80.0
+          }
+        }
+      ],
+      "read_zh": "BTC +2.15%，ETH +0.77%。OI 约 11.22 万张、日增 1.70%，杠杆存量小幅回补；funding 年化 -0.38%（日变 -1.62pp），空头付费意味更浓。永续成交 210.98 亿美金（+14.9%），现货约 22.6 亿。IV−RV 点差今日 -69.42、日变 -15.04pp，触发跳变规则。Tradfi 侧 ES -1.03%、NQ -1.65%、VIX +7.34%，与 BTC 上涨同向缺失、呈背离。小白翻译：最近实际晃得厉害，期权给出的波动预期却更便宜了一大截。",
+      "read_en": "依据（程序）：\n- 观测 IV−RV 点差日变 -15.04 pp（今日点差 -69.42），阈值 |·|≥8.00 pp\n含义：上述触发表示相关维度超过默认日频阈值，需结合关键数理解是「价格冲击」「杠杆出清」还是「波动定价重估」。 外生关系：BTC 与 ES 背离（BTC +2.15% · ES -1.03%）。 非投资建议。",
+      "tradfi_link_note_zh": "BTC 与 ES 背离（BTC +2.15% · ES -1.03%）",
+      "tradfi_link_note_en": "BTC vs ES divergence (BTC +2.15% · ES -1.03%)",
+      "text_zh": "【点差急扩的背离上涨日】BTC 温和收涨 2.15%，却与 ES 跌 1.03%、VIX 升 7.3% 背离；当日最硬信号是 IV−RV 点差再扩 15pp 至 -69，实现波动仍远高于隐含定价。",
+      "text_en": "状态判断：期权相对实现波动定价跳变。币侧 BTC +2.15%、ETH +0.77%。BTC 与 ES 背离（BTC +2.15% · ES -1.03%）。",
+      "card": {
+        "date": "2026-12-07",
+        "prior_date": "2026-12-06",
+        "btc_ret_1d": 2.152,
+        "eth_ret_1d": 0.768,
+        "funding_ann_pct": -0.3767,
+        "funding_ann_chg_pp": -1.623,
+        "eth_funding_ann_pct": -0.599,
+        "eth_funding_ann_chg_pp": -1.938,
+        "oi_qty": 112238.155,
+        "oi_prior_qty": 110361.125,
+        "oi_chg_pct": 1.701,
+        "liq_total": 339.29399999999873,
+        "liq_vs_prior": 0.865,
+        "perp_turnover_usd": 21098145591.6619,
+        "perp_turnover_chg_pct": 14.87,
+        "perp_turnover_display_zh": "210.98 亿美金",
+        "perp_turnover_display_en": "21.10B",
+        "spot_turnover_usd": 2260444858.976113,
+        "spot_turnover_chg_pct": 11.43,
+        "spot_turnover_display_zh": "22.60 亿美金",
+        "spot_turnover_display_en": "2.26B",
+        "iv_ann_pct": 78.68,
+        "rv_7_ann_pct": 148.0974,
+        "iv_rv_spread": -69.42,
+        "iv_rv_spread_chg_pp": -15.04,
+        "vix_ret_1d": 7.337,
+        "es_ret_1d": -1.034,
+        "nq_ret_1d": -1.647,
+        "dxy_ret_1d": -0.343,
+        "gold_ret_1d": 0.417,
+        "tradfi_sessions": {
+          "ES": {
+            "prior": "2026-12-06",
+            "day": "2026-12-07"
+          },
+          "NQ": {
+            "prior": "2026-12-06",
+            "day": "2026-12-07"
+          },
+          "VIX": {
+            "prior": "2026-12-04",
+            "day": "2026-12-07"
+          }
+        },
+        "tradfi_link_note_zh": "BTC 与 ES 背离（BTC +2.15% · ES -1.03%）",
+        "tradfi_link_note_en": "BTC vs ES divergence (BTC +2.15% · ES -1.03%)"
+      }
+    },
+    "cognition": {
+      "kind": "tide_notes",
+      "due_pins": 5,
+      "open_watches": 0,
+      "items": [
+        {
+          "id": "2069681d-524b-4946-bf31-33ce602934d2",
+          "question": "IV是什么意思，和VIX有什么区别"
+        }
+      ],
+      "text_zh": "潮记待办：有人问 IV 与 VIX 区别——可对照今日 IV−RV 点差急扩与 VIX 抬升并读。",
+      "text_en": null
+    }
+  },
+  "quiet": false,
+  "narrative_source": "llm",
+  "narrative_model": "grok-4.5",
+  "llm_error": null,
+  "brief_highlights": [
+    {
+      "text": "BTC 收 +2.15%",
+      "tone": "up"
+    },
+    {
+      "text": "与 ES 跌 1.03%、VIX 升 7.3% 背离",
+      "tone": "warn"
+    },
+    {
+      "text": "IV−RV 点差再扩 15pp 至 -69",
+      "tone": "warn"
+    },
+    {
+      "text": "OI 日增 1.70%",
+      "tone": "neutral"
+    },
+    {
+      "text": "funding 年化 -0.38%",
+      "tone": "down"
+    },
+    {
+      "text": "永续成交 210.98 亿美金（+14.9%）",
+      "tone": "up"
+    }
+  ],
+  "job": {
+    "rules_version": "daily_rules_v0",
+    "prompt_version": "daily_narrative_v3",
+    "digest_version": "daily_digest_v0"
+  },
+  "errors": []
+}
