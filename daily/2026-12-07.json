@@ -2,7 +2,7 @@
   "schema": "daily_digest_v0",
   "date": "2026-12-07",
   "date_effective": "2026-12-07",
-  "as_of": "2026-12-08T01:27:35Z",
+  "as_of": "2026-12-08T02:31:22Z",
   "timezone_display": "Asia/Shanghai",
   "state_glance": {
     "date": "2026-12-07",
@@ -19,15 +19,15 @@
     "perp_turnover_chg_pct": 14.87,
     "spot_turnover_usd": 2260444858.976113,
     "spot_turnover_chg_pct": 11.43,
-    "btc_etf_net_usd": 0.0,
-    "eth_etf_net_usd": 0.0,
-    "etf_lookback_sum_btc_usd": -1251300000.0,
-    "etf_lookback_sum_eth_usd": -225300000.0,
-    "es_ret_1d": -1.034,
-    "nq_ret_1d": -1.647,
+    "btc_etf_net_usd": 343800000.0,
+    "eth_etf_net_usd": -11200000.0,
+    "etf_lookback_sum_btc_usd": -907500000.0,
+    "etf_lookback_sum_eth_usd": -236500000.0,
+    "es_ret_1d": -0.925,
+    "nq_ret_1d": -1.275,
     "vix_ret_1d": 7.337,
-    "dxy_ret_1d": -0.343,
-    "gold_ret_1d": 0.417,
+    "dxy_ret_1d": -0.294,
+    "gold_ret_1d": 0.366,
     "tradfi_sessions": {
       "ES": {
         "prior": "2026-12-06",
@@ -42,11 +42,11 @@
         "day": "2026-12-07"
       }
     },
-    "tradfi_link_note_zh": "BTC 与 ES 背离（BTC +2.15% · ES -1.03%）",
-    "tradfi_link_note_en": "BTC vs ES divergence (BTC +2.15% · ES -1.03%)",
+    "tradfi_link_note_zh": "BTC 与 ES 背离（BTC +2.15% · ES -0.93%）",
+    "tradfi_link_note_en": "BTC vs ES divergence (BTC +2.15% · ES -0.93%)",
     "label_jumps": [],
-    "weather_zh": "近况：BTC +2.15%（有波动、未过异常默认线） · ETH +0.77% · OI 日变 +1.70% · 永续成交额 210.98 亿美金（日变 +14.9%） · BTC ETF 净流 0",
-    "weather_en": "Weather: BTC +2.15% · ETH +0.77% · OI +1.70% d/d · perp turnover 21.10B (+14.9% d/d) · BTC ETF net 0",
+    "weather_zh": "近况：BTC +2.15%（有波动、未过异常默认线） · ETH +0.77% · OI 日变 +1.70% · 永续成交额 210.98 亿美金（日变 +14.9%） · BTC ETF 净流 +3.44 亿美金",
+    "weather_en": "Weather: BTC +2.15% · ETH +0.77% · OI +1.70% d/d · perp turnover 21.10B (+14.9% d/d) · BTC ETF net +343.80M",
     "text_zh": "BTC 收 +2.15%、ETH +0.77%，OI 日增 1.70%，永续成交回升到约 211 亿美金；funding 更深负。美股偏弱、VIX 抬升，BTC 与 ES 明显背离。",
     "text_en": "BTC +2.15%, ETH +0.77%; OI +1.70% d/d, perp turnover ~$21.1B; funding more negative. BTC diverged from weaker ES / higher VIX."
   },
@@ -142,15 +142,15 @@
             "funding_ann_chg_pp": -1.623,
             "eth_funding_ann_pct": -0.599,
             "eth_funding_ann_chg_pp": -1.938,
-            "es_ret_1d": -1.034,
-            "nq_ret_1d": -1.647,
+            "es_ret_1d": -0.925,
+            "nq_ret_1d": -1.275,
             "vix_ret_1d": 7.337,
-            "dxy_ret_1d": -0.343,
+            "dxy_ret_1d": -0.294,
             "fired_ids": [
               "iv_rv_spread_jump"
             ],
             "has_driver": true,
-            "weather_zh": "近况：BTC +2.15%（有波动、未过异常默认线） · ETH +0.77% · OI 日变 +1.70% · 永续成交额 210.98 亿美金（日变 +14.9%） · BTC ETF 净流 0",
+            "weather_zh": "近况：BTC +2.15%（有波动、未过异常默认线） · ETH +0.77% · OI 日变 +1.70% · 永续成交额 210.98 亿美金（日变 +14.9%） · BTC ETF 净流 +3.44 亿美金",
             "errors": []
           }
         ],
@@ -277,15 +277,15 @@
               "funding_ann_chg_pp": -1.623,
               "eth_funding_ann_pct": -0.599,
               "eth_funding_ann_chg_pp": -1.938,
-              "es_ret_1d": -1.034,
-              "nq_ret_1d": -1.647,
+              "es_ret_1d": -0.925,
+              "nq_ret_1d": -1.275,
               "vix_ret_1d": 7.337,
-              "dxy_ret_1d": -0.343,
+              "dxy_ret_1d": -0.294,
               "fired_ids": [
                 "iv_rv_spread_jump"
               ],
               "has_driver": true,
-              "weather_zh": "近况：BTC +2.15%（有波动、未过异常默认线） · ETH +0.77% · OI 日变 +1.70% · 永续成交额 210.98 亿美金（日变 +14.9%） · BTC ETF 净流 0",
+              "weather_zh": "近况：BTC +2.15%（有波动、未过异常默认线） · ETH +0.77% · OI 日变 +1.70% · 永续成交额 210.98 亿美金（日变 +14.9%） · BTC ETF 净流 +3.44 亿美金",
               "errors": []
             }
           ],
@@ -431,11 +431,11 @@
               "perp_turnover_chg_pct": 14.87,
               "funding_ann_pct": -0.3767,
               "eth_funding_ann_pct": -0.599,
-              "es_ret_1d": -1.034,
-              "nq_ret_1d": -1.647,
+              "es_ret_1d": -0.925,
+              "nq_ret_1d": -1.275,
               "vix_ret_1d": 7.337,
-              "dxy_ret_1d": -0.343,
-              "btc_etf_net_usd": 0.0,
+              "dxy_ret_1d": -0.294,
+              "btc_etf_net_usd": 343800000.0,
               "driver": true,
               "btc_s": "+2.15%",
               "eth_s": "+0.77%",
@@ -443,11 +443,11 @@
               "perp_s": "211.0 亿",
               "perp_chg_s": "+14.9%",
               "fund_s": "-0.4%",
-              "es_s": "-1.03%",
-              "nq_s": "-1.65%",
+              "es_s": "-0.93%",
+              "nq_s": "-1.27%",
               "vix_s": "+7.34%",
-              "dxy_s": "-0.34%",
-              "etf_s": "0.00 亿",
+              "dxy_s": "-0.29%",
+              "etf_s": "3.44 亿",
               "href": "daily_20261207.html"
             }
           ]
@@ -455,7 +455,7 @@
         "result_block": null,
         "statement_bullets": null,
         "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-        "generated_at": "2026-12-08T01:27:35Z",
+        "generated_at": "2026-12-08T02:31:22Z",
         "narrative_source": "program"
       },
       "a1_version": "a1_macro_copy_v1",
@@ -515,11 +515,11 @@
             "perp_turnover_chg_pct": 14.87,
             "funding_ann_pct": -0.3767,
             "eth_funding_ann_pct": -0.599,
-            "es_ret_1d": -1.034,
-            "nq_ret_1d": -1.647,
+            "es_ret_1d": -0.925,
+            "nq_ret_1d": -1.275,
             "vix_ret_1d": 7.337,
-            "dxy_ret_1d": -0.343,
-            "btc_etf_net_usd": 0.0,
+            "dxy_ret_1d": -0.294,
+            "btc_etf_net_usd": 343800000.0,
             "driver": true,
             "btc_s": "+2.15%",
             "eth_s": "+0.77%",
@@ -527,11 +527,11 @@
             "perp_s": "211.0 亿",
             "perp_chg_s": "+14.9%",
             "fund_s": "-0.4%",
-            "es_s": "-1.03%",
-            "nq_s": "-1.65%",
+            "es_s": "-0.93%",
+            "nq_s": "-1.27%",
             "vix_s": "+7.34%",
-            "dxy_s": "-0.34%",
-            "etf_s": "0.00 亿",
+            "dxy_s": "-0.29%",
+            "etf_s": "3.44 亿",
             "href": "daily_20261207.html"
           }
         ]
@@ -595,12 +595,12 @@
         {
           "key": "es_ret_1d",
           "label_zh": "ES 日收益",
-          "display": "-1.03%"
+          "display": "-0.93%"
         },
         {
           "key": "nq_ret_1d",
           "label_zh": "NQ 日收益",
-          "display": "-1.65%"
+          "display": "-1.27%"
         },
         {
           "key": "vix_ret_1d",
@@ -634,8 +634,8 @@
             "iv_rv_spread": -69.42,
             "iv_rv_spread_chg_pp": -15.04,
             "vix_ret_1d": 7.337,
-            "btc_etf_net_usd": 0.0,
-            "eth_etf_net_usd": 0.0,
+            "btc_etf_net_usd": 343800000.0,
+            "eth_etf_net_usd": -11200000.0,
             "perp_turnover_usd": 21098145591.6619,
             "perp_turnover_chg_pct": 14.87,
             "spot_turnover_usd": 2260444858.976113,
@@ -658,8 +658,8 @@
       ],
       "read_zh": "BTC +2.15%，ETH +0.77%。OI 约 11.22 万张、日增 1.70%，杠杆存量小幅回补；funding 年化 -0.38%（日变 -1.62pp），空头付费意味更浓。永续成交 210.98 亿美金（+14.9%），现货约 22.6 亿。IV−RV 点差今日 -69.42、日变 -15.04pp，触发跳变规则。Tradfi 侧 ES -1.03%、NQ -1.65%、VIX +7.34%，与 BTC 上涨同向缺失、呈背离。小白翻译：最近实际晃得厉害，期权给出的波动预期却更便宜了一大截。",
       "read_en": "依据（程序）：\n- 观测 IV−RV 点差日变 -15.04 pp（今日点差 -69.42），阈值 |·|≥8.00 pp\n含义：上述触发表示相关维度超过默认日频阈值，需结合关键数理解是「价格冲击」「杠杆出清」还是「波动定价重估」。 外生关系：BTC 与 ES 背离（BTC +2.15% · ES -1.03%）。 非投资建议。",
-      "tradfi_link_note_zh": "BTC 与 ES 背离（BTC +2.15% · ES -1.03%）",
-      "tradfi_link_note_en": "BTC vs ES divergence (BTC +2.15% · ES -1.03%)",
+      "tradfi_link_note_zh": "BTC 与 ES 背离（BTC +2.15% · ES -0.93%）",
+      "tradfi_link_note_en": "BTC vs ES divergence (BTC +2.15% · ES -0.93%)",
       "text_zh": "【点差急扩的背离上涨日】BTC 温和收涨 2.15%，却与 ES 跌 1.03%、VIX 升 7.3% 背离；当日最硬信号是 IV−RV 点差再扩 15pp 至 -69，实现波动仍远高于隐含定价。",
       "text_en": "状态判断：期权相对实现波动定价跳变。币侧 BTC +2.15%、ETH +0.77%。BTC 与 ES 背离（BTC +2.15% · ES -1.03%）。",
       "card": {
@@ -689,10 +689,10 @@
         "iv_rv_spread": -69.42,
         "iv_rv_spread_chg_pp": -15.04,
         "vix_ret_1d": 7.337,
-        "es_ret_1d": -1.034,
-        "nq_ret_1d": -1.647,
-        "dxy_ret_1d": -0.343,
-        "gold_ret_1d": 0.417,
+        "es_ret_1d": -0.925,
+        "nq_ret_1d": -1.275,
+        "dxy_ret_1d": -0.294,
+        "gold_ret_1d": 0.366,
         "tradfi_sessions": {
           "ES": {
             "prior": "2026-12-06",
@@ -707,8 +707,8 @@
             "day": "2026-12-07"
           }
         },
-        "tradfi_link_note_zh": "BTC 与 ES 背离（BTC +2.15% · ES -1.03%）",
-        "tradfi_link_note_en": "BTC vs ES divergence (BTC +2.15% · ES -1.03%)"
+        "tradfi_link_note_zh": "BTC 与 ES 背离（BTC +2.15% · ES -0.93%）",
+        "tradfi_link_note_en": "BTC vs ES divergence (BTC +2.15% · ES -0.93%)"
       }
     },
     "cognition": {
