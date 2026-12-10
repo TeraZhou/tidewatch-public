@@ -5,39 +5,148 @@
   "name_en": "FOMC policy decision",
   "series": "fomc",
   "template_id": "fomc",
-  "status_zh": "会前（数据截至 2026-12-08）",
-  "result_ok": false,
-  "result_block": null,
+  "status_zh": "会后·公布日数据已入表",
+  "result_ok": true,
+  "result_block": {
+    "ok": true,
+    "status": "fetched",
+    "lifecycle_terminal": true,
+    "lifecycle_kind": "decision",
+    "event_id": "fomc_2026_12",
+    "series": "fomc",
+    "lines": [
+      {
+        "label_zh": "联邦基金目标区间",
+        "key": "fed_funds_range",
+        "text": "4.0–4.25%"
+      },
+      {
+        "label_zh": "相对前次",
+        "key": "changed",
+        "text": "加息约 25 bp"
+      },
+      {
+        "label_zh": "利率生效日",
+        "key": "effective_date",
+        "text": "2026-12-10"
+      }
+    ],
+    "lines_plain": [
+      {
+        "label_zh": "联邦基金目标区间",
+        "key": "fed_funds_range",
+        "text": "4.0–4.25%",
+        "name_zh": "联邦基金目标区间",
+        "jargon": "Fed funds target",
+        "what_zh": "美联储给银行隔夜拆借设定的利率「走廊」——钱贵不贵的总闸之一。",
+        "why_zh": "决议日最核心的政策数字；和上一期比才能看出是加息、降息还是按兵。"
+      },
+      {
+        "label_zh": "相对前次决议",
+        "key": "changed",
+        "text": "加息约 25 bp",
+        "name_zh": "相对前次决议",
+        "jargon": "changed",
+        "what_zh": "这次会后的目标区间，和上一次相比有没有动。",
+        "why_zh": "动了=政策转向或延续调整；没动=重点往往在声明措辞与后续路径。"
+      },
+      {
+        "label_zh": "利率生效日",
+        "key": "effective_date",
+        "text": "2026-12-10",
+        "name_zh": "利率生效日",
+        "jargon": "effective date",
+        "what_zh": "目标利率在表上对应的生效日期（常为会后下一营业日）。",
+        "why_zh": "和「开会日」可能差一天，对答案时别和日历钉日搞混。"
+      }
+    ],
+    "source_urls": [
+      "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+      "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    ],
+    "fetched_at": "2026-12-10T01:36:03Z",
+    "last_attempt_at": "2026-12-10T01:36:03Z",
+    "attempt_n": 1,
+    "adapter": "fed_openmarket_http",
+    "result_plain_zh": null,
+    "result_teach_zh": null,
+    "fixture": false,
+    "revision_note": null,
+    "prior_values": {
+      "fed_funds_lower": 3.75,
+      "fed_funds_upper": 4.0,
+      "effective_date": "2026-09-17"
+    },
+    "values": {
+      "fed_funds_lower": 4.0,
+      "fed_funds_upper": 4.25,
+      "changed": true,
+      "sep_present": false,
+      "effective_date": "2026-12-10",
+      "increase_bp": 25,
+      "decrease_bp": 0,
+      "source_page": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+      "meeting_date": "2026-12-09"
+    },
+    "statement_bullets": [
+      "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.",
+      "Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability."
+    ],
+    "a1_hide_glossary": true
+  },
   "a1": {
     "schema": "a1_macro_copy_v1",
     "a1_version": "a1_macro_copy_v1",
     "event_id": "fomc_2026_12",
     "event_date": "2026-12-09",
     "name_zh": "FOMC 利率决议",
-    "data_as_of": "2026-12-08",
-    "calendar_today": "2026-12-09",
-    "terminal": false,
+    "data_as_of": "2026-12-09",
+    "calendar_today": "2026-12-10",
+    "terminal": true,
     "has_sep": false,
-    "phase": "pre",
-    "badge_zh": "会前 · T−1",
-    "badge_en": "Pre · T−1",
-    "headline_zh": "FOMC · 会前（次日决议）",
-    "lead_zh": "数据截至 12-08，距 12-09 决议约一日，会前量价已走出先强后平、成交与持仓回落的节奏。",
-    "primer_zh": "FOMC 一年大约开八次会。每次主要定联邦基金利率走廊并发布政策声明。本场决议在 2026-12-09。会后看走廊与声明如何落地，再对下一钉。",
-    "attitude_zh": "",
-    "result_lines": [],
-    "narrative_zh": "会前 T-3（12-06）：BTC +7.78%、ETH +7.68%，永续成交 183.7 亿、较前变动 -49.9%，OI -3.78%，BTC 资金费率 1.2%；ES -0.09%，VIX +17.39%，DXY +0.13%，BTC ETF -5.36 亿。\n会前 T-2（12-07）：BTC +2.15%、ETH +0.77%，永续成交 211.0 亿、+14.9%，OI +1.70%，资金费率 -0.4%；ES -0.93%，VIX +7.34%，DXY -0.29%，BTC ETF +3.44 亿。\n会前 T-1（12-08）：BTC -0.21%、ETH -0.95%，永续成交 145.8 亿、-30.9%，OI -2.40%，资金费率 0.0%；ES -0.93%，VIX -6.15%，DXY -0.29%，BTC ETF -0.16 亿。整体是前两日偏强后、决议前一日量能与价格同步收敛。",
-    "watch_zh": "次日盯走廊是否调整、声明措辞，以及盘面成交、OI 与 ETF 流向如何接决议；再对下一钉。",
-    "status_zh": "会前（数据截至 2026-12-08）",
+    "phase": "day_of_post",
+    "badge_zh": "会后·有结果",
+    "badge_en": "Post · result",
+    "headline_zh": "FOMC · 加息 25bp → 4–4.25%",
+    "lead_zh": "决议落地：加息约25bp，走廊由3.75–4%上移至4–4.25%，态度偏紧一档。",
+    "primer_zh": "FOMC一年大约开八次会，主要定联邦基金利率走廊并发布声明。本次走廊已调至4–4.25%，生效日2026-12-10。下一钉日程待定，继续跟走廊与声明口径。",
+    "attitude_zh": "偏紧一档：加息约25bp，走廊上移至4–4.25%，声明强调通胀仍偏高并指向更快回到2%目标。",
+    "result_lines": [
+      {
+        "label_zh": "上次走廊",
+        "text": "3.75–4%"
+      },
+      {
+        "label_zh": "本次走廊",
+        "text": "4–4.25%"
+      },
+      {
+        "label_zh": "动作",
+        "text": "加息约 25bp"
+      },
+      {
+        "label_zh": "生效",
+        "text": "2026-12-10"
+      }
+    ],
+    "narrative_zh": "会前三天量价先铺垫：T-3 BTC +7.78%、ETH +7.68%，永续成交183.7亿（-49.9%），OI -3.78%，VIX +17.39%，BTC ETF -5.36亿；T-2 BTC +2.15%、ETH +0.77%，成交回升至211.0亿（+14.9%），OI +1.70%，ETF转为+3.44亿；T-1 则收敛，BTC -0.21%、ETH -0.95%，成交缩至145.8亿（-30.9%），OI -2.40%，VIX -6.15%。\n决议日T并置：BTC +6.56%、ETH +5.67%，永续成交208.0亿（+42.7%），OI +1.35%，VIX -5.04%，DXY -0.09%，ETF -0.10亿。走廊由上次3.75–4%上移约25bp至4–4.25%，声明强调通胀仍偏高、指向更快回到2%物价目标。",
+    "watch_zh": "盯新走廊4–4.25%落地后的声明口径延续、盘面量价与资金费、以及下一场FOMC日程钉。",
+    "status_zh": "会后·公布日数据已入表",
     "stance": {
-      "label_zh": "",
-      "detail_zh": "",
-      "statement_hook_zh": ""
+      "label_zh": "偏紧一档",
+      "detail_zh": "上次 3.75–4%，走廊上移约 25bp → 4–4.25%",
+      "direction": "hike",
+      "bp": "25",
+      "range_zh": "4–4.25%",
+      "prior_range_zh": "3.75–4%",
+      "statement_hook_zh": "声明强调通胀仍偏高；指向更快回到 2% 物价目标（摘意，非全文）",
+      "effective_date": "2026-12-10"
     },
     "next_fomc": null,
     "wide_table": {
-      "data_as_of": "2026-12-08",
-      "calendar_today": "2026-12-09",
+      "data_as_of": "2026-12-09",
+      "calendar_today": "2026-12-10",
       "event_date": "2026-12-09",
       "pre_n": 3,
       "post_n": 3,
@@ -137,13 +246,135 @@
           "dxy_s": "-0.29%",
           "etf_s": "-0.16 亿",
           "href": "daily_20261208.html"
+        },
+        {
+          "date": "2026-12-09",
+          "offset": 0,
+          "label_zh": "决议日 T",
+          "phase": "pin",
+          "has_digest": true,
+          "btc_ret_1d": 6.561,
+          "eth_ret_1d": 5.665,
+          "oi_chg_pct": 1.355,
+          "perp_turnover_usd": 20796036769.3435,
+          "perp_turnover_chg_pct": 42.68,
+          "funding_ann_pct": -0.4424,
+          "eth_funding_ann_pct": -4.1906,
+          "es_ret_1d": -0.448,
+          "nq_ret_1d": -0.285,
+          "vix_ret_1d": -5.039,
+          "dxy_ret_1d": -0.094,
+          "btc_etf_net_usd": -10400000.0,
+          "driver": true,
+          "btc_s": "+6.56%",
+          "eth_s": "+5.67%",
+          "oi_s": "+1.35%",
+          "perp_s": "208.0 亿",
+          "perp_chg_s": "+42.7%",
+          "fund_s": "-0.4%",
+          "es_s": "-0.45%",
+          "nq_s": "-0.28%",
+          "vix_s": "-5.04%",
+          "dxy_s": "-0.09%",
+          "etf_s": "-0.10 亿",
+          "href": "daily_20261209.html"
         }
       ]
     },
-    "result_block": null,
-    "statement_bullets": null,
+    "result_block": {
+      "ok": true,
+      "status": "fetched",
+      "lifecycle_terminal": true,
+      "lifecycle_kind": "decision",
+      "event_id": "fomc_2026_12",
+      "series": "fomc",
+      "lines": [
+        {
+          "label_zh": "联邦基金目标区间",
+          "key": "fed_funds_range",
+          "text": "4.0–4.25%"
+        },
+        {
+          "label_zh": "相对前次",
+          "key": "changed",
+          "text": "加息约 25 bp"
+        },
+        {
+          "label_zh": "利率生效日",
+          "key": "effective_date",
+          "text": "2026-12-10"
+        }
+      ],
+      "lines_plain": [
+        {
+          "label_zh": "联邦基金目标区间",
+          "key": "fed_funds_range",
+          "text": "4.0–4.25%",
+          "name_zh": "联邦基金目标区间",
+          "jargon": "Fed funds target",
+          "what_zh": "美联储给银行隔夜拆借设定的利率「走廊」——钱贵不贵的总闸之一。",
+          "why_zh": "决议日最核心的政策数字；和上一期比才能看出是加息、降息还是按兵。"
+        },
+        {
+          "label_zh": "相对前次决议",
+          "key": "changed",
+          "text": "加息约 25 bp",
+          "name_zh": "相对前次决议",
+          "jargon": "changed",
+          "what_zh": "这次会后的目标区间，和上一次相比有没有动。",
+          "why_zh": "动了=政策转向或延续调整；没动=重点往往在声明措辞与后续路径。"
+        },
+        {
+          "label_zh": "利率生效日",
+          "key": "effective_date",
+          "text": "2026-12-10",
+          "name_zh": "利率生效日",
+          "jargon": "effective date",
+          "what_zh": "目标利率在表上对应的生效日期（常为会后下一营业日）。",
+          "why_zh": "和「开会日」可能差一天，对答案时别和日历钉日搞混。"
+        }
+      ],
+      "source_urls": [
+        "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      ],
+      "fetched_at": "2026-12-10T01:36:03Z",
+      "last_attempt_at": "2026-12-10T01:36:03Z",
+      "attempt_n": 1,
+      "adapter": "fed_openmarket_http",
+      "result_plain_zh": null,
+      "result_teach_zh": null,
+      "fixture": false,
+      "revision_note": null,
+      "prior_values": {
+        "fed_funds_lower": 3.75,
+        "fed_funds_upper": 4.0,
+        "effective_date": "2026-09-17"
+      },
+      "values": {
+        "fed_funds_lower": 4.0,
+        "fed_funds_upper": 4.25,
+        "changed": true,
+        "sep_present": false,
+        "effective_date": "2026-12-10",
+        "increase_bp": 25,
+        "decrease_bp": 0,
+        "source_page": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+        "meeting_date": "2026-12-09"
+      },
+      "statement_bullets": [
+        "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.",
+        "Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability."
+      ],
+      "a1_hide_glossary": true
+    },
+    "statement_bullets": [
+      "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.",
+      "Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability."
+    ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-09T02:32:21Z",
+    "generated_at": "2026-12-10T01:50:33Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -243,10 +474,42 @@
       "dxy_s": "-0.29%",
       "etf_s": "-0.16 亿",
       "href": "daily_20261208.html"
+    },
+    {
+      "date": "2026-12-09",
+      "offset": 0,
+      "label_zh": "决议日 T",
+      "phase": "pin",
+      "has_digest": true,
+      "btc_ret_1d": 6.561,
+      "eth_ret_1d": 5.665,
+      "oi_chg_pct": 1.355,
+      "perp_turnover_usd": 20796036769.3435,
+      "perp_turnover_chg_pct": 42.68,
+      "funding_ann_pct": -0.4424,
+      "eth_funding_ann_pct": -4.1906,
+      "es_ret_1d": -0.448,
+      "nq_ret_1d": -0.285,
+      "vix_ret_1d": -5.039,
+      "dxy_ret_1d": -0.094,
+      "btc_etf_net_usd": -10400000.0,
+      "driver": true,
+      "btc_s": "+6.56%",
+      "eth_s": "+5.67%",
+      "oi_s": "+1.35%",
+      "perp_s": "208.0 亿",
+      "perp_chg_s": "+42.7%",
+      "fund_s": "-0.4%",
+      "es_s": "-0.45%",
+      "nq_s": "-0.28%",
+      "vix_s": "-5.04%",
+      "dxy_s": "-0.09%",
+      "etf_s": "-0.10 亿",
+      "href": "daily_20261209.html"
     }
   ],
   "href": "event_fomc_2026_12.html",
-  "generated_at": "2026-12-09T02:32:37Z",
-  "as_of": "2026-12-09",
-  "data_as_of": "2026-12-08"
+  "generated_at": "2026-12-10T01:50:46Z",
+  "as_of": "2026-12-10",
+  "data_as_of": "2026-12-09"
 }
