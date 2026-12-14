@@ -1,0 +1,137 @@
+{
+  "report_id": "weekly_20261207_20261213",
+  "labels": {
+    "rules_version": "label_rules_v0",
+    "trend": {
+      "id": "chop_high",
+      "name_zh": "高位震荡",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.ret_window_pct",
+        "crypto.BTC.max_daily_ret_pct"
+      ]
+    },
+    "leverage": {
+      "id": "leverage_neutral",
+      "name_zh": "杠杆中性",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.funding_end",
+        "crypto.BTC.oi_chg_pct",
+        "crypto.BTC.liq_peak_vs_median"
+      ]
+    },
+    "vol": {
+      "id": "high",
+      "name_zh": "高实现波动",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.realized_vol_ann_pct_approx",
+        "crypto.BTC.rv_ann_pct",
+        "crypto.BTC.max_daily_ret_pct"
+      ]
+    },
+    "vol_premium": {
+      "id": "iv_cheap",
+      "name_zh": "期权偏便宜（IV 相对 RV 折价）",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.iv_ann_pct_end",
+        "crypto.BTC.rv_ann_pct",
+        "crypto.BTC.iv_rv_spread_end"
+      ],
+      "spread_pct_pts": -11.1
+    },
+    "tradfi_link": {
+      "id": "crypto_idiosyncratic",
+      "name_zh": "加密偏独立",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.ret_window_pct",
+        "tradfi.ES.ret_window_pct",
+        "cross.decoupling_flag"
+      ]
+    },
+    "attention_suggestion": {
+      "id": "S1",
+      "name_zh": "记一笔",
+      "by": "rules"
+    }
+  },
+  "features_brief": {
+    "btc_ret": 2.525,
+    "rv_ann": 77.28,
+    "iv_end": 66.18,
+    "iv_rv_spread": -11.1,
+    "funding_ann": 0.36,
+    "eth_funding_ann": 0.94,
+    "oi_chg": -5.68,
+    "perp_turnover_sum_usd": 97190156499.68,
+    "perp_turnover_sum_display_zh": "971.90 亿美金",
+    "perp_turnover_sum_display_en": "97.19B",
+    "perp_turnover_wow_pct": -47.96,
+    "perp_activity_id": "cold",
+    "spot_turnover_sum_usd": 9887490498.19,
+    "spot_turnover_sum_display_zh": "98.87 亿美金",
+    "spot_turnover_sum_display_en": "9.89B",
+    "etf_btc_net_usd": 571300000.0,
+    "etf_btc_net_display_zh": "+5.71 亿美金",
+    "etf_btc_net_display_en": "+571.30M",
+    "etf_eth_net_usd": -21700000.0,
+    "etf_eth_net_display_zh": "-21.70 百万美金",
+    "etf_eth_net_display_en": "-21.70M",
+    "etf_channel_id": "mild_inflow",
+    "etf_channel_zh": "温和流入",
+    "etf_channel_en": "mild inflow"
+  },
+  "strategy_env_brief": {
+    "matched": [
+      "mean_reversion"
+    ],
+    "mismatched": [
+      "trend_following",
+      "vol_harvest"
+    ]
+  },
+  "open_watch_items": [
+    {
+      "id": "w1",
+      "text": {
+        "zh": "BTC 现货 ETF 温和流入（本周净 +5.71 亿）是否在下一周延续为净流入，或转为流出。",
+        "en": "Whether BTC spot ETF mild inflow (this week net +571.30M) extends as another net inflow next week or flips to outflow."
+      },
+      "watchable": true,
+      "template_hint": "etf_flow_persist",
+      "rationale_zh": "通道刚从大幅流出翻成温和流入，是本周最大姿态差之一，下期净流符号可直接核对。",
+      "source": "llm_narrative"
+    },
+    {
+      "id": "w2",
+      "text": {
+        "zh": "IV-RV 折价（期末约 -11.1 pct）是否收窄：IV 跟上或 RV 回落。",
+        "en": "Whether the IV-RV discount (end ~-11.1 pct) narrows via IV catch-up or RV cooldown."
+      },
+      "watchable": true,
+      "template_hint": "iv_still_cheap",
+      "rationale_zh": "高 RV + 期权偏便宜是本周波动结构核心矛盾，折价路径变化可验证「便宜」是否仍成立。",
+      "source": "llm_narrative"
+    },
+    {
+      "id": "w3",
+      "text": {
+        "zh": "永续与现货成交额是否仍处冷区（本周环比约 -48% / -60%），或出现回温。",
+        "en": "Whether perp and spot turnover stay in the cold zone (this week WoW ~-48% / -60%) or show a thaw."
+      },
+      "watchable": true,
+      "template_hint": "vol_still_high",
+      "rationale_zh": "量能骤冷与高 RV、中性杠杆并置；下期 turnover 环比可核对热闹度是否只是单周抽空。",
+      "source": "llm_narrative"
+    }
+  ],
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "label": "2026-12-07～2026-12-13",
+    "incomplete_end": false
+  }
+}
