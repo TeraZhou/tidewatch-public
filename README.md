@@ -1,7 +1,7 @@
 # Tidewatch public package (G1-1)
 
-- data_as_of: **2026-12-13**
-- generated_at: `2026-12-14T02:38:46Z`
+- data_as_of: **2026-12-14**
+- generated_at: `2026-12-15T01:35:24Z`
 - no Tide Notes / no Q&A / no claim-watch
 - same render source as local `output/` (public mode)
 - do not commit secrets; push is **G1-2** / `tidewatch promote`

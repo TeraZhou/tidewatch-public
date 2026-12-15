@@ -1,0 +1,277 @@
+{
+  "schema": "daily_digest_v0",
+  "date": "2026-12-14",
+  "date_effective": "2026-12-14",
+  "as_of": "2026-12-15T01:31:46Z",
+  "timezone_display": "Asia/Shanghai",
+  "state_glance": {
+    "date": "2026-12-14",
+    "prior_date": "2026-12-13",
+    "btc_ret_1d": -3.91,
+    "eth_ret_1d": -5.801,
+    "oi_qty": 106385.976,
+    "oi_chg_pct": 2.203,
+    "funding_ann_pct": 3.7876,
+    "funding_ann_chg_pp": 3.425,
+    "eth_funding_ann_pct": -2.72,
+    "eth_funding_ann_chg_pp": -3.665,
+    "perp_turnover_usd": 11442308257.5147,
+    "perp_turnover_chg_pct": 52.58,
+    "spot_turnover_usd": 1122901527.4956436,
+    "spot_turnover_chg_pct": 49.63,
+    "btc_etf_net_usd": -19700000.0,
+    "eth_etf_net_usd": -24700000.0,
+    "etf_lookback_sum_btc_usd": -257700000.0,
+    "etf_lookback_sum_eth_usd": -8600000.0,
+    "es_ret_1d": -0.05,
+    "nq_ret_1d": -0.158,
+    "vix_ret_1d": 5.849,
+    "dxy_ret_1d": 0.392,
+    "gold_ret_1d": -1.164,
+    "tradfi_sessions": {
+      "ES": {
+        "prior": "2026-12-11",
+        "day": "2026-12-14"
+      },
+      "NQ": {
+        "prior": "2026-12-11",
+        "day": "2026-12-14"
+      },
+      "VIX": {
+        "prior": "2026-12-11",
+        "day": "2026-12-14"
+      }
+    },
+    "tradfi_link_note_zh": null,
+    "tradfi_link_note_en": null,
+    "label_jumps": [],
+    "weather_zh": "近况：BTC -3.91%（有波动、未过异常默认线） · ETH -5.80% · OI 日变 +2.20% · 永续成交额 114.42 亿美金（日变 +52.6%） · BTC ETF 净流 -19.70 百万美金",
+    "weather_en": "Weather: BTC -3.91% · ETH -5.80% · OI +2.20% d/d · perp turnover 11.44B (+52.6% d/d) · BTC ETF net -19.70M",
+    "text_zh": "近况偏弱：BTC 跌近 4%、ETH 跌超 5% 触发冲击；永续与现货成交都大幅放量，清算约前日两倍，ETF 两边净流出。美股几乎平盘，VIX 抬头。",
+    "text_en": "Soft day: BTC -3.91%, ETH -5.80% shock; perp/spot turnover jumped, liq ~1.9× prior, ETF outflows. ES/NQ flat, VIX up."
+  },
+  "slots": {
+    "external": null,
+    "driver": {
+      "kind": "anomaly",
+      "headline_zh": "ETH冲击下的放量普跌日",
+      "headline_en": "现货单日大幅波动",
+      "conclusion_zh": "【ETH冲击下的放量普跌日】主矛盾在价格：ETH 单日 -5.80% 触发冲击，BTC 也回撤 -3.91%；成交与清算同步抬升，杠杆存量 OI 仍小增，和美股几乎平盘形成反差。",
+      "conclusion_en": "状态判断：现货单日大幅波动。币侧 BTC -3.91%、ETH -5.80%。传统对照 ES -0.05%、VIX +5.85%。",
+      "key_metrics": [
+        {
+          "key": "btc_ret_1d",
+          "label_zh": "BTC 日收益",
+          "display": "-3.91%"
+        },
+        {
+          "key": "eth_ret_1d",
+          "label_zh": "ETH 日收益",
+          "display": "-5.80%"
+        },
+        {
+          "key": "funding_ann_chg_pp",
+          "label_zh": "funding 年化日变",
+          "display": "+3.42 pp"
+        },
+        {
+          "key": "funding_ann_pct",
+          "label_zh": "funding 年化",
+          "display": "3.79"
+        },
+        {
+          "key": "oi_chg_pct",
+          "label_zh": "OI 日变",
+          "display": "+2.20%"
+        },
+        {
+          "key": "liq_vs_prior",
+          "label_zh": "清算/前日",
+          "display": "1.92×"
+        },
+        {
+          "key": "perp_turnover_usd",
+          "label_zh": "永续成交额",
+          "display": "114.42 亿美金（+53%）"
+        },
+        {
+          "key": "spot_turnover_usd",
+          "label_zh": "现货成交额",
+          "display": "11.23 亿美金"
+        },
+        {
+          "key": "iv_rv_spread",
+          "label_zh": "IV−RV 点差",
+          "display": "-12.99 pp"
+        },
+        {
+          "key": "iv_rv_spread_chg_pp",
+          "label_zh": "点差日变",
+          "display": "-1.89 pp"
+        },
+        {
+          "key": "es_ret_1d",
+          "label_zh": "ES 日收益",
+          "display": "-0.05%"
+        },
+        {
+          "key": "nq_ret_1d",
+          "label_zh": "NQ 日收益",
+          "display": "-0.16%"
+        }
+      ],
+      "fired_rules": [
+        {
+          "id": "price_shock_eth",
+          "value": -5.801,
+          "threshold": 5.0,
+          "direction": "down",
+          "summary_zh": "ETH 日涨跌 -5.80%（阈值 |·|≥5.0%）",
+          "summary_en": "ETH day return -5.80% (threshold 5.0%)",
+          "meta": {
+            "title_zh": "ETH 日收益冲击",
+            "title_en": "ETH day-return shock",
+            "what_zh": "以太坊现货单日涨跌幅度是否达到异常阈值。",
+            "what_en": "Whether ETH spot one-day move hits the shock threshold.",
+            "how_zh": "与 BTC 相同公式，标的为 ETH Spot 日 K；阈值同 price_shock_abs_pct（默认 5%）。",
+            "how_en": "Same as BTC; ETH Spot daily close-to-close; same threshold default 5%."
+          },
+          "observed": {
+            "btc_ret_1d": -3.91,
+            "eth_ret_1d": -5.801,
+            "funding_ann_pct": 3.7876,
+            "funding_ann_chg_pp": 3.425,
+            "oi_qty": 106385.976,
+            "oi_chg_pct": 2.203,
+            "liq_vs_prior": 1.922,
+            "iv_rv_spread": -12.99,
+            "iv_rv_spread_chg_pp": -1.89,
+            "vix_ret_1d": 5.849,
+            "btc_etf_net_usd": -19700000.0,
+            "eth_etf_net_usd": -24700000.0,
+            "perp_turnover_usd": 11442308257.5147,
+            "perp_turnover_chg_pct": 52.58,
+            "spot_turnover_usd": 1122901527.4956436,
+            "value": -5.801,
+            "threshold": 5.0
+          },
+          "readout_zh": "观测 ETH 日收益 -5.80%，阈值 |·|≥5.00%",
+          "readout_en": "ETH day return -5.80% (threshold 5.0%)",
+          "thresholds_cfg": {
+            "price_shock_abs_pct": 5.0,
+            "funding_jump_pp": 8.0,
+            "oi_jump_abs_pct": 8.0,
+            "liq_spike_vs_prior": 2.5,
+            "iv_rv_spread_jump_pp": 8.0,
+            "vix_shock_abs_pct": 15.0,
+            "etf_spike_abs_usd": 500000000,
+            "volume_spike_abs_pct": 80.0
+          }
+        }
+      ],
+      "read_zh": "先看数字：BTC -3.91%，ETH -5.80%；永续成交 114.42 亿美金（+52.6%），现货 11.23 亿（+49.6%），清算相对前日 1.92×。OI +2.20%，存量杠杆没缩。BTC funding 年化约 3.79%（日变 +3.42pp），ETH funding 年化 -2.72%（日变 -3.67pp）。ETF 当日 BTC -1970 万、ETH -2470 万美金。对照传统：ES -0.05%、NQ -0.16% 几乎不动，VIX +5.85%，美元小升、金跌。翻译一句：币圈自己在快速换手往下走，美股这边还很温吞，只有波动率先抬头。",
+      "read_en": "依据（程序）：\n- 观测 ETH 日收益 -5.80%，阈值 |·|≥5.00%\n含义：上述触发表示相关维度超过默认日频阈值，需结合关键数理解是「价格冲击」「杠杆出清」还是「波动定价重估」。 非投资建议。",
+      "tradfi_link_note_zh": null,
+      "tradfi_link_note_en": null,
+      "text_zh": "【ETH冲击下的放量普跌日】主矛盾在价格：ETH 单日 -5.80% 触发冲击，BTC 也回撤 -3.91%；成交与清算同步抬升，杠杆存量 OI 仍小增，和美股几乎平盘形成反差。",
+      "text_en": "状态判断：现货单日大幅波动。币侧 BTC -3.91%、ETH -5.80%。传统对照 ES -0.05%、VIX +5.85%。",
+      "card": {
+        "date": "2026-12-14",
+        "prior_date": "2026-12-13",
+        "btc_ret_1d": -3.91,
+        "eth_ret_1d": -5.801,
+        "funding_ann_pct": 3.7876,
+        "funding_ann_chg_pp": 3.425,
+        "eth_funding_ann_pct": -2.72,
+        "eth_funding_ann_chg_pp": -3.665,
+        "oi_qty": 106385.976,
+        "oi_prior_qty": 104092.655,
+        "oi_chg_pct": 2.203,
+        "liq_total": 236.025,
+        "liq_vs_prior": 1.922,
+        "perp_turnover_usd": 11442308257.5147,
+        "perp_turnover_chg_pct": 52.58,
+        "perp_turnover_display_zh": "114.42 亿美金",
+        "perp_turnover_display_en": "11.44B",
+        "spot_turnover_usd": 1122901527.4956436,
+        "spot_turnover_chg_pct": 49.63,
+        "spot_turnover_display_zh": "11.23 亿美金",
+        "spot_turnover_display_en": "1.12B",
+        "iv_ann_pct": 68.27,
+        "rv_7_ann_pct": 81.2609,
+        "iv_rv_spread": -12.99,
+        "iv_rv_spread_chg_pp": -1.89,
+        "vix_ret_1d": 5.849,
+        "es_ret_1d": -0.05,
+        "nq_ret_1d": -0.158,
+        "dxy_ret_1d": 0.392,
+        "gold_ret_1d": -1.164,
+        "tradfi_sessions": {
+          "ES": {
+            "prior": "2026-12-11",
+            "day": "2026-12-14"
+          },
+          "NQ": {
+            "prior": "2026-12-11",
+            "day": "2026-12-14"
+          },
+          "VIX": {
+            "prior": "2026-12-11",
+            "day": "2026-12-14"
+          }
+        },
+        "tradfi_link_note_zh": null,
+        "tradfi_link_note_en": null
+      }
+    },
+    "cognition": {
+      "kind": "tide_notes",
+      "due_pins": 5,
+      "open_watches": 0,
+      "items": [
+        {
+          "id": "2069681d-524b-4946-bf31-33ce602934d2",
+          "question": "IV是什么意思，和VIX有什么区别"
+        }
+      ],
+      "text_zh": "潮记待办：有人在问 IV 是什么、和 VIX 有何区别。",
+      "text_en": null
+    }
+  },
+  "quiet": false,
+  "narrative_source": "llm",
+  "narrative_model": "grok-4.5",
+  "llm_error": null,
+  "brief_highlights": [
+    {
+      "text": "ETH 跌超 5% 触发冲击",
+      "tone": "warn"
+    },
+    {
+      "text": "BTC 跌近 4%",
+      "tone": "down"
+    },
+    {
+      "text": "永续与现货成交都大幅放量",
+      "tone": "neutral"
+    },
+    {
+      "text": "清算约前日两倍",
+      "tone": "warn"
+    },
+    {
+      "text": "ETF 两边净流出",
+      "tone": "down"
+    },
+    {
+      "text": "美股几乎平盘，VIX 抬头",
+      "tone": "neutral"
+    }
+  ],
+  "job": {
+    "rules_version": "daily_rules_v0",
+    "prompt_version": "daily_narrative_v3",
+    "digest_version": "daily_digest_v0"
+  },
+  "errors": []
+}
