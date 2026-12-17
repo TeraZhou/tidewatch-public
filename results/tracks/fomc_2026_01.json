@@ -5,7 +5,7 @@
   "name_en": "FOMC policy decision",
   "series": "fomc",
   "template_id": "fomc",
-  "status_zh": "反应中（数据至 T+321/3）",
+  "status_zh": "反应中（数据至 T+322/3）",
   "result_ok": true,
   "result_block": {
     "ok": true,
@@ -103,17 +103,17 @@
     "event_id": "fomc_2026_01",
     "event_date": "2026-01-28",
     "name_zh": "FOMC 利率决议",
-    "data_as_of": "2026-12-15",
-    "calendar_today": "2026-12-16",
+    "data_as_of": "2026-12-16",
+    "calendar_today": "2026-12-17",
     "terminal": true,
     "has_sep": false,
     "phase": "post_window",
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 3.5–3.75%",
-    "lead_zh": "美联储降息约25bp，走廊由3.75–4%下移至3.5–3.75%，态度偏松一档。",
-    "primer_zh": "FOMC一年大约开8次会，主要敲定联邦基金利率走廊并发布政策声明。本次走廊自3.75–4%下调至3.5–3.75%，动作降息约25bp，生效日按表为2025-12-11。声明摘意强调通胀仍偏高，并指向更快回到2%物价目标。下一钉利率决议在2026-03-18。",
-    "attitude_zh": "偏松一档：走廊下移约25bp至3.5–3.75%；声明强调通胀仍偏高，指向更快回到2%物价目标。",
+    "lead_zh": "本次偏松一档，走廊下移约25bp至3.5–3.75%。",
+    "primer_zh": "FOMC一年大约开八次会，每次主要定联邦基金利率走廊并发布政策声明。本次已将走廊从3.75–4%下调至3.5–3.75%，动作约为降息25bp，生效日为2025-12-11。声明强调通胀仍偏高，并指向更快回到2%物价目标。下一钉是2026年3月18日的FOMC利率决议。",
+    "attitude_zh": "偏松一档：走廊下移约25bp至3.5–3.75%，声明仍强调通胀偏高并指向更快回到2%目标。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -132,9 +132,9 @@
         "text": "2025-12-11"
       }
     ],
-    "narrative_zh": "会后对照：上次走廊3.75–4%，本次3.5–3.75%，明确降息约25bp，态度落在偏松一档。\n决议日T盘面：BTC +0.06%，ETH -0.53%；永续成交110.9亿，较前+6.5%；OI -0.36%；BTC资金费率7.9%。股指期货ES -0.02%，VIX +0.00%，美元指数DXY +0.24%；BTC ETF -0.20亿。量价在降息落地当日呈小幅分化，成交放大、OI略收。",
-    "watch_zh": "继续盯声明措辞与市场解读、走廊落地后的量价与资金续流，以及下一钉2026-03-18 FOMC利率决议。",
-    "status_zh": "反应中（数据至 T+321/3）",
+    "narrative_zh": "会后反应窗（决议日T）读法：走廊已从上次3.75–4%下移至本次3.5–3.75%，降息约25bp落地。\n当日量价：BTC +0.06%，ETH -0.53%；永续成交110.9亿，较基准+6.5%；OI -0.36%；BTC资金费率7.9%。传统侧ES -0.02%，VIX +0.00%，美元指数DXY +0.24%；BTC ETF -0.20亿。整体呈小幅分化，成交放量而价格波动有限。",
+    "watch_zh": "盯声明后续解读与盘面量价能否延续；下一钉2026-03-18 FOMC走廊与声明。",
+    "status_zh": "反应中（数据至 T+322/3）",
     "stance": {
       "label_zh": "偏松一档",
       "detail_zh": "走廊下移约 25bp → 3.5–3.75%",
@@ -151,8 +151,8 @@
       "name_zh": "FOMC 利率决议"
     },
     "wide_table": {
-      "data_as_of": "2026-12-15",
-      "calendar_today": "2026-12-16",
+      "data_as_of": "2026-12-16",
+      "calendar_today": "2026-12-17",
       "event_date": "2026-01-28",
       "pre_n": 3,
       "post_n": 3,
@@ -288,7 +288,7 @@
       "Voting for the monetary policy action were Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Lisa D. Cook; Beth M. Hammack; Philip N. Jefferson; Neel Kashkari; Lorie K. Logan; and Anna Paulson. Voting against this action were Stephen I. Miran and Christopher J. Waller, who preferred to lower the t…"
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-16T02:38:13Z",
+    "generated_at": "2026-12-17T01:40:19Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -327,7 +327,7 @@
     }
   ],
   "href": "event_fomc_2026_01.html",
-  "generated_at": "2026-12-16T02:38:28Z",
-  "as_of": "2026-12-16",
-  "data_as_of": "2026-12-15"
+  "generated_at": "2026-12-17T01:40:33Z",
+  "as_of": "2026-12-17",
+  "data_as_of": "2026-12-16"
 }
