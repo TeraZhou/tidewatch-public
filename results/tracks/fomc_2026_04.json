@@ -111,9 +111,9 @@
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 3.5–3.75%",
-    "lead_zh": "本次偏松一档，联邦基金利率走廊下移约 25bp 至 3.5–3.75%。",
-    "primer_zh": "FOMC 一年大约开 8 次会，主要定联邦基金利率走廊并发布声明。走廊是隔夜利率的操作目标区间，声明说明委员会对通胀与就业的权衡。下次利率决议钉在 2026-06-17。本场已落地，反应窗继续看量价与声明后续解读。",
-    "attitude_zh": "态度偏松一档：走廊下移约 25bp 至 3.5–3.75%，声明仍点出通胀偏高、指向更快回到 2% 目标。",
+    "lead_zh": "本次偏松一档，联邦基金利率走廊下移约25bp至3.5–3.75%。",
+    "primer_zh": "FOMC一年大约开八次会，每次主要定联邦基金利率走廊并发布声明。走廊是政策利率的操作区间，声明则说明委员会对通胀与就业的权衡。下一钉落在2026-06-17的FOMC利率决议。本场已落地降息约25bp，生效日按结果表为2025-12-11。",
+    "attitude_zh": "态度偏松一档：降息约25bp，走廊下移至3.5–3.75%。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -132,8 +132,8 @@
         "text": "2025-12-11"
       }
     ],
-    "narrative_zh": "决议日 T（2026-04-29）：BTC -0.74%、ETH -1.59%，永续 OI -2.19%，BTC 资金费率 -4.7%，BTC ETF 净流出 1.38 亿；同期 ES -0.04%、VIX +5.50%、DXY +0.30%，风险资产与波动同步承压。\n会后 T+2（2026-05-01，驱动日）：BTC 收复至 +2.47%、ETH +1.69%，OI 回升 +8.96%，资金费率收窄至 -0.9%；ES +0.20%、VIX +0.59%、DXY +0.13%。走廊由上次 3.75–4% 下移至 3.5–3.75%（降息约 25bp，生效标注 2025-12-11），声明强调通胀仍偏高并指向更快回到 2% 物价目标；盘面从决议日回撤转为 T+2 反弹与仓位回补。",
-    "watch_zh": "盯新走廊 3.5–3.75% 是否站稳、声明里通胀与 2% 目标表述的后续解读、BTC/ETH 与 OI·资金费率·ETF 流量能否延续 T+2 修复，以及下一钉 2026-06-17 决议。",
+    "narrative_zh": "决议日T（2026-04-29）盘面先承压：BTC -0.74%，ETH -1.59%，永续OI -2.19%，BTC资金费率 -4.7%，BTC ETF净流 -1.38亿；同期ES -0.04%，VIX +5.50%，DXY +0.30%。\n会后T+2（2026-05-01）转为回升：BTC +2.47%，ETH +1.69%，OI +8.96%，资金费率收至 -0.9%；ES +0.20%，VIX +0.59%，DXY +0.13%。走廊从上次3.75–4%下移至3.5–3.75%，声明侧强调通胀仍偏高并指向更快回到2%物价目标。",
+    "watch_zh": "盯声明后续措辞是否继续强调通胀偏高与回2%路径，盘面量价与OI能否延续T+2回升，下一钉2026-06-17决议的走廊与声明。",
     "status_zh": "反应中（数据至 T+231/3）",
     "stance": {
       "label_zh": "偏松一档",
@@ -320,7 +320,7 @@
       "Voting for the monetary policy action were Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Lisa D. Cook; Philip N. Jefferson; Anna Paulson; and Christopher J. Waller. Voting against this action were Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/4 perce…"
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-17T01:40:47Z",
+    "generated_at": "2026-12-17T02:37:12Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -391,7 +391,7 @@
     }
   ],
   "href": "event_fomc_2026_04.html",
-  "generated_at": "2026-12-17T01:40:59Z",
+  "generated_at": "2026-12-17T02:37:25Z",
   "as_of": "2026-12-17",
   "data_as_of": "2026-12-16"
 }
