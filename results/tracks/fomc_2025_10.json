@@ -111,9 +111,9 @@
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 3.75–4%",
-    "lead_zh": "走廊下移约25bp至3.75–4%，立场偏松一档。",
-    "primer_zh": "FOMC每年大约召开8次会议，每次核定联邦基金利率走廊并发布政策声明。走廊与声明是会后读政策态度的主轴。本次决议已落地，下一钉为2025年12月10日FOMC利率决议。",
-    "attitude_zh": "偏松一档：走廊下移约25bp → 3.75–4%。",
+    "lead_zh": "会后定调偏松一档：联邦基金利率走廊下移约25bp至3.75–4%。",
+    "primer_zh": "FOMC全年大约开八次会，每次给出联邦基金利率目标走廊并发布政策声明。走廊是隔夜政策利率的操作区间，声明说明委员会对通胀与就业的权衡。本次决议已落地，下一钉为2025-12-10的FOMC利率决议。",
+    "attitude_zh": "态度偏松一档：走廊下移约25bp至3.75–4%，声明仍点出通胀偏高、指向更快回到2%目标。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -132,8 +132,8 @@
         "text": "2025-10-30"
       }
     ],
-    "narrative_zh": "决议前走廊为4–4.25%。本次FOMC将走廊下移约25bp至3.75–4%，动作记为降息约25bp，自2025-10-30生效。\n声明强调通胀仍偏高，并指向更快回到2%物价目标。会前维持前区间，会后明确偏松一档的走廊下移，态度与结果表一致。",
-    "watch_zh": "盯声明如何平衡「通胀仍偏高」与更快回到2%目标的表述，生效日后盘面量价，以及下一钉2025-12-10走廊与声明。",
+    "narrative_zh": "会前走廊停在4–4.25%。会后结果表显示：动作降息约25bp，本次走廊改为3.75–4%，生效日2025-10-30。\n并置读法很直接——上一档4–4.25%整体下移约25bp进入3.75–4%，姿态落在「偏松一档」。声明摘意强调通胀仍偏高，并指向更快回到2%物价目标；量价宽表在本场决议日行多为空，盘面细节不以本表外数字补写。",
+    "watch_zh": "盯新走廊3.75–4%是否站稳、声明后续表述如何被定价，以及盘面在反应窗的延续；下一钉看2025-12-10 FOMC利率决议。",
     "status_zh": "反应中（数据至 T+414/3）",
     "stance": {
       "label_zh": "偏松一档",
@@ -288,7 +288,7 @@
       "Voting for the monetary policy action were Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Alberto G. Musalem; and Christopher J. Waller. Voting against this action were Stephen I. Miran, who preferred to lower the target r…"
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-18T01:46:47Z",
+    "generated_at": "2026-12-18T02:35:50Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -327,7 +327,7 @@
     }
   ],
   "href": "event_fomc_2025_10.html",
-  "generated_at": "2026-12-18T01:47:02Z",
+  "generated_at": "2026-12-18T02:36:01Z",
   "as_of": "2026-12-18",
   "data_as_of": "2026-12-17"
 }
