@@ -1,7 +1,7 @@
 {
   "schema": "tidewatch_public_v1",
-  "generated_at": "2026-12-18T02:34:36Z",
-  "data_as_of": "2026-12-17",
+  "generated_at": "2026-12-21T01:43:11Z",
+  "data_as_of": "2026-12-20",
   "source_kind": "kitchen_view",
   "package_root": "public_site",
   "site": {
@@ -168,6 +168,9 @@
     "daily_2026-12-15": "site/daily_20261215.html",
     "daily_2026-12-16": "site/daily_20261216.html",
     "daily_2026-12-17": "site/daily_20261217.html",
+    "daily_2026-12-18": "site/daily_20261218.html",
+    "daily_2026-12-19": "site/daily_20261219.html",
+    "daily_2026-12-20": "site/daily_20261220.html",
     "calendar": "site/calendar.html",
     "monthly": "site/monthly.html",
     "quarterly": "site/quarterly.html",
@@ -208,6 +211,7 @@
     "report/weekly_20261123_20261129.html",
     "report/weekly_20261130_20261206.html",
     "report/weekly_20261207_20261213.html",
+    "report/weekly_20261214_20261220.html",
     "report/monthly_202608.html",
     "report/monthly_202609.html",
     "report/monthly_202610.html",
@@ -216,10 +220,10 @@
   ],
   "copied_files": {
     "dashboard": 1,
-    "daily": 161,
-    "context": 23,
-    "narrative": 23,
-    "snapshots": 23,
+    "daily": 164,
+    "context": 24,
+    "narrative": 24,
+    "snapshots": 24,
     "results": 90,
     "etf": 1
   },
@@ -229,7 +233,7 @@
     "ok": true,
     "errors": [],
     "warnings": [],
-    "report_count": 18,
-    "html_count": 240
+    "report_count": 19,
+    "html_count": 244
   }
 }

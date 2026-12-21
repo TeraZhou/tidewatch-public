@@ -1,0 +1,137 @@
+{
+  "report_id": "weekly_20261214_20261220",
+  "labels": {
+    "rules_version": "label_rules_v0",
+    "trend": {
+      "id": "chop_high",
+      "name_zh": "高位震荡",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.ret_window_pct",
+        "crypto.BTC.max_daily_ret_pct"
+      ]
+    },
+    "leverage": {
+      "id": "leverage_neutral",
+      "name_zh": "杠杆中性",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.funding_end",
+        "crypto.BTC.oi_chg_pct",
+        "crypto.BTC.liq_peak_vs_median"
+      ]
+    },
+    "vol": {
+      "id": "mid",
+      "name_zh": "中等波动",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.realized_vol_ann_pct_approx",
+        "crypto.BTC.rv_ann_pct",
+        "crypto.BTC.max_daily_ret_pct"
+      ]
+    },
+    "vol_premium": {
+      "id": "iv_rich",
+      "name_zh": "期权偏贵（IV 相对 RV 溢价）",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.iv_ann_pct_end",
+        "crypto.BTC.rv_ann_pct",
+        "crypto.BTC.iv_rv_spread_end"
+      ],
+      "spread_pct_pts": 18.61
+    },
+    "tradfi_link": {
+      "id": "crypto_idiosyncratic",
+      "name_zh": "加密偏独立",
+      "confidence": "rule",
+      "evidence_feature_keys": [
+        "crypto.BTC.ret_window_pct",
+        "tradfi.ES.ret_window_pct",
+        "cross.decoupling_flag"
+      ]
+    },
+    "attention_suggestion": {
+      "id": "S1",
+      "name_zh": "记一笔",
+      "by": "rules"
+    }
+  },
+  "features_brief": {
+    "btc_ret": -2.433,
+    "rv_ann": 51.07,
+    "iv_end": 69.68,
+    "iv_rv_spread": 18.61,
+    "funding_ann": 5.49,
+    "eth_funding_ann": 3.3,
+    "oi_chg": 7.039,
+    "perp_turnover_sum_usd": 90076448253.09,
+    "perp_turnover_sum_display_zh": "900.76 亿美金",
+    "perp_turnover_sum_display_en": "90.08B",
+    "perp_turnover_wow_pct": -7.32,
+    "perp_activity_id": "normal",
+    "spot_turnover_sum_usd": 8638128521.62,
+    "spot_turnover_sum_display_zh": "86.38 亿美金",
+    "spot_turnover_sum_display_en": "8.64B",
+    "etf_btc_net_usd": -902400000.0,
+    "etf_btc_net_display_zh": "-9.02 亿美金",
+    "etf_btc_net_display_en": "-902.40M",
+    "etf_eth_net_usd": 47700000.0,
+    "etf_eth_net_display_zh": "+47.70 百万美金",
+    "etf_eth_net_display_en": "+47.70M",
+    "etf_channel_id": "mild_outflow",
+    "etf_channel_zh": "温和流出",
+    "etf_channel_en": "mild outflow"
+  },
+  "strategy_env_brief": {
+    "matched": [
+      "mean_reversion",
+      "vol_harvest"
+    ],
+    "mismatched": [
+      "trend_following"
+    ]
+  },
+  "open_watch_items": [
+    {
+      "id": "w1",
+      "text": {
+        "zh": "IV-RV 点差（目前约 +18.6）下周是否收窄至更中性区间，或在高位震荡中维持偏贵。",
+        "en": "Whether the IV-RV gap (~+18.6 now) narrows toward neutral next week or stays rich through continued high chop."
+      },
+      "watchable": true,
+      "template_hint": "iv_still_rich",
+      "rationale_zh": "本周核心矛盾之一是期权偏贵与中等已实现并存，点差方向直接决定 vol_harvest 叙事是否延续。",
+      "source": "llm_narrative"
+    },
+    {
+      "id": "w2",
+      "text": {
+        "zh": "BTC 美现货 ETF 净流是否由温和流出转为接近零或重新净流入（对照本周 -9.02 亿与 4 流出日）。",
+        "en": "Whether BTC US spot ETF net flips from mild outflow toward flat or inflow again (vs this week’s -$902M and 4 outflow days)."
+      },
+      "watchable": true,
+      "template_hint": "etf_flow_flip",
+      "rationale_zh": "通道姿态刚从上周净流入切到本周温和流出，是下期最易核对的现货需求哨。",
+      "source": "llm_narrative"
+    },
+    {
+      "id": "w3",
+      "text": {
+        "zh": "高位震荡是否伴随现货/永续成交额继续环比萎缩，或量能重新放大并改变路径标签。",
+        "en": "Whether high-level chop continues with further spot/perp turnover contraction WoW, or activity re-expands and shifts the path label."
+      },
+      "watchable": true,
+      "template_hint": "vol_still_high",
+      "rationale_zh": "本周量能已降温，若萎缩延续，震荡摩擦与假突破风险的观察权重会上升。",
+      "source": "llm_narrative"
+    }
+  ],
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "label": "2026-12-14～2026-12-20",
+    "incomplete_end": false
+  }
+}

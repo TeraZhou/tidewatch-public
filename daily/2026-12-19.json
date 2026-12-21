@@ -1,0 +1,109 @@
+{
+  "schema": "daily_digest_v0",
+  "date": "2026-12-19",
+  "date_effective": "2026-12-19",
+  "as_of": "2026-12-21T01:36:53Z",
+  "timezone_display": "Asia/Shanghai",
+  "state_glance": {
+    "date": "2026-12-19",
+    "prior_date": "2026-12-18",
+    "btc_ret_1d": 2.919,
+    "eth_ret_1d": 3.181,
+    "oi_qty": 114107.959,
+    "oi_chg_pct": 0.03,
+    "funding_ann_pct": 10.95,
+    "funding_ann_chg_pp": 0.631,
+    "eth_funding_ann_pct": 10.95,
+    "eth_funding_ann_chg_pp": 0.0,
+    "perp_turnover_usd": 8333838989.4443,
+    "perp_turnover_chg_pct": -38.32,
+    "spot_turnover_usd": 807617767.30524,
+    "spot_turnover_chg_pct": -34.56,
+    "btc_etf_net_usd": 12600000.0,
+    "eth_etf_net_usd": 43000000.0,
+    "etf_lookback_sum_btc_usd": -609200000.0,
+    "etf_lookback_sum_eth_usd": 94200000.0,
+    "es_ret_1d": 0.261,
+    "nq_ret_1d": -0.055,
+    "vix_ret_1d": -14.671,
+    "dxy_ret_1d": 0.226,
+    "gold_ret_1d": -1.518,
+    "tradfi_sessions": {
+      "ES": {
+        "prior": "2026-12-17",
+        "day": "2026-12-18"
+      },
+      "NQ": {
+        "prior": "2026-12-17",
+        "day": "2026-12-18"
+      },
+      "VIX": {
+        "prior": "2026-12-17",
+        "day": "2026-12-18"
+      }
+    },
+    "tradfi_link_note_zh": null,
+    "tradfi_link_note_en": null,
+    "label_jumps": [],
+    "weather_zh": "近况：BTC +2.92%（有波动、未过异常默认线） · ETH +3.18% · OI 日变 +0.03% · 永续成交额 83.34 亿美金（日变 -38.3%） · BTC ETF 净流 +12.60 百万美金",
+    "weather_en": "Weather: BTC +2.92% · ETH +3.18% · OI +0.03% d/d · perp turnover 8.33B (-38.3% d/d) · BTC ETF net +12.60M",
+    "text_zh": "币圈温和收涨、量能明显收缩：BTC +2.92%、ETH +3.18%，OI 几乎不动，永续成交额回落逾三成。传统侧 VIX 大降，股指分化。",
+    "text_en": "Mild crypto bounce with thinner volume: BTC +2.92%, ETH +3.18%, OI flat, perp turnover down over 30%. VIX dropped hard; equities mixed."
+  },
+  "slots": {
+    "external": null,
+    "driver": null,
+    "cognition": {
+      "kind": "tide_notes",
+      "due_pins": 5,
+      "open_watches": 0,
+      "items": [
+        {
+          "id": "2069681d-524b-4946-bf31-33ce602934d2",
+          "question": "IV是什么意思，和VIX有什么区别"
+        }
+      ],
+      "text_zh": "潮记待办：可回看「IV 是什么、和 VIX 有何区别」——今日 IV−RV 点差仍在、VIX 单日大降，正好对照。",
+      "text_en": null
+    }
+  },
+  "quiet": false,
+  "narrative_source": "llm",
+  "narrative_model": "grok-4.5",
+  "llm_error": null,
+  "brief_highlights": [
+    {
+      "text": "BTC +2.92%",
+      "tone": "up"
+    },
+    {
+      "text": "ETH +3.18%",
+      "tone": "up"
+    },
+    {
+      "text": "OI 几乎不动",
+      "tone": "neutral"
+    },
+    {
+      "text": "永续成交额回落逾三成",
+      "tone": "down"
+    },
+    {
+      "text": "VIX 大降",
+      "tone": "up"
+    },
+    {
+      "text": "量能明显收缩",
+      "tone": "down"
+    }
+  ],
+  "job": {
+    "rules_version": "daily_rules_v0",
+    "prompt_version": "daily_narrative_v3",
+    "digest_version": "daily_digest_v0"
+  },
+  "errors": [
+    "etf_btc_using_2026-12-18",
+    "etf_eth_using_2026-12-18"
+  ]
+}

@@ -5,7 +5,7 @@
   "name_en": "FOMC policy decision",
   "series": "fomc",
   "template_id": "fomc",
-  "status_zh": "反应中（数据至 T+547/3）",
+  "status_zh": "反应中（数据至 T+550/3）",
   "result_ok": true,
   "result_block": {
     "ok": true,
@@ -103,17 +103,17 @@
     "event_id": "fomc_2025_06",
     "event_date": "2025-06-18",
     "name_zh": "FOMC 利率决议",
-    "data_as_of": "2026-12-17",
-    "calendar_today": "2026-12-18",
+    "data_as_of": "2026-12-20",
+    "calendar_today": "2026-12-21",
     "terminal": true,
     "has_sep": false,
     "phase": "post_window",
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 4.25–4.5%",
-    "lead_zh": "会后定调偏松一档：走廊下移约 25bp 至 4.25–4.5%。",
-    "primer_zh": "FOMC 一年大约开八次会，每次给出联邦基金利率目标走廊并发布声明。本次已将走廊自 4.5–4.75% 下调约 25bp 至 4.25–4.5%。下一钉落在 2025-07-30 的 FOMC 利率决议。会与声明一起构成政策锚点，市场随后在反应窗里消化。",
-    "attitude_zh": "偏松一档：降息约 25bp，走廊移至 4.25–4.5%。",
+    "lead_zh": "会后定调偏松一档：联邦基金利率走廊下移约 25bp 至 4.25–4.5%。",
+    "primer_zh": "FOMC 一年大约开八次会，每次给出联邦基金利率目标走廊并发布声明。本次已将走廊自 4.5–4.75% 下调约 25bp 至 4.25–4.5%。下一钉是 2025-07-30 的 FOMC 利率决议。声明侧摘意强调通胀仍偏高，并指向更快回到 2% 物价目标。",
+    "attitude_zh": "偏松一档：走廊下移约 25bp → 4.25–4.5%。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -132,9 +132,9 @@
         "text": "2024-12-19"
       }
     ],
-    "narrative_zh": "决议落地：上次走廊 4.5–4.75%，本次走廊 4.25–4.5%，动作降息约 25bp，生效标注为 2024-12-19。\n姿态对应「偏松一档」，走廊明确下移约 25bp。声明摘意强调通胀仍偏高，并指向更快回到 2% 物价目标。\n本场 wide 表在决议日 T 未给出 BTC/ETH/期现与美元、VIX 等量价字段，故不作盘面涨跌并置；只把走廊与声明结果钉死，供反应窗对照。",
-    "watch_zh": "盯走廊是否稳在 4.25–4.5%、声明对通胀与 2% 目标的表述有无后续微调，以及盘面在反应窗的量价承接；下一钉 2025-07-30。",
-    "status_zh": "反应中（数据至 T+547/3）",
+    "narrative_zh": "决议落地：上次走廊 4.5–4.75%，本次走廊 4.25–4.5%，动作降息约 25bp，生效标注为 2024-12-19。\n反应窗内宽表决议日 T 量价字段均为空，本场可读数字以结果短表走廊与幅度为准：下移约 25bp、新区间 4.25–4.5%。\n态度与短表一致，记为偏松一档，不外推未给出的涨跌或新闻。",
+    "watch_zh": "盯新走廊 4.25–4.5% 是否站稳、声明里通胀与 2% 目标表述的后续传导，以及盘面利率敏感品种的反应；下一钉 2025-07-30 FOMC。",
+    "status_zh": "反应中（数据至 T+550/3）",
     "stance": {
       "label_zh": "偏松一档",
       "detail_zh": "走廊下移约 25bp → 4.25–4.5%",
@@ -151,8 +151,8 @@
       "name_zh": "FOMC 利率决议"
     },
     "wide_table": {
-      "data_as_of": "2026-12-17",
-      "calendar_today": "2026-12-18",
+      "data_as_of": "2026-12-20",
+      "calendar_today": "2026-12-21",
       "event_date": "2025-06-18",
       "pre_n": 3,
       "post_n": 3,
@@ -288,7 +288,7 @@
       "Voting for the monetary policy action were Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Adriana D. Kugler; Alberto G. Musalem; Jeffrey R. Schmid; and Christopher J. Waller."
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-18T02:35:17Z",
+    "generated_at": "2026-12-21T01:43:51Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -327,7 +327,7 @@
     }
   ],
   "href": "event_fomc_2025_06.html",
-  "generated_at": "2026-12-18T02:35:27Z",
-  "as_of": "2026-12-18",
-  "data_as_of": "2026-12-17"
+  "generated_at": "2026-12-21T01:44:01Z",
+  "as_of": "2026-12-21",
+  "data_as_of": "2026-12-20"
 }
