@@ -111,8 +111,8 @@
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 3.5–3.75%",
-    "lead_zh": "美联储将走廊下移约25bp至3.5–3.75%，态度偏松一档。",
-    "primer_zh": "FOMC每年大约召开8次，主要标定联邦基金利率走廊并发布政策声明。本次把走廊从3.75–4%下调至3.5–3.75%，动作约降息25bp。声明强调通胀仍偏高，并指向更快回到2%物价目标。下一钉是2026年3月18日的FOMC利率决议。",
+    "lead_zh": "走廊下移约25bp至3.5–3.75%，态度偏松一档。",
+    "primer_zh": "FOMC一年大约开八次会，主要定联邦基金利率走廊并发布声明。本次已落地：走廊由3.75–4%下调至3.5–3.75%，动作降息约25bp。声明强调通胀仍偏高，指向更快回到2%物价目标。下一钉是2026年3月18日FOMC利率决议。",
     "attitude_zh": "偏松一档：走廊下移约25bp → 3.5–3.75%。",
     "result_lines": [
       {
@@ -132,8 +132,8 @@
         "text": "2025-12-11"
       }
     ],
-    "narrative_zh": "会后反应窗（决议日T）：走廊已从3.75–4%下移至3.5–3.75%。当日BTC +0.06%，ETH -0.53%，永续成交110.9亿（较前+6.5%），OI -0.36%，BTC资金费率7.9%；ES -0.02%，VIX +0.00%，DXY +0.24%，BTC ETF -0.20亿。\n量价并置看，降息落地当日加密与股指波动有限，成交放量、美元小幅走强、ETF录得净流出。",
-    "watch_zh": "盯声明后续解读与通胀表述、盘面量价与资金续流、下一钉2026-03-18走廊与声明。",
+    "narrative_zh": "会前走廊在3.75–4%。会后落地为3.5–3.75%，降息约25bp，生效标注为2025-12-11；态度偏松一档，声明摘意强调通胀仍偏高、指向更快回到2%物价目标。\n决议日T盘面：BTC +0.06%，ETH -0.53%；永续成交110.9亿（+6.5%），OI -0.36%，BTC资金费率7.9%；ES -0.02%，VIX +0.00%，DXY +0.24%；BTC ETF -0.20亿。成交放大、价格波动有限，股指与美元同步偏平。",
+    "watch_zh": "盯走廊是否稳在3.5–3.75%、声明后续解读、盘面量价与资金费率，以及下一钉2026-03-18 FOMC。",
     "status_zh": "反应中（数据至 T+327/3）",
     "stance": {
       "label_zh": "偏松一档",
@@ -288,7 +288,7 @@
       "Voting for the monetary policy action were Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Lisa D. Cook; Beth M. Hammack; Philip N. Jefferson; Neel Kashkari; Lorie K. Logan; and Anna Paulson. Voting against this action were Stephen I. Miran and Christopher J. Waller, who preferred to lower the t…"
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-22T01:38:28Z",
+    "generated_at": "2026-12-22T02:36:28Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -327,7 +327,7 @@
     }
   ],
   "href": "event_fomc_2026_01.html",
-  "generated_at": "2026-12-22T01:38:45Z",
+  "generated_at": "2026-12-22T02:36:43Z",
   "as_of": "2026-12-22",
   "data_as_of": "2026-12-21"
 }
