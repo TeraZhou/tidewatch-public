@@ -1,7 +1,7 @@
 {
   "schema": "tidewatch_public_v1",
-  "generated_at": "2026-12-21T02:34:55Z",
-  "data_as_of": "2026-12-20",
+  "generated_at": "2026-12-22T01:36:27Z",
+  "data_as_of": "2026-12-21",
   "source_kind": "kitchen_view",
   "package_root": "public_site",
   "site": {
@@ -171,6 +171,7 @@
     "daily_2026-12-18": "site/daily_20261218.html",
     "daily_2026-12-19": "site/daily_20261219.html",
     "daily_2026-12-20": "site/daily_20261220.html",
+    "daily_2026-12-21": "site/daily_20261221.html",
     "calendar": "site/calendar.html",
     "monthly": "site/monthly.html",
     "quarterly": "site/quarterly.html",
@@ -220,7 +221,7 @@
   ],
   "copied_files": {
     "dashboard": 1,
-    "daily": 164,
+    "daily": 165,
     "context": 24,
     "narrative": 24,
     "snapshots": 24,
@@ -234,6 +235,6 @@
     "errors": [],
     "warnings": [],
     "report_count": 19,
-    "html_count": 244
+    "html_count": 245
   }
 }
