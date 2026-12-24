@@ -112,8 +112,8 @@
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 4.25–4.5%",
     "lead_zh": "会后反应窗：走廊下移约25bp至4.25–4.5%，态度偏松一档。",
-    "primer_zh": "FOMC一年大约开八次会，每次定联邦基金利率目标走廊并发布声明。本次已将走廊自4.5–4.75%下移约25bp至4.25–4.5%。下一钉落在2025-05-07的FOMC利率决议。声明摘意指向更快回到2%物价目标，仍框在双使命内。",
-    "attitude_zh": "偏松一档：走廊下移约25bp → 4.25–4.5%。",
+    "primer_zh": "FOMC一年约开八次会，主要定联邦基金利率走廊并发声明。本次已将走廊从4.5–4.75%下调约25bp至4.25–4.5%。下一钉落在2025-05-07。声明摘意指向更快回到2%物价目标，仍框在双使命内。",
+    "attitude_zh": "偏松一档：走廊下移约25bp至4.25–4.5%，声明摘意指向更快回到2%物价目标，仍框在双使命内。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -132,8 +132,8 @@
         "text": "2024-12-19"
       }
     ],
-    "narrative_zh": "决议落地：上次走廊4.5–4.75%，本次走廊4.25–4.5%，动作降息约25bp，生效标注为2024-12-19。\n会前宽表在本场T日量价字段均为空，无可用会前涨跌或成交额并置；只读结果短表与立场——走廊下移约25bp，站位偏松一档。\n反应窗状态为会后·反应中，数据截至标注时点，盘面具体幅度本表未给出，故不外推。",
-    "watch_zh": "盯声明后续表述是否继续强调更快回到2%目标、走廊是否稳在4.25–4.5%，以及下一钉2025-05-07决议前的量价与波动；本产品不涉及点阵或预测摘要。",
+    "narrative_zh": "决议落地：上次走廊4.5–4.75%，本次4.25–4.5%，动作降息约25bp，生效标注2024-12-19。\n会前到会后并置看，就是走廊整体下移约25bp这一档，态度标为偏松一档；宽表决议日T量价字段为空，无额外成交或波动幅度可对读。\n反应窗仍在进行，数据截至标注时点，先锚定走廊与声明钩子，不外推未给出的盘面涨跌。",
+    "watch_zh": "盯走廊是否稳在4.25–4.5%、声明后续表述、盘面量价接力，以及下一钉2025-05-07。",
     "status_zh": "反应中（数据至 T+644/3）",
     "stance": {
       "label_zh": "偏松一档",
@@ -288,7 +288,7 @@
       "Voting for the monetary policy action were Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Adriana D. Kugler; Alberto G. Musalem; and Jeffrey R. Schmid. Voting against this action was Christopher J. Waller, who supported no…"
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-24T01:29:02Z",
+    "generated_at": "2026-12-24T02:33:59Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -327,7 +327,7 @@
     }
   ],
   "href": "event_fomc_2025_03.html",
-  "generated_at": "2026-12-24T01:29:13Z",
+  "generated_at": "2026-12-24T02:34:08Z",
   "as_of": "2026-12-24",
   "data_as_of": "2026-12-23"
 }
