@@ -5,7 +5,7 @@
   "name_en": "FOMC policy decision",
   "series": "fomc",
   "template_id": "fomc",
-  "status_zh": "反应中（数据至 T+237/3）",
+  "status_zh": "反应中（数据至 T+238/3）",
   "result_ok": true,
   "result_block": {
     "ok": true,
@@ -103,17 +103,17 @@
     "event_id": "fomc_2026_04",
     "event_date": "2026-04-29",
     "name_zh": "FOMC 利率决议",
-    "data_as_of": "2026-12-22",
-    "calendar_today": "2026-12-23",
+    "data_as_of": "2026-12-23",
+    "calendar_today": "2026-12-24",
     "terminal": true,
     "has_sep": false,
     "phase": "post_window",
     "badge_zh": "会后·反应窗",
     "badge_en": "Post · reaction",
     "headline_zh": "FOMC · 降息 25bp → 3.5–3.75%",
-    "lead_zh": "会后偏松一档落地：走廊下移约25bp至3.5–3.75%，声明仍点通胀偏高、指向更快回到2%。",
-    "primer_zh": "FOMC一年大约开八次会，每次主要定联邦基金利率走廊并发布声明。本次已将走廊从3.75–4%下调约25bp至3.5–3.75%。下一钉盯2026-06-17决议。声明摘意强调通胀仍偏高，并指向更快回到2%物价目标。",
-    "attitude_zh": "态度偏松一档：走廊下移约25bp至3.5–3.75%，声明仍强调通胀偏高并指向更快回到2%。",
+    "lead_zh": "美联储降息约25bp，联邦基金利率走廊下移至3.5–3.75%，立场偏松一档。",
+    "primer_zh": "FOMC一年大约开八次会，主要定联邦基金利率目标走廊并发布声明。本次已将走廊自3.75–4%下移约25bp至3.5–3.75%。声明摘意强调通胀仍偏高，并指向更快回到2%物价目标。下一钉是2026-06-17的FOMC利率决议。",
+    "attitude_zh": "偏松一档：走廊下移约25bp至3.5–3.75%。",
     "result_lines": [
       {
         "label_zh": "上次走廊",
@@ -132,9 +132,9 @@
         "text": "2025-12-11"
       }
     ],
-    "narrative_zh": "决议日T（4/29）：BTC -0.74%、ETH -1.59%，OI -2.19%，BTC资金费率 -4.7%；ES -0.04%、VIX +5.50%、DXY +0.30%，BTC ETF -1.38亿，风险资产与杠杆先收缩、波动抬升。\n会后T+2（5/1）：BTC +2.47%、ETH +1.69%，OI +8.96%，资金费率 -0.9%；ES +0.20%、VIX +0.59%、DXY +0.13%。降息25bp落地后，现货与持仓量自T日回撤转为回补，波动与美元升幅收窄。",
-    "watch_zh": "盯走廊是否稳在3.5–3.75%、声明后续表述、盘面量价与OI/费率能否延续T+2回补，以及下一钉2026-06-17决议。",
-    "status_zh": "反应中（数据至 T+237/3）",
+    "narrative_zh": "决议日T（2026-04-29）：BTC -0.74%、ETH -1.59%，永续持仓OI -2.19%，BTC资金费率 -4.7%；标普ES -0.04%、VIX +5.50%、美元DXY +0.30%，BTC现货ETF净流出约1.38亿。当日风险资产与杠杆同步收缩，波动抬升。\n会后T+2（2026-05-01，驱动日）：BTC +2.47%、ETH +1.69%，OI回升+8.96%，资金费率仍为-0.9%；ES +0.20%、VIX +0.59%、DXY +0.13%。降息落地后的两日窗口里，价格与持仓自决议日回撤转为反弹，杠杆重新堆积。",
+    "watch_zh": "盯声明后续措辞与通胀路径表述是否延续“更快回到2%”；盘面继续看BTC/ETH波动、OI与资金费率、ETF流向及ES/VIX/DXY联动；下一钉2026-06-17 FOMC走廊与声明。",
+    "status_zh": "反应中（数据至 T+238/3）",
     "stance": {
       "label_zh": "偏松一档",
       "detail_zh": "走廊下移约 25bp → 3.5–3.75%",
@@ -151,8 +151,8 @@
       "name_zh": "FOMC 利率决议"
     },
     "wide_table": {
-      "data_as_of": "2026-12-22",
-      "calendar_today": "2026-12-23",
+      "data_as_of": "2026-12-23",
+      "calendar_today": "2026-12-24",
       "event_date": "2026-04-29",
       "pre_n": 3,
       "post_n": 3,
@@ -320,7 +320,7 @@
       "Voting for the monetary policy action were Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Lisa D. Cook; Philip N. Jefferson; Anna Paulson; and Christopher J. Waller. Voting against this action were Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/4 perce…"
     ],
     "footer_zh": "市况数来自看板/日卡 · 官方数来自结果卡 · 并置≠因果 · 非投资建议",
-    "generated_at": "2026-12-23T02:37:17Z",
+    "generated_at": "2026-12-24T01:30:32Z",
     "narrative_source": "llm",
     "llm_error": null
   },
@@ -391,7 +391,7 @@
     }
   ],
   "href": "event_fomc_2026_04.html",
-  "generated_at": "2026-12-23T02:37:29Z",
-  "as_of": "2026-12-23",
-  "data_as_of": "2026-12-22"
+  "generated_at": "2026-12-24T01:30:41Z",
+  "as_of": "2026-12-24",
+  "data_as_of": "2026-12-23"
 }
