@@ -1,0 +1,106 @@
+{
+  "schema": "daily_digest_v0",
+  "date": "2026-12-24",
+  "date_effective": "2026-12-24",
+  "as_of": "2026-12-28T01:40:51Z",
+  "timezone_display": "Asia/Shanghai",
+  "state_glance": {
+    "date": "2026-12-24",
+    "prior_date": "2026-12-23",
+    "btc_ret_1d": 4.558,
+    "eth_ret_1d": 2.27,
+    "oi_qty": 114390.346,
+    "oi_chg_pct": -1.283,
+    "funding_ann_pct": 6.4605,
+    "funding_ann_chg_pp": -4.489,
+    "eth_funding_ann_pct": 0.9286,
+    "eth_funding_ann_chg_pp": -10.021,
+    "perp_turnover_usd": 14621933635.4312,
+    "perp_turnover_chg_pct": 31.84,
+    "spot_turnover_usd": 1469174891.3848498,
+    "spot_turnover_chg_pct": 37.63,
+    "btc_etf_net_usd": 281700000.0,
+    "eth_etf_net_usd": 36400000.0,
+    "etf_lookback_sum_btc_usd": 7600000.0,
+    "etf_lookback_sum_eth_usd": 16800000.0,
+    "es_ret_1d": 0.709,
+    "nq_ret_1d": 0.462,
+    "vix_ret_1d": -5.485,
+    "dxy_ret_1d": -0.291,
+    "gold_ret_1d": 0.777,
+    "tradfi_sessions": {
+      "ES": {
+        "prior": "2026-12-23",
+        "day": "2026-12-24"
+      },
+      "NQ": {
+        "prior": "2026-12-23",
+        "day": "2026-12-24"
+      },
+      "VIX": {
+        "prior": "2026-12-23",
+        "day": "2026-12-24"
+      }
+    },
+    "tradfi_link_note_zh": "BTC 与 ES 同向（BTC +4.56% · ES +0.71%）",
+    "tradfi_link_note_en": "BTC and ES same direction (BTC +4.56% · ES +0.71%)",
+    "label_jumps": [],
+    "weather_zh": "近况：BTC +4.56%（有波动、未过异常默认线） · ETH +2.27% · OI 日变 -1.28% · 永续成交额 146.22 亿美金（日变 +31.8%） · BTC ETF 净流 +2.82 亿美金",
+    "weather_en": "Weather: BTC +4.56% · ETH +2.27% · OI -1.28% d/d · perp turnover 14.62B (+31.8% d/d) · BTC ETF net +281.70M",
+    "text_zh": "近况偏暖：BTC 日涨 4.56%，ETH +2.27%，永续成交放到 146.22 亿美金、现货也跟涨；OI 小降、费率明显回落，BTC ETF 净流入约 2.82 亿。美股同步偏强。",
+    "text_en": "Warm session: BTC +4.56%, ETH +2.27%, perp turnover 14.62B (+32% d/d); OI -1.28%, funding eased, BTC ETF net +$282M. Equities same direction."
+  },
+  "slots": {
+    "external": null,
+    "driver": null,
+    "cognition": {
+      "kind": "tide_notes",
+      "due_pins": 5,
+      "open_watches": 0,
+      "items": [
+        {
+          "id": "2069681d-524b-4946-bf31-33ce602934d2",
+          "question": "IV是什么意思，和VIX有什么区别"
+        }
+      ],
+      "text_zh": "潮记待办：IV 是什么、和 VIX 有何区别。",
+      "text_en": null
+    }
+  },
+  "quiet": false,
+  "narrative_source": "llm",
+  "narrative_model": "grok-4.5",
+  "llm_error": null,
+  "brief_highlights": [
+    {
+      "text": "BTC 日涨 4.56%",
+      "tone": "up"
+    },
+    {
+      "text": "永续成交放到 146.22 亿美金",
+      "tone": "up"
+    },
+    {
+      "text": "OI 小降、费率明显回落",
+      "tone": "neutral"
+    },
+    {
+      "text": "BTC ETF 净流入约 2.82 亿",
+      "tone": "up"
+    },
+    {
+      "text": "和 ES 同向",
+      "tone": "up"
+    },
+    {
+      "text": "清算约为前日 2.11 倍",
+      "tone": "warn"
+    }
+  ],
+  "job": {
+    "rules_version": "daily_rules_v0",
+    "prompt_version": "daily_narrative_v3",
+    "digest_version": "daily_digest_v0"
+  },
+  "errors": []
+}

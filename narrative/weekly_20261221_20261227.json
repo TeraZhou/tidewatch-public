@@ -1,0 +1,1156 @@
+{
+  "schema_version": "narrative_v0.3",
+  "report_id": "weekly_20261221_20261227",
+  "model": "grok-4.5",
+  "prompt_version": "narrative_prompt_v1",
+  "generated_at": "2026-12-28T01:43:41Z",
+  "i18n": {
+    "default": "zh",
+    "languages": [
+      "zh",
+      "en"
+    ]
+  },
+  "l0": {
+    "one_liner": {
+      "zh": "加密与传统同向 risk-on：BTC 窗口 +6.1% 落在高位震荡，杠杆中性，高实现波动下 IV 与 RV 大致匹配；现货 ETF 周净流仅 +7.60 百万美金、通道中性拉锯。",
+      "en": "Crypto and TradFi in sync risk-on: BTC +6.1% inside high-chop, leverage neutral, high realized vol with IV roughly matching RV; spot ETF net just +7.60M and channel neutral/tug-of-war."
+    },
+    "three_numbers": {
+      "zh": [
+        "BTC 窗口收益 +6.1%",
+        "最大单日 +6.6%（2026-12-22）",
+        "ES +3.9%",
+        "BTC ETF 周净流 +7.60 百万美金"
+      ],
+      "en": [
+        "BTC window return +6.1%",
+        "Max daily +6.6% (2026-12-22)",
+        "ES +3.9%",
+        "BTC ETF week net +7.60M"
+      ]
+    },
+    "risk": {
+      "zh": "高实现波动仍在、杠杆未明显拥挤，但高位震荡下若风险偏好骤停，回撤弹性仍大；杠杆读法：盯拥挤线（费率路径+OI）与出清线（2026-12-22 峰是否双高、次日是否退烧）。",
+      "en": "High realized vol persists and leverage is not crowded, yet inside high-chop a sudden risk-off can still deliver sharp drawdowns; Leverage read: crowding (funding path+OI) and flush (2026-12-22 peak dual-high? next-day cool-down?)."
+    },
+    "watch": {
+      "zh": "盯 ETF 中性通道能否维持、IV-RV 匹配是否被打破，以及资金费率/OI 是否从中性滑向拥挤。",
+      "en": "Watch whether the neutral ETF channel holds, if IV-RV fair pricing breaks, and whether funding/OI drift from neutral toward crowding."
+    },
+    "attention_level": "S1",
+    "attention_name": {
+      "zh": "记一笔",
+      "en": "S1 Note"
+    }
+  },
+  "labels_plain": {
+    "trend": {
+      "zh": "高位震荡",
+      "en": "Choppy / Wide Range"
+    },
+    "leverage": {
+      "zh": "杠杆中性",
+      "en": "Leverage Neutral"
+    },
+    "vol": {
+      "zh": "高实现波动",
+      "en": "High Realized Vol"
+    },
+    "vol_premium": {
+      "zh": "IV 与 RV 大致匹配",
+      "en": "IV Fair (vs RV)"
+    },
+    "tradfi_link": {
+      "zh": "同向 risk-on",
+      "en": "Risk-On Sync"
+    }
+  },
+  "sections": {
+    "compare": {
+      "zh": "BTC 窗口 +6.1% 明显强于 ETH +2.4%，两者都录得正收益，却与「高位震荡」标签并存——涨幅更多像震荡区间内的上沿修复，而非单边趋势加速。传统侧 ES +3.9%、NQ +3.3%、VIX 大跌约 15%，美元与黄金偏弱，整体 risk-on 同步，加密并未独自表演。",
+      "en": "BTC’s +6.1% window beat ETH’s +2.4%; both positive yet sit under a high-chop label—the move reads more like a bounce toward the upper end of a range than a fresh trend leg. TradFi ES +3.9%, NQ +3.3%, VIX down ~15%, softer dollar and gold: broad risk-on sync, crypto not running alone."
+    },
+    "path": {
+      "zh": "路径上 BTC 从 baseline 收盘走完 +6.1%，中间夹着 12-22 清算笔数峰值，价格仍收在偏强一侧；标签定为高位震荡，说明上行并未脱离既有高位区间结构，更像波动市里的方向性修复。",
+      "en": "Path-wise BTC finished +6.1% from baseline close, with a liquidation-count peak on 12-22, yet closed on the firmer side. The high-chop tag means the advance stayed inside the elevated range rather than breaking into a clean trend."
+    },
+    "leverage": {
+      "zh": "标签：杠杆中性。\n① 拥挤线（OI + 资金费率年化）：周初约 +5.49%/yr → 期末约 +3.20%/yr，租金全周降温；OI 周变约 +5.65%（111420 → 117719），库存周内抬升，偏加杠杆堆积。\n② 出清线（OI + 清算）：主峰日 12-22（2026-12-22）；峰值约 2.41× 周内中位清算量；价格同日约 +6.6%；当日 OI 约 115683；但 OI 周高在 2026-12-27（约 117719），峰值日并非双高；峰值日 OI 较前一日下降，偏出清/去库存与清算同日。次日 2026-12-23：OI 约 115877、funding 年化约 +10.95%/yr、价格约 -2.0%。\n③ 量旁证（永续成交额=活跃度）：周合计约 791.91 亿美金，环比约 -12.1%，活跃度中性；量侧用于核对热闹程度，不拆多空。\n收句：拥挤线与出清线并读 → 清算峰相对中位偏温和、峰值日并非 OI 周高（无「清算∥OI 双高」）、量旁证偏淡，共同支撑「杠杆中性」；禁止把清算/OI/funding 写成涨跌原因。",
+      "en": "Label: leverage_neutral.\n① Crowding (OI + funding ann.): ~+5.49%/yr → ~+3.20%/yr — rent cooled over the week; OI week change ~+5.65% (111420 → 117719), inventory up on the week — lean leverage build.\n② Flush (OI + liquidations): peak day 2026-12-22; peak ~2.41× median liq qty; price that day ~+6.6%; OI that day ~115683; OI week-high was 2026-12-27 (~117719), not a dual-high peak day; OI down vs prior day — flush/de-stocking with liquidations. Next day 2026-12-23: OI ~115877; funding ~+10.95%/yr; price ~-2.0%.\n③ Volume side (perp turnover = activity): week sum ~79.19B, WoW ~-12.1%, activity normal; activity only, not long/short.\nClose: crowding + flush lines → liq peak mild vs median; peak day ≠ OI week-high (no liq∥OI dual-high); volume side quieter — supports “leverage_neutral”; do not write liq/OI/funding as the cause of price."
+    },
+    "etf": {
+      "zh": "美现货 BTC ETF 合计净申赎约 +7.60 百万美金，通道中性/拉锯（流入日 2、流出日 2，单日极端约 +2.82 亿与 -2.17 亿）；ETH ETF 约 +16.80 百万。并陈 Binance 口径现货成交额周合计约 76.78 亿美金、环比约 -11%——总量热闹度同步降温，不与净流加总、不拆多空。",
+      "en": "US spot BTC ETFs net ~+7.60M, channel neutral/tug-of-war (2 in / 2 out days; extremes ~+282M / -217M); ETH ETFs ~+16.80M. Alongside, spot exchange turnover ~7.68B, ~-11% wow—overall activity cooled in parallel; no summing with net flow, no long/short split."
+    },
+    "spot_volume": {
+      "zh": "Binance 现货成交额（turnover 美金，程序周合计）：本周 <b>76.78 亿美金</b>，相对上完整周 -11.1%（活跃度「中性」；上周约 86.38 亿美金）。峰值日 2026-12-22（15.19 亿美金）。这是交易所现货「换手热闹程度」，与 ETF 净申赎同属现货世界、只并陈；对照永续周成交额 791.91 亿美金——两者量级不同，**禁止相加**，也**不能**拆多空。",
+      "en": "Binance spot turnover (USD, program week sum): this week <b>7.68B</b>, vs prior full week -11.1% (activity “normal”; prior ~8.64B). Peak day 2026-12-22 (1.52B). Spot tape busyness beside ETF net flow — same spot world, no sum with perp (79.19B); not a long/short split."
+    },
+    "vol_teach": {
+      "zh": "IV 与 RV 大致匹配意味着期权定价未系统性贵或便宜：卖波动缺少明显溢价保护，买波动也非「极度便宜保险」。高 RV 已实现，后续若 RV 回落而 IV 粘住，匹配可能滑向贵；反之亦然。",
+      "en": "IV roughly matching RV means options are not systematically rich or cheap: short-vol lacks clear premium cushion, long-vol is not “ultra-cheap insurance.” High RV already printed; if RV cools while IV sticks, fair can flip rich—and vice versa."
+    },
+    "vol_week": {
+      "zh": "BTC 实现波动年化约 66.5%，处高实现波动带；期末 IV 约 62.5%（Deribit），IV-RV 点差约 -4 个百分点，标签为大致匹配。价格周线收红与高 RV 同框，说明波动主要耗在区间震荡而非单边崩跌。",
+      "en": "BTC realized vol ~66.5% ann. (high band); end IV ~62.5% (Deribit), IV-RV spread ~-4 pp → roughly matched. A green weekly price beside high RV points to range churn more than a one-way crash."
+    },
+    "vol_combo": {
+      "zh": "高实现波动 + IV 公平 + 高位震荡，组合上更像「波动已兑现、定价未错位」：方向修复与波动消耗同步发生，杠杆中性降低了逼仓放大因子。",
+      "en": "High RV + fair IV + high-chop reads as “vol already realized, pricing not misaligned”: directional repair and vol burn ran together; neutral leverage kept squeeze amplification muted."
+    },
+    "vol_price_iv": {
+      "zh": "价格 +6.1% 而 IV 略低于 RV，未见典型的「大涨必压 IV」或「IV 抢跑」极端；ETH 端 IV 68% 对 RV 47.9%，相对 BTC 更偏贵一侧，品种间波动定价并不完全同调。",
+      "en": "Price +6.1% with IV slightly under RV—no extreme “rally crushes IV” or “IV front-runs” print. ETH IV 68% vs RV ~47.9% sits richer than BTC; cross-asset vol pricing is not fully locked."
+    },
+    "vol_vix": {
+      "zh": "VIX 窗口约 -14.8%，与 BTC 高 RV 形成温差：传统恐慌快速回落，加密已实现波动仍高，同向 risk-on 更多体现在价格与风险资产 beta，而非波动水平完全并轨。",
+      "en": "VIX ~-14.8% vs still-high BTC RV: TradFi fear cooled fast while crypto realized vol stayed elevated. Risk-on sync shows more in price/beta than in vol levels fully converging."
+    },
+    "vol_tech": "source=Deribit option_volatility_kline · currency=BTC · iv_end=62.52 · iv_start=69.68 · iv_chg_pts=-7.16 · rv_ann=66.51 method=log_return_stdev_sqrt_365 · iv_rv_spread_end=-3.99 · vol_premium=iv_fair · ETH iv=68.0 rv=47.88 · vix_ret=-14.779 · iv_vs_vix=same",
+    "tradfi": {
+      "ES": {
+        "what": {
+          "zh": "标普500股指期货",
+          "en": "S&P 500 index futures"
+        },
+        "change": {
+          "zh": "+3.9%",
+          "en": "+3.9%"
+        },
+        "means": {
+          "zh": "风险偏好升温",
+          "en": "Risk-on appetite rising"
+        },
+        "vs_crypto": {
+          "zh": "需结合全周方向理解。",
+          "en": "Read with the full-week direction."
+        },
+        "ret_window_pct": 3.87,
+        "chg_bp": null
+      },
+      "NQ": {
+        "what": {
+          "zh": "纳斯达克100期货",
+          "en": "Nasdaq 100 futures"
+        },
+        "change": {
+          "zh": "+3.3%",
+          "en": "+3.3%"
+        },
+        "means": {
+          "zh": "科技风险偏好升温",
+          "en": "Tech risk appetite rising"
+        },
+        "vs_crypto": {
+          "zh": "需结合全周方向理解。",
+          "en": "Read with the full-week direction."
+        },
+        "ret_window_pct": 3.295,
+        "chg_bp": null
+      },
+      "VIX": {
+        "what": {
+          "zh": "美股隐含波动指数 VIX",
+          "en": "US equity implied volatility index (VIX)"
+        },
+        "change": {
+          "zh": "-14.8%",
+          "en": "-14.8%"
+        },
+        "means": {
+          "zh": "紧张度缓解",
+          "en": "Stress easing"
+        },
+        "vs_crypto": {
+          "zh": "VIX 中低位小动通常解释不了币的大涨跌；与上一节加密 IV 只做角色对照。",
+          "en": "Small VIX moves rarely explain big crypto moves; role-parallel to crypto IV only."
+        },
+        "ret_window_pct": -14.779,
+        "chg_bp": null
+      },
+      "DXY": {
+        "what": {
+          "zh": "美元指数",
+          "en": "US Dollar Index"
+        },
+        "change": {
+          "zh": "-0.2%",
+          "en": "-0.2%"
+        },
+        "means": {
+          "zh": "美元走弱",
+          "en": "USD weaker"
+        },
+        "vs_crypto": {
+          "zh": "美元略弱可作弱背景，不是主引擎。",
+          "en": "Mild USD softness is backdrop, not the main engine."
+        },
+        "ret_window_pct": -0.216,
+        "chg_bp": null
+      },
+      "US10Y": {
+        "what": {
+          "zh": "10Y 美债收益率",
+          "en": "US 10-year Treasury yield"
+        },
+        "change": {
+          "zh": "约 4.9 bp",
+          "en": "~4.9 bp"
+        },
+        "means": {
+          "zh": "折现率压力上升",
+          "en": "Discount-rate pressure rising"
+        },
+        "vs_crypto": {
+          "zh": "利率与币涨跌若相反，则不是单纯降息交易。",
+          "en": "If yields move opposite crypto, this is not a pure cut-trade story."
+        },
+        "ret_window_pct": null,
+        "chg_bp": 4.9
+      },
+      "GOLD": {
+        "what": {
+          "zh": "黄金",
+          "en": "Gold"
+        },
+        "change": {
+          "zh": "-0.8%",
+          "en": "-0.8%"
+        },
+        "means": {
+          "zh": "上述叙事减弱",
+          "en": "Those narratives fading"
+        },
+        "vs_crypto": {
+          "zh": "与币关系需看结构，不宜硬套。",
+          "en": "Link to crypto is structural—not mechanical."
+        },
+        "ret_window_pct": -0.848,
+        "chg_bp": null
+      }
+    },
+    "tradfi_summary": {
+      "zh": "美股括号内 ES、NQ 齐涨，VIX 显著回落，美元轻微走弱、美债收益率上行约 5 bp、黄金小幅收负——经典 risk-on 拼图，与加密正收益同向，但加密波动层级仍更高。",
+      "en": "In the US session bracket ES/NQ rose, VIX dropped hard, dollar slightly softer, 10Y +~5 bp, gold mildly red—classic risk-on mosaic, aligned with crypto’s green week, though crypto still runs a higher vol regime."
+    },
+    "three_conclusions": [
+      {
+        "zh": "价格与传统风险资产同向收强，但 BTC 仍被标为高位震荡，涨幅是区间上沿修复而非趋势质变。",
+        "en": "Price rose in sync with TradFi risk assets, yet BTC stays tagged high-chop—the gain is range-upper repair, not a regime break into trend."
+      },
+      {
+        "zh": "高实现波动与 IV 大致匹配并存，期权既未明显贵也未明显便宜；杠杆中性限制了拥挤踩踏的即时风险。",
+        "en": "High RV sits beside roughly fair IV—options neither clearly rich nor cheap; neutral leverage caps immediate crowding-cascade risk."
+      },
+      {
+        "zh": "现货 ETF 通道回到中性小净流入（+7.60M），与现货成交额环比降温并陈，资金通道未给出单边叙事。",
+        "en": "Spot ETF channel returned to neutral small net (+7.60M), set beside cooler spot turnover wow—no one-sided flow narrative."
+      }
+    ],
+    "watch_items": [
+      {
+        "id": "w1",
+        "text": {
+          "zh": "下一周 BTC 现货 ETF 净流是否仍停在中性区间，或重新出现单日亿级单向净额。",
+          "en": "Whether next week’s BTC spot ETF net stays in the neutral band or reprints single-day hundred-million unidirectional prints."
+        },
+        "watchable": true,
+        "template_hint": "etf_flow_persist",
+        "rationale_zh": "本周从巨额流出翻成近乎持平的小净流入，通道姿态是最大边际变化之一，需用下一周流量核对是否稳住。",
+        "source": "llm_narrative"
+      },
+      {
+        "id": "w2",
+        "text": {
+          "zh": "IV-RV 点差是否维持在大致匹配（约数个百分点内），还是 IV 重新显著高于/低于 RV。",
+          "en": "Whether the IV-RV gap stays roughly matched (within a few pp) or IV re-separates clearly above/below RV."
+        },
+        "watchable": true,
+        "template_hint": "iv_still_cheap",
+        "rationale_zh": "本周公平定价是波动叙事核心；一旦错位，期权与已实现波动的关系会立刻改写策略匹配度。",
+        "source": "llm_narrative"
+      },
+      {
+        "id": "w3",
+        "text": {
+          "zh": "资金费率年化与 OI 变动是否仍落在中性，或出现费率快速走阔并伴 OI 加速上升。",
+          "en": "Whether funding ann. and OI change remain neutral, or funding widens quickly with accelerating OI."
+        },
+        "watchable": true,
+        "template_hint": "funding_ease",
+        "rationale_zh": "当前杠杆中性是缓冲；若拥挤线抬头，高位震荡下的回撤方式会不同，适合作为下期哨点。",
+        "source": "llm_narrative"
+      }
+    ],
+    "strategy_env": {
+      "matched": {
+        "zh": "匹配 mean_reversion：高位震荡 + 高 RV 已兑现 + 杠杆中性，利于区间内均值回归与波动消耗后的回归逻辑，而非单边追价。",
+        "en": "Matched mean_reversion: high-chop, already-high RV, and neutral leverage favor range mean-reversion and post-vol-burn reversion over one-way chase."
+      },
+      "mismatched": {
+        "zh": "不匹配 trend_following：标签为高位震荡而非趋势延展，周内虽收红但结构未给出清晰突破后的趋势跟随环境。",
+        "en": "Mismatched trend_following: the label is high-chop not trend extension; a green week alone does not supply a clean breakout-and-follow regime."
+      },
+      "disclaimer": {
+        "zh": "策略环境 = 条件匹配度，不是投资建议；不推荐具体产品，不给出仓位。",
+        "en": "Strategy backdrop = condition fit, not investment advice; no products, no position sizes."
+      },
+      "raw": {
+        "version": "strategy_env_v0",
+        "enabled": true,
+        "primary": "BTC",
+        "families": [
+          {
+            "id": "trend_following",
+            "name": {
+              "zh": "趋势跟踪类",
+              "en": "Trend-following"
+            },
+            "status": "mismatch",
+            "why": {
+              "zh": "趋势标签为「高位震荡」，缺少清晰单边趋势条件。",
+              "en": "Trend label “chop_high” lacks a clear one-way trend condition."
+            },
+            "note": {
+              "zh": "旁注：实现波动高或清算偏尖——即便趋势环境在，路径也可能很颠/拥挤。",
+              "en": "Note: high realized vol or liquidation spike — trend backdrop can still be a rough path."
+            },
+            "evidence": [
+              "labels.trend",
+              "crypto.BTC.ret_window_pct",
+              "crypto.BTC.liq_peak_vs_median"
+            ]
+          },
+          {
+            "id": "mean_reversion",
+            "name": {
+              "zh": "震荡/均值回归类",
+              "en": "Mean-reversion / range"
+            },
+            "status": "match",
+            "why": {
+              "zh": "趋势偏震荡/磨盘（高位震荡），更接近区间来回而非单边趋势条件。 但高波宽幅震荡时，回归类也会很颠。",
+              "en": "Trend reads choppy/grind (chop_high); closer to range-bound than one-way trend. Wide high-vol chop is still rough for reversion-style paths."
+            },
+            "note": null,
+            "evidence": [
+              "labels.trend",
+              "labels.vol"
+            ]
+          },
+          {
+            "id": "vol_harvest",
+            "name": {
+              "zh": "波动收割/卖保费类环境",
+              "en": "Vol-harvest / premium backdrop"
+            },
+            "status": "neutral",
+            "why": {
+              "zh": "IV−RV 贵贱不明显或数据不足，不对波动收割环境下强判断。",
+              "en": "IV−RV not clearly rich/cheap (or missing); no strong vol-harvest backdrop call."
+            },
+            "note": {
+              "zh": "仅描述期权保险费相对实现波动的环境，不是买卖期权或任何产品的建议。",
+              "en": "Describes insurance-vs-realized backdrop only — not advice to trade options or any product."
+            },
+            "evidence": [
+              "labels.vol_premium",
+              "labels.vol",
+              "crypto.BTC.iv_rv_spread_end"
+            ]
+          }
+        ],
+        "matched": [
+          {
+            "id": "mean_reversion",
+            "name": {
+              "zh": "震荡/均值回归类",
+              "en": "Mean-reversion / range"
+            },
+            "status": "match",
+            "why": {
+              "zh": "趋势偏震荡/磨盘（高位震荡），更接近区间来回而非单边趋势条件。 但高波宽幅震荡时，回归类也会很颠。",
+              "en": "Trend reads choppy/grind (chop_high); closer to range-bound than one-way trend. Wide high-vol chop is still rough for reversion-style paths."
+            },
+            "note": null,
+            "evidence": [
+              "labels.trend",
+              "labels.vol"
+            ]
+          }
+        ],
+        "mismatched": [
+          {
+            "id": "trend_following",
+            "name": {
+              "zh": "趋势跟踪类",
+              "en": "Trend-following"
+            },
+            "status": "mismatch",
+            "why": {
+              "zh": "趋势标签为「高位震荡」，缺少清晰单边趋势条件。",
+              "en": "Trend label “chop_high” lacks a clear one-way trend condition."
+            },
+            "note": {
+              "zh": "旁注：实现波动高或清算偏尖——即便趋势环境在，路径也可能很颠/拥挤。",
+              "en": "Note: high realized vol or liquidation spike — trend backdrop can still be a rough path."
+            },
+            "evidence": [
+              "labels.trend",
+              "crypto.BTC.ret_window_pct",
+              "crypto.BTC.liq_peak_vs_median"
+            ]
+          }
+        ],
+        "neutral": [
+          {
+            "id": "vol_harvest",
+            "name": {
+              "zh": "波动收割/卖保费类环境",
+              "en": "Vol-harvest / premium backdrop"
+            },
+            "status": "neutral",
+            "why": {
+              "zh": "IV−RV 贵贱不明显或数据不足，不对波动收割环境下强判断。",
+              "en": "IV−RV not clearly rich/cheap (or missing); no strong vol-harvest backdrop call."
+            },
+            "note": {
+              "zh": "仅描述期权保险费相对实现波动的环境，不是买卖期权或任何产品的建议。",
+              "en": "Describes insurance-vs-realized backdrop only — not advice to trade options or any product."
+            },
+            "evidence": [
+              "labels.vol_premium",
+              "labels.vol",
+              "crypto.BTC.iv_rv_spread_end"
+            ]
+          }
+        ],
+        "disclaimer": {
+          "zh": "策略环境 = 条件匹配度，不是投资建议；不推荐具体产品，不给出仓位。",
+          "en": "Strategy backdrop = condition fit, not investment advice; no products, no position sizes."
+        }
+      }
+    },
+    "week_diff": {
+      "summary": {
+        "zh": "相对上周：BTC 收益由 -2.4% 转为 +6.1%；实现波动、IV 溢价、传统联动与 ETF 通道姿态均有标签切换；BTC ETF 净流由约 -9.02 亿美金翻至 +7.60 百万美金，从大幅流出回到中性小净流入。",
+        "en": "Vs prior week: BTC return flipped -2.4%→+6.1%; labels shifted on realized vol, IV premium, TradFi link, and ETF channel; BTC ETF net from ~-902M to +7.60M—large outflow back to neutral tiny net inflow."
+      },
+      "has_previous": true,
+      "previous_report_id": "weekly_20261214_20261220",
+      "previous_href": "./weekly_20261214_20261220.html",
+      "rows": [
+        {
+          "dim": {
+            "zh": "BTC 窗口收益 %",
+            "en": "BTC window return %"
+          },
+          "current": "+6.1",
+          "previous": "-2.4",
+          "delta": "+8.5",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "ETH 窗口收益 %",
+            "en": "ETH window return %"
+          },
+          "current": "+2.4",
+          "previous": "+4.9",
+          "delta": "-2.5",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "趋势",
+            "en": "Trend"
+          },
+          "current": {
+            "zh": "高位震荡",
+            "en": "chop_high"
+          },
+          "previous": {
+            "zh": "高位震荡",
+            "en": "chop_high"
+          },
+          "changed": false,
+          "kind": "label",
+          "from_id": "chop_high",
+          "to_id": "chop_high"
+        },
+        {
+          "dim": {
+            "zh": "杠杆",
+            "en": "Leverage"
+          },
+          "current": {
+            "zh": "杠杆中性",
+            "en": "leverage_neutral"
+          },
+          "previous": {
+            "zh": "杠杆中性",
+            "en": "leverage_neutral"
+          },
+          "changed": false,
+          "kind": "label",
+          "from_id": "leverage_neutral",
+          "to_id": "leverage_neutral"
+        },
+        {
+          "dim": {
+            "zh": "实现波动",
+            "en": "Realized vol"
+          },
+          "current": {
+            "zh": "高实现波动",
+            "en": "high"
+          },
+          "previous": {
+            "zh": "中等波动",
+            "en": "mid"
+          },
+          "changed": true,
+          "kind": "label",
+          "from_id": "mid",
+          "to_id": "high"
+        },
+        {
+          "dim": {
+            "zh": "IV 溢价",
+            "en": "IV premium"
+          },
+          "current": {
+            "zh": "IV 与 RV 大致匹配",
+            "en": "iv_fair"
+          },
+          "previous": {
+            "zh": "期权偏贵（IV 相对 RV 溢价）",
+            "en": "iv_rich"
+          },
+          "changed": true,
+          "kind": "label",
+          "from_id": "iv_rich",
+          "to_id": "iv_fair"
+        },
+        {
+          "dim": {
+            "zh": "传统联动",
+            "en": "TradFi link"
+          },
+          "current": {
+            "zh": "同向 risk-on",
+            "en": "risk_on_sync"
+          },
+          "previous": {
+            "zh": "加密偏独立",
+            "en": "crypto_idiosyncratic"
+          },
+          "changed": true,
+          "kind": "label",
+          "from_id": "crypto_idiosyncratic",
+          "to_id": "risk_on_sync"
+        },
+        {
+          "dim": {
+            "zh": "RV 年化 %",
+            "en": "RV ann. %"
+          },
+          "current": "66.5",
+          "previous": "51.1",
+          "delta": "15.4",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "IV 期末 %",
+            "en": "IV end %"
+          },
+          "current": "62.5",
+          "previous": "69.7",
+          "delta": "-7.2",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "IV−RV",
+            "en": "IV−RV"
+          },
+          "current": "-4.0",
+          "previous": "+18.6",
+          "delta": "-22.6",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "Funding 年化 %",
+            "en": "Funding ann. %"
+          },
+          "current": "+3.20",
+          "previous": "+5.49",
+          "delta": "-2.29",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "OI 变化 %",
+            "en": "OI chg %"
+          },
+          "current": "+5.7",
+          "previous": "+7.0",
+          "delta": "-1.4",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "永续成交额（周合计）",
+            "en": "Perp turnover (week sum)"
+          },
+          "current": {
+            "zh": "791.91 亿美金",
+            "en": "79.19B"
+          },
+          "previous": {
+            "zh": "900.76 亿美金",
+            "en": "90.08B"
+          },
+          "delta": "-12.1%",
+          "kind": "num",
+          "note": {
+            "zh": "活跃度·非多空",
+            "en": "activity·not L/S"
+          }
+        },
+        {
+          "dim": {
+            "zh": "现货成交额（周合计）",
+            "en": "Spot turnover (week sum)"
+          },
+          "current": {
+            "zh": "76.78 亿美金",
+            "en": "7.68B"
+          },
+          "previous": {
+            "zh": "86.38 亿美金",
+            "en": "8.64B"
+          },
+          "delta": "-11.1%",
+          "kind": "num",
+          "note": {
+            "zh": "活跃度·非多空",
+            "en": "activity·not L/S"
+          }
+        },
+        {
+          "dim": {
+            "zh": "BTC ETF 周净流",
+            "en": "BTC ETF week net"
+          },
+          "current": {
+            "zh": "+7.60 百万美金",
+            "en": "+7.60M"
+          },
+          "previous": {
+            "zh": "-9.02 亿美金",
+            "en": "-902.40M"
+          },
+          "delta": {
+            "zh": "+9.10 亿美金",
+            "en": "+910.00M"
+          },
+          "kind": "etf"
+        },
+        {
+          "dim": {
+            "zh": "ETH ETF 周净流",
+            "en": "ETH ETF week net"
+          },
+          "current": {
+            "zh": "+16.80 百万美金",
+            "en": "+16.80M"
+          },
+          "previous": {
+            "zh": "+47.70 百万美金",
+            "en": "+47.70M"
+          },
+          "delta": {
+            "zh": "-30.90 百万美金",
+            "en": "-30.90M"
+          },
+          "kind": "etf"
+        },
+        {
+          "dim": {
+            "zh": "ETF 通道姿态",
+            "en": "ETF channel stance"
+          },
+          "current": {
+            "zh": "中性/拉锯",
+            "en": "neutral"
+          },
+          "previous": {
+            "zh": "温和流出",
+            "en": "mild outflow"
+          },
+          "changed": true,
+          "kind": "label",
+          "from_id": "mild_outflow",
+          "to_id": "neutral"
+        },
+        {
+          "dim": {
+            "zh": "ES 窗口 %",
+            "en": "ES window %"
+          },
+          "current": "+3.9",
+          "previous": "+2.1",
+          "delta": "+1.8",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "NQ 窗口 %",
+            "en": "NQ window %"
+          },
+          "current": "+3.3",
+          "previous": "+4.0",
+          "delta": "-0.7",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "VIX 窗口 %",
+            "en": "VIX window %"
+          },
+          "current": "-14.8",
+          "previous": "-25.2",
+          "delta": "+10.4",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "DXY 窗口 %",
+            "en": "DXY window %"
+          },
+          "current": "-0.2",
+          "previous": "+0.7",
+          "delta": "-1.0",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "US10Y 变化 bp",
+            "en": "US10Y chg bp"
+          },
+          "current": "+4.9",
+          "previous": "+9.6",
+          "delta": "-4.7",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "GOLD 窗口 %",
+            "en": "GOLD window %"
+          },
+          "current": "-0.8",
+          "previous": "-1.8",
+          "delta": "+0.9",
+          "kind": "num"
+        },
+        {
+          "dim": {
+            "zh": "关注等级",
+            "en": "Attention"
+          },
+          "current": "S1",
+          "previous": "S1",
+          "changed": false,
+          "kind": "attention"
+        }
+      ],
+      "raw": {
+        "has_previous": true,
+        "previous_report_id": "weekly_20261214_20261220",
+        "previous_href": "./weekly_20261214_20261220.html",
+        "previous_window": {
+          "start": "2026-12-14",
+          "end": "2026-12-20",
+          "label": "2026-12-14～2026-12-20",
+          "incomplete_end": false
+        },
+        "summary": {
+          "zh": "BTC 收益 -2.4%→+6.1%；标签变化：实现波动、IV 溢价、传统联动、ETF 通道姿态；BTC ETF 净流 -9.02 亿美金→+7.60 百万美金。",
+          "en": "BTC return -2.4%→+6.1%; label shifts: Realized vol, IV premium, TradFi link, ETF channel stance; BTC ETF net -902.40M→+7.60M."
+        },
+        "rows": [
+          {
+            "dim": {
+              "zh": "BTC 窗口收益 %",
+              "en": "BTC window return %"
+            },
+            "current": "+6.1",
+            "previous": "-2.4",
+            "delta": "+8.5",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "ETH 窗口收益 %",
+              "en": "ETH window return %"
+            },
+            "current": "+2.4",
+            "previous": "+4.9",
+            "delta": "-2.5",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "趋势",
+              "en": "Trend"
+            },
+            "current": {
+              "zh": "高位震荡",
+              "en": "chop_high"
+            },
+            "previous": {
+              "zh": "高位震荡",
+              "en": "chop_high"
+            },
+            "changed": false,
+            "kind": "label",
+            "from_id": "chop_high",
+            "to_id": "chop_high"
+          },
+          {
+            "dim": {
+              "zh": "杠杆",
+              "en": "Leverage"
+            },
+            "current": {
+              "zh": "杠杆中性",
+              "en": "leverage_neutral"
+            },
+            "previous": {
+              "zh": "杠杆中性",
+              "en": "leverage_neutral"
+            },
+            "changed": false,
+            "kind": "label",
+            "from_id": "leverage_neutral",
+            "to_id": "leverage_neutral"
+          },
+          {
+            "dim": {
+              "zh": "实现波动",
+              "en": "Realized vol"
+            },
+            "current": {
+              "zh": "高实现波动",
+              "en": "high"
+            },
+            "previous": {
+              "zh": "中等波动",
+              "en": "mid"
+            },
+            "changed": true,
+            "kind": "label",
+            "from_id": "mid",
+            "to_id": "high"
+          },
+          {
+            "dim": {
+              "zh": "IV 溢价",
+              "en": "IV premium"
+            },
+            "current": {
+              "zh": "IV 与 RV 大致匹配",
+              "en": "iv_fair"
+            },
+            "previous": {
+              "zh": "期权偏贵（IV 相对 RV 溢价）",
+              "en": "iv_rich"
+            },
+            "changed": true,
+            "kind": "label",
+            "from_id": "iv_rich",
+            "to_id": "iv_fair"
+          },
+          {
+            "dim": {
+              "zh": "传统联动",
+              "en": "TradFi link"
+            },
+            "current": {
+              "zh": "同向 risk-on",
+              "en": "risk_on_sync"
+            },
+            "previous": {
+              "zh": "加密偏独立",
+              "en": "crypto_idiosyncratic"
+            },
+            "changed": true,
+            "kind": "label",
+            "from_id": "crypto_idiosyncratic",
+            "to_id": "risk_on_sync"
+          },
+          {
+            "dim": {
+              "zh": "RV 年化 %",
+              "en": "RV ann. %"
+            },
+            "current": "66.5",
+            "previous": "51.1",
+            "delta": "15.4",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "IV 期末 %",
+              "en": "IV end %"
+            },
+            "current": "62.5",
+            "previous": "69.7",
+            "delta": "-7.2",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "IV−RV",
+              "en": "IV−RV"
+            },
+            "current": "-4.0",
+            "previous": "+18.6",
+            "delta": "-22.6",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "Funding 年化 %",
+              "en": "Funding ann. %"
+            },
+            "current": "+3.20",
+            "previous": "+5.49",
+            "delta": "-2.29",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "OI 变化 %",
+              "en": "OI chg %"
+            },
+            "current": "+5.7",
+            "previous": "+7.0",
+            "delta": "-1.4",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "永续成交额（周合计）",
+              "en": "Perp turnover (week sum)"
+            },
+            "current": {
+              "zh": "791.91 亿美金",
+              "en": "79.19B"
+            },
+            "previous": {
+              "zh": "900.76 亿美金",
+              "en": "90.08B"
+            },
+            "delta": "-12.1%",
+            "kind": "num",
+            "note": {
+              "zh": "活跃度·非多空",
+              "en": "activity·not L/S"
+            }
+          },
+          {
+            "dim": {
+              "zh": "现货成交额（周合计）",
+              "en": "Spot turnover (week sum)"
+            },
+            "current": {
+              "zh": "76.78 亿美金",
+              "en": "7.68B"
+            },
+            "previous": {
+              "zh": "86.38 亿美金",
+              "en": "8.64B"
+            },
+            "delta": "-11.1%",
+            "kind": "num",
+            "note": {
+              "zh": "活跃度·非多空",
+              "en": "activity·not L/S"
+            }
+          },
+          {
+            "dim": {
+              "zh": "BTC ETF 周净流",
+              "en": "BTC ETF week net"
+            },
+            "current": {
+              "zh": "+7.60 百万美金",
+              "en": "+7.60M"
+            },
+            "previous": {
+              "zh": "-9.02 亿美金",
+              "en": "-902.40M"
+            },
+            "delta": {
+              "zh": "+9.10 亿美金",
+              "en": "+910.00M"
+            },
+            "kind": "etf"
+          },
+          {
+            "dim": {
+              "zh": "ETH ETF 周净流",
+              "en": "ETH ETF week net"
+            },
+            "current": {
+              "zh": "+16.80 百万美金",
+              "en": "+16.80M"
+            },
+            "previous": {
+              "zh": "+47.70 百万美金",
+              "en": "+47.70M"
+            },
+            "delta": {
+              "zh": "-30.90 百万美金",
+              "en": "-30.90M"
+            },
+            "kind": "etf"
+          },
+          {
+            "dim": {
+              "zh": "ETF 通道姿态",
+              "en": "ETF channel stance"
+            },
+            "current": {
+              "zh": "中性/拉锯",
+              "en": "neutral"
+            },
+            "previous": {
+              "zh": "温和流出",
+              "en": "mild outflow"
+            },
+            "changed": true,
+            "kind": "label",
+            "from_id": "mild_outflow",
+            "to_id": "neutral"
+          },
+          {
+            "dim": {
+              "zh": "ES 窗口 %",
+              "en": "ES window %"
+            },
+            "current": "+3.9",
+            "previous": "+2.1",
+            "delta": "+1.8",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "NQ 窗口 %",
+              "en": "NQ window %"
+            },
+            "current": "+3.3",
+            "previous": "+4.0",
+            "delta": "-0.7",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "VIX 窗口 %",
+              "en": "VIX window %"
+            },
+            "current": "-14.8",
+            "previous": "-25.2",
+            "delta": "+10.4",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "DXY 窗口 %",
+              "en": "DXY window %"
+            },
+            "current": "-0.2",
+            "previous": "+0.7",
+            "delta": "-1.0",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "US10Y 变化 bp",
+              "en": "US10Y chg bp"
+            },
+            "current": "+4.9",
+            "previous": "+9.6",
+            "delta": "-4.7",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "GOLD 窗口 %",
+              "en": "GOLD window %"
+            },
+            "current": "-0.8",
+            "previous": "-1.8",
+            "delta": "+0.9",
+            "kind": "num"
+          },
+          {
+            "dim": {
+              "zh": "关注等级",
+              "en": "Attention"
+            },
+            "current": "S1",
+            "previous": "S1",
+            "changed": false,
+            "kind": "attention"
+          }
+        ]
+      }
+    }
+  },
+  "tech_notes": "narrative_v0.3 llm primary + template ground; numbers/labels locked from context; watch_items from LLM; sections.leverage forced to N1/N2 program skeleton (① crowding ② flush ③ volume).",
+  "llm_guidance": {
+    "style": "paragraph_first_free_prose",
+    "must_ground_numbers_in_context": true,
+    "must_not_change_labels": true,
+    "must_not_pitch_products": true,
+    "may_rewrite_section_strings": true,
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "vol_must_cover": [
+      "RV_vs_IV_metaphor",
+      "level_high_low",
+      "path_up_down",
+      "co_move_and_divergence",
+      "iv_minus_rv",
+      "vix_role_not_same_number"
+    ]
+  },
+  "glossary_used": [
+    "funding_rate",
+    "open_interest",
+    "liquidation",
+    "decoupling",
+    "VIX",
+    "DXY",
+    "realized_vol",
+    "implied_vol",
+    "vol_premium",
+    "dvol"
+  ],
+  "narrative_source": "llm+n1_program",
+  "n1_leverage_a": {
+    "pinned_at": "2026-12-28T01:43:41Z",
+    "scheme": "A_read_only",
+    "source": "program_n2_auto",
+    "label_id": "leverage_neutral",
+    "note_zh": "N1/N2 程序骨架：①拥挤 ②出清 ③量旁证 + 收句；数字锁 features/看板。"
+  }
+}
