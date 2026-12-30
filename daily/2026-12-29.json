@@ -1,0 +1,276 @@
+{
+  "schema": "daily_digest_v0",
+  "date": "2026-12-29",
+  "date_effective": "2026-12-29",
+  "as_of": "2026-12-30T02:32:19Z",
+  "timezone_display": "Asia/Shanghai",
+  "state_glance": {
+    "date": "2026-12-29",
+    "prior_date": "2026-12-28",
+    "btc_ret_1d": -1.937,
+    "eth_ret_1d": -2.346,
+    "oi_qty": 119635.942,
+    "oi_chg_pct": 1.19,
+    "funding_ann_pct": 6.6642,
+    "funding_ann_chg_pp": 0.3,
+    "eth_funding_ann_pct": -5.832,
+    "eth_funding_ann_chg_pp": -11.223,
+    "perp_turnover_usd": 9208865206.7606,
+    "perp_turnover_chg_pct": -16.82,
+    "spot_turnover_usd": 903088451.1434556,
+    "spot_turnover_chg_pct": -6.71,
+    "btc_etf_net_usd": 1400000.0,
+    "eth_etf_net_usd": 4900000.0,
+    "etf_lookback_sum_btc_usd": 149200000.0,
+    "etf_lookback_sum_eth_usd": -4800000.0,
+    "es_ret_1d": -0.247,
+    "nq_ret_1d": 0.379,
+    "vix_ret_1d": 4.116,
+    "dxy_ret_1d": 0.357,
+    "gold_ret_1d": -1.182,
+    "tradfi_sessions": {
+      "ES": {
+        "prior": "2026-12-28",
+        "day": "2026-12-29"
+      },
+      "NQ": {
+        "prior": "2026-12-27",
+        "day": "2026-12-28"
+      },
+      "VIX": {
+        "prior": "2026-12-24",
+        "day": "2026-12-28"
+      }
+    },
+    "tradfi_link_note_zh": null,
+    "tradfi_link_note_en": null,
+    "label_jumps": [],
+    "weather_zh": "近况：BTC -1.94%（有波动、未过异常默认线） · ETH -2.35% · OI 日变 +1.19% · 永续成交额 92.09 亿美金（日变 -16.8%） · BTC ETF 净流 +1.40 百万美金",
+    "weather_en": "Weather: BTC -1.94% · ETH -2.35% · OI +1.19% d/d · perp turnover 9.21B (-16.8% d/d) · BTC ETF net +1.40M",
+    "text_zh": "BTC回撤近2%、ETH稍弱，价格有波动但未过异常线。成交降温、杠杆存量微增，真正跳眼的是期权波动溢价一日大幅抬升。",
+    "text_en": "BTC -1.94% · ETH -2.35% · OI +1.19% · perp turnover 9.21B (-16.8%) · IV−RV spread jumped hard"
+  },
+  "slots": {
+    "external": null,
+    "driver": {
+      "kind": "anomaly",
+      "headline_zh": "波动溢价急升的回撤日",
+      "headline_en": "期权相对实现波动定价跳变",
+      "conclusion_zh": "【波动溢价急升的回撤日】币价小幅阴跌，主矛盾在期权端：IV相对已实现波动的溢价一日跳升逾15个点。成交缩量、OI略增，与美股波动抬升大致同向谨慎。",
+      "conclusion_en": "Soft crypto pullback; main story is options: IV−RV premium jumped >15pp in a day. Volume cooled, OI edged up; tradfi vol firmer in the same cautious direction.",
+      "key_metrics": [
+        {
+          "key": "btc_ret_1d",
+          "label_zh": "BTC 日收益",
+          "display": "-1.94%"
+        },
+        {
+          "key": "eth_ret_1d",
+          "label_zh": "ETH 日收益",
+          "display": "-2.35%"
+        },
+        {
+          "key": "funding_ann_chg_pp",
+          "label_zh": "funding 年化日变",
+          "display": "+0.30 pp"
+        },
+        {
+          "key": "funding_ann_pct",
+          "label_zh": "funding 年化",
+          "display": "6.66"
+        },
+        {
+          "key": "oi_chg_pct",
+          "label_zh": "OI 日变",
+          "display": "+1.19%"
+        },
+        {
+          "key": "perp_turnover_usd",
+          "label_zh": "永续成交额",
+          "display": "92.09 亿美金（-17%）"
+        },
+        {
+          "key": "spot_turnover_usd",
+          "label_zh": "现货成交额",
+          "display": "9.03 亿美金"
+        },
+        {
+          "key": "iv_rv_spread",
+          "label_zh": "IV−RV 点差",
+          "display": "+16.71 pp"
+        },
+        {
+          "key": "iv_rv_spread_chg_pp",
+          "label_zh": "点差日变",
+          "display": "+15.68 pp"
+        },
+        {
+          "key": "es_ret_1d",
+          "label_zh": "ES 日收益",
+          "display": "-0.25%"
+        },
+        {
+          "key": "nq_ret_1d",
+          "label_zh": "NQ 日收益",
+          "display": "+0.38%"
+        },
+        {
+          "key": "vix_ret_1d",
+          "label_zh": "VIX 日变",
+          "display": "+4.12%"
+        }
+      ],
+      "fired_rules": [
+        {
+          "id": "iv_rv_spread_jump",
+          "value": 15.68,
+          "threshold": 8.0,
+          "summary_zh": "IV−RV 点差日变 +15.68 pp",
+          "summary_en": "IV−RV spread day change +15.68 pp",
+          "meta": {
+            "title_zh": "IV−RV 点差日变",
+            "title_en": "IV−RV spread day change",
+            "what_zh": "期权隐含波动相对实现波动的「贵/便宜」一日是否大幅移动。",
+            "what_en": "Large one-day move in IV minus realized vol spread.",
+            "how_zh": "spread = BTC IV（日）− BTC RV_7（年化%）。Δspread = 今日 spread − 昨日 spread（百分点）。当 |Δ| ≥ iv_rv_spread_jump_pp（默认 8）时触发。",
+            "how_en": "spread = BTC IV − BTC RV_7 (ann.%). Δ = day-over-day spread change in pp. Fires if |Δ| ≥ iv_rv_spread_jump_pp (default 8)."
+          },
+          "observed": {
+            "btc_ret_1d": -1.937,
+            "eth_ret_1d": -2.346,
+            "funding_ann_pct": 6.6642,
+            "funding_ann_chg_pp": 0.3,
+            "oi_qty": 119635.942,
+            "oi_chg_pct": 1.19,
+            "liq_vs_prior": 0.785,
+            "iv_rv_spread": 16.71,
+            "iv_rv_spread_chg_pp": 15.68,
+            "vix_ret_1d": 4.116,
+            "btc_etf_net_usd": 1400000.0,
+            "eth_etf_net_usd": 4900000.0,
+            "perp_turnover_usd": 9208865206.7606,
+            "perp_turnover_chg_pct": -16.82,
+            "spot_turnover_usd": 903088451.1434556,
+            "value": 15.68,
+            "threshold": 8.0
+          },
+          "readout_zh": "观测 IV−RV 点差日变 15.68 pp（今日点差 16.71），阈值 |·|≥8.00 pp",
+          "readout_en": "IV−RV spread day change +15.68 pp",
+          "thresholds_cfg": {
+            "price_shock_abs_pct": 5.0,
+            "funding_jump_pp": 8.0,
+            "oi_jump_abs_pct": 8.0,
+            "liq_spike_vs_prior": 2.5,
+            "iv_rv_spread_jump_pp": 8.0,
+            "vix_shock_abs_pct": 15.0,
+            "etf_spike_abs_usd": 500000000,
+            "volume_spike_abs_pct": 80.0
+          }
+        }
+      ],
+      "read_zh": "BTC日收益-1.94%，ETH-2.35%。IV−RV点差今日16.71、日变+15.68pp，远超8pp阈值。永续成交92.09亿美金、日变-16.8%；OI日变+1.19%；BTC funding年化约6.7%微升。价格回撤时波动保费变贵，市场在为“后面更晃”定价，成交降温说明追涨杀跌热情退，杠杆存量却略增——不是典型强平出清。对照传统：ES-0.25%、NQ+0.38%、VIX+4.12%，股指分化、波动上行，与币侧“跌+溢价升”同向偏谨慎。翻译一句：期权变贵了，大家觉得可能更颠簸，今天量能却在退烧。",
+      "read_en": "依据（程序）：\n- 观测 IV−RV 点差日变 15.68 pp（今日点差 16.71），阈值 |·|≥8.00 pp\n含义：上述触发表示相关维度超过默认日频阈值，需结合关键数理解是「价格冲击」「杠杆出清」还是「波动定价重估」。 非投资建议。",
+      "tradfi_link_note_zh": null,
+      "tradfi_link_note_en": null,
+      "text_zh": "【波动溢价急升的回撤日】币价小幅阴跌，主矛盾在期权端：IV相对已实现波动的溢价一日跳升逾15个点。成交缩量、OI略增，与美股波动抬升大致同向谨慎。",
+      "text_en": "Soft crypto pullback; main story is options: IV−RV premium jumped >15pp in a day. Volume cooled, OI edged up; tradfi vol firmer in the same cautious direction.",
+      "card": {
+        "date": "2026-12-29",
+        "prior_date": "2026-12-28",
+        "btc_ret_1d": -1.937,
+        "eth_ret_1d": -2.346,
+        "funding_ann_pct": 6.6642,
+        "funding_ann_chg_pp": 0.3,
+        "eth_funding_ann_pct": -5.832,
+        "eth_funding_ann_chg_pp": -11.223,
+        "oi_qty": 119635.942,
+        "oi_prior_qty": 118229.442,
+        "oi_chg_pct": 1.19,
+        "liq_total": 127.36500000000028,
+        "liq_vs_prior": 0.785,
+        "perp_turnover_usd": 9208865206.7606,
+        "perp_turnover_chg_pct": -16.82,
+        "perp_turnover_display_zh": "92.09 亿美金",
+        "perp_turnover_display_en": "9.21B",
+        "spot_turnover_usd": 903088451.1434556,
+        "spot_turnover_chg_pct": -6.71,
+        "spot_turnover_display_zh": "9.03 亿美金",
+        "spot_turnover_display_en": "903.09M",
+        "iv_ann_pct": 60.38,
+        "rv_7_ann_pct": 43.6697,
+        "iv_rv_spread": 16.71,
+        "iv_rv_spread_chg_pp": 15.68,
+        "vix_ret_1d": 4.116,
+        "es_ret_1d": -0.247,
+        "nq_ret_1d": 0.379,
+        "dxy_ret_1d": 0.357,
+        "gold_ret_1d": -1.182,
+        "tradfi_sessions": {
+          "ES": {
+            "prior": "2026-12-28",
+            "day": "2026-12-29"
+          },
+          "NQ": {
+            "prior": "2026-12-27",
+            "day": "2026-12-28"
+          },
+          "VIX": {
+            "prior": "2026-12-24",
+            "day": "2026-12-28"
+          }
+        },
+        "tradfi_link_note_zh": null,
+        "tradfi_link_note_en": null
+      }
+    },
+    "cognition": {
+      "kind": "tide_notes",
+      "due_pins": 5,
+      "open_watches": 0,
+      "items": [
+        {
+          "id": "2069681d-524b-4946-bf31-33ce602934d2",
+          "question": "IV是什么意思，和VIX有什么区别"
+        }
+      ],
+      "text_zh": "潮记待办：有人在问IV是什么、和VIX区别——今天IV−RV点差大幅跳变，正好对照。",
+      "text_en": null
+    }
+  },
+  "quiet": false,
+  "narrative_source": "llm",
+  "narrative_model": "grok-4.5",
+  "llm_error": null,
+  "brief_highlights": [
+    {
+      "text": "回撤近2%",
+      "tone": "down"
+    },
+    {
+      "text": "期权波动溢价一日大幅抬升",
+      "tone": "warn"
+    },
+    {
+      "text": "IV−RV点差今日16.71、日变+15.68pp",
+      "tone": "warn"
+    },
+    {
+      "text": "永续成交92.09亿美金、日变-16.8%",
+      "tone": "down"
+    },
+    {
+      "text": "OI日变+1.19%",
+      "tone": "neutral"
+    },
+    {
+      "text": "VIX+4.12%",
+      "tone": "warn"
+    }
+  ],
+  "job": {
+    "rules_version": "daily_rules_v0",
+    "prompt_version": "daily_narrative_v3",
+    "digest_version": "daily_digest_v0"
+  },
+  "errors": []
+}
